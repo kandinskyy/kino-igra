@@ -100,6 +100,17 @@
   background: #c0c7ff;
 }
 
+/* Fit the podium and its actions without a viewport-sized effect extending it. */
+.full-cinema .ceremony-podium .podium-stage {
+  min-height: clamp(300px, 40dvh, 400px);
+  margin-bottom: 20px;
+}
+
+.full-cinema .ceremony-podium .final-actions {
+  width: min(100%, 860px);
+  margin-top: 16px;
+}
+
 .full-cinema .full-game-screen .reveal-card .movie-poster {
   overflow: visible;
   background: transparent;

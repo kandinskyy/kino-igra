@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import { createPortal } from 'react-dom';
 
 /**
  * Высокопроизводительный компонент пушек конфетти, стреляющих с двух сторон экрана (слева и справа).
@@ -193,18 +194,20 @@ export default function ConfettiCannons({ fireTrigger = 0 }) {
         };
     }, [fireTrigger]);
 
-    return (
+    // Keep viewport effects outside transformed/filtered scene containers.
+    return createPortal(
         <canvas
             ref={canvasRef}
             style={{
                 position: 'fixed',
                 top: 0,
                 left: 0,
-                width: '100vw',
-                height: '100vh',
+                width: '100%',
+                height: '100%',
                 pointerEvents: 'none',
                 zIndex: 9999,
             }}
-        />
+        />,
+        document.body,
     );
 }

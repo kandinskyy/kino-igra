@@ -34,7 +34,7 @@ export default function PodiumCeremony({
     return () => timers.forEach(clearTimeout);
   }, [reduced, view]);
   return (
-    <section className="ceremony">
+    <section className={`ceremony ceremony-${view}`}>
       <ConfettiCannons fireTrigger={fire} />
       {view === "podium" ? (
         <>
@@ -79,9 +79,6 @@ export default function PodiumCeremony({
               );
             })}
           </div>
-          <button className="btn-secondary" onClick={() => setView("table")}>
-            Таблица всех игроков
-          </button>
         </>
       ) : (
         <>
@@ -141,7 +138,12 @@ export default function PodiumCeremony({
               </details>;
             })}
           </section>}
+        </>
+      )}
           <div className="final-actions">
+            {view === "podium" && <button className="btn-secondary" onClick={() => setView("table")}>
+              Таблица всех игроков
+            </button>}
             <button className="btn-secondary" onClick={onLeaveGame}>
               В главное меню
             </button>
@@ -151,8 +153,6 @@ export default function PodiumCeremony({
               </button>
             )}
           </div>
-        </>
-      )}
     </section>
   );
 }
