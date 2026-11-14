@@ -1,16 +1,8 @@
 {
   "schemaVersion": 1,
   "reason": "Outside the recognizable non-DC shortlist; retained for review, not used by the game",
-  "recordCount": 497,
+  "recordCount": 486,
   "records": [
-    {
-      "id": "kn-c206be06e624f0bc",
-      "name": "Агата Харкнесс",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
     {
       "id": "kn-010f9849479c51dc",
       "name": "Агент Веном (Флэш Томпсон)",
@@ -278,14 +270,6 @@
     {
       "id": "kn-18b4b63f170c8a39",
       "name": "Бен Харгривз",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-e79562afd6160a7d",
-      "name": "Бессмертный",
       "sources": [
         "user-prompt"
       ],
@@ -580,14 +564,6 @@
       "image": null
     },
     {
-      "id": "kn-5e2a858f9bc55e70",
-      "name": "Вонг",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-d2bc3de4495ad078",
       "name": "Ворон (Эрик Дрейвен)",
       "sources": [
@@ -614,14 +590,6 @@
     {
       "id": "kn-d5fbe6b76b326c87",
       "name": "Высший Эволюционер",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-917c261433ea840f",
-      "name": "Вэньву",
       "sources": [
         "user-prompt"
       ],
@@ -718,14 +686,6 @@
     {
       "id": "kn-85a0de495bece409",
       "name": "Горгон",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-1edd56757a31be9d",
-      "name": "Горр Убийца богов",
       "sources": [
         "user-prompt"
       ],
@@ -868,14 +828,6 @@
       "image": null
     },
     {
-      "id": "kn-e36b15271ef6c9c2",
-      "name": "Джессика Джонс",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-70428d973888be15",
       "name": "Джордан Ли",
       "sources": [
@@ -934,14 +886,6 @@
     {
       "id": "kn-df2c7c11671fe958",
       "name": "Доктор Драккен (Дрю Теодор Липски)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-3da3614d8b96b5bd",
-      "name": "Домино (Нина Турман)",
       "sources": [
         "user-prompt"
       ],
@@ -1062,14 +1006,6 @@
     {
       "id": "kn-93bc8a667e043718",
       "name": "Железный Торговец (Обадия Стейн)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-e6c231818c26057f",
-      "name": "Женщина-Халк (Дженнифер Уолтерс)",
       "sources": [
         "user-prompt"
       ],
@@ -1364,14 +1300,6 @@
       "image": null
     },
     {
-      "id": "kn-72b5beb531200ed5",
-      "name": "Кейбл (Нейтан Саммерс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-1537032d81660b42",
       "name": "Кейси Джонс",
       "sources": [
@@ -1404,24 +1332,8 @@
       "image": null
     },
     {
-      "id": "kn-feda8595bde71af6",
-      "name": "Киллмонгер (Н’Джадака)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-af4f69d03625a191",
       "name": "Ким Пять-с-плюсом",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-c205c992a9c73ef4",
-      "name": "Кимико Миясиро",
       "sources": [
         "user-prompt"
       ],
@@ -1540,14 +1452,6 @@
       "image": null
     },
     {
-      "id": "kn-819fe573e728f7a4",
-      "name": "Королева Мэйв (Мэгги Шоу)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-e001b7e6aa4cfbaa",
       "name": "Королева Пчёл (Хлоя Буржуа)",
       "sources": [
@@ -1590,14 +1494,6 @@
     {
       "id": "kn-c0e8c073665147ad",
       "name": "Красная Женщина-Халк (Бетти Росс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-aa05e9df38ca4406",
-      "name": "Красный Страж (Алексей Шостаков)",
       "sources": [
         "user-prompt"
       ],
@@ -1894,14 +1790,6 @@
     {
       "id": "kn-01ce666a3333ba2f",
       "name": "Лунная девочка (Лунелла Лафайет)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-06314007f26877d7",
-      "name": "Люк Кейдж",
       "sources": [
         "user-prompt"
       ],
@@ -2372,14 +2260,6 @@
       "image": null
     },
     {
-      "id": "kn-c5cffb9e60232cdf",
-      "name": "Один",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-a4b683ea292a63d3",
       "name": "Окойе",
       "sources": [
@@ -2518,14 +2398,6 @@
     {
       "id": "kn-650f9bff377f5c9f",
       "name": "Пикси (Меган Гвинн)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-8ebdbb17ba6bbb11",
-      "name": "Пипец (Дэйв Лизевски)",
       "sources": [
         "user-prompt"
       ],
@@ -2732,14 +2604,6 @@
       "image": null
     },
     {
-      "id": "kn-c66926463fdd285e",
-      "name": "Рекс Сплоуд (Рекс Слоун)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-97e3371f76514289",
       "name": "Рена Руж (Аля Сезер)",
       "sources": [
@@ -2750,14 +2614,6 @@
     {
       "id": "kn-59d9571cc37201ce",
       "name": "Рита Репульса",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-e7811b1e3559a65b",
-      "name": "Робот (Рудольф Коннерс)",
       "sources": [
         "user-prompt"
       ],
@@ -2790,14 +2646,6 @@
     {
       "id": "kn-b7437ee25974f71c",
       "name": "Ронан Обвинитель",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-e1ffb5431842e249",
-      "name": "Росомаха (Лора Кинни)",
       "sources": [
         "user-prompt"
       ],
@@ -3412,14 +3260,6 @@
       "image": null
     },
     {
-      "id": "kn-0037dc1078ac2a33",
-      "name": "Убивашка (Минди Маккриди)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-25fa1dae35460832",
       "name": "Уильям Страйкер",
       "sources": [
@@ -3532,14 +3372,6 @@
       "image": null
     },
     {
-      "id": "kn-9f682b46a3d3f617",
-      "name": "Фреон (Люциус Бест)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-5646fe12904928d8",
       "name": "Фубуки",
       "sources": [
@@ -3582,14 +3414,6 @@
     {
       "id": "kn-be847241132d56f9",
       "name": "Хамелеон (Дмитрий Смердяков)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-4aa04a3894d5c154",
-      "name": "Хеймдалль",
       "sources": [
         "user-prompt"
       ],
@@ -3740,14 +3564,6 @@
       "image": null
     },
     {
-      "id": "kn-f82824440e879efd",
-      "name": "Чёрная вдова (Елена Белова)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-2f3d350dfa50aaf7",
       "name": "Чёрный Гром (Блэкагар Болтагон)",
       "sources": [
@@ -3804,14 +3620,6 @@
       "image": null
     },
     {
-      "id": "kn-8bed960ec035100d",
-      "name": "Шан-Чи",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-1b5cc7af74a7350d",
       "name": "Ши-Ра (Адора)",
       "sources": [
@@ -3838,14 +3646,6 @@
     {
       "id": "kn-dd51639390702984",
       "name": "Шрик (Фрэнсис Бэррисон)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-07be88ac3f26b640",
-      "name": "Штормфронт (Клара Райзингер)",
       "sources": [
         "user-prompt"
       ],
@@ -3916,14 +3716,6 @@
       "image": null
     },
     {
-      "id": "kn-b7e03c48d6e1eb8c",
-      "name": "Электра (Электра Начиос)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-40e901b8daf3c8cd",
       "name": "Эллисон Харгривз",
       "sources": [
@@ -3978,6 +3770,156 @@
         "user-prompt"
       ],
       "image": null
+    },
+    {
+      "id": "kn-092dcafe4739ea34",
+      "name": "Семь смертных грехов",
+      "sources": [
+        "dc-personazhi.docx"
+      ],
+      "image": null,
+      "universe": "DC",
+      "exclusionReason": "Removed by owner 2026-11-14"
+    },
+    {
+      "id": "kn-1cc6eb4347ef0f66",
+      "name": "Бэймакс",
+      "sources": [
+        "user-approved-addition"
+      ],
+      "image": null,
+      "universe": "Город героев",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-a3c1b4d821b86d8c",
+      "name": "Генос",
+      "sources": [
+        "user-prompt"
+      ],
+      "image": null,
+      "universe": "One Punch Man",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-1def5c07d1ab3c98",
+      "name": "Джек-Джек Парр",
+      "sources": [
+        "user-prompt"
+      ],
+      "image": null,
+      "universe": "Суперсемейка",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-0cb6110fba904a34",
+      "name": "Мистер Исключительный (Боб Парр)",
+      "sources": [
+        "user-prompt"
+      ],
+      "image": null,
+      "universe": "Суперсемейка",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-636f105b5514aec1",
+      "name": "Сайтама",
+      "sources": [
+        "user-prompt"
+      ],
+      "image": null,
+      "universe": "One Punch Man",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-7f4117e11b3735fd",
+      "name": "Сейлор Мун (Усаги Цукино)",
+      "sources": [
+        "user-prompt"
+      ],
+      "image": null,
+      "universe": "Сейлор Мун",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-40f12360ed228276",
+      "name": "Синдром (Бадди Пайн)",
+      "sources": [
+        "user-prompt"
+      ],
+      "image": null,
+      "universe": "Суперсемейка",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-1c8e38f363746ad1",
+      "name": "Фиалка Парр",
+      "sources": [
+        "user-prompt"
+      ],
+      "image": null,
+      "universe": "Суперсемейка",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-9f682b46a3d3f617",
+      "name": "Фреон (Люциус Бест)",
+      "sources": [
+        "user-prompt"
+      ],
+      "image": null,
+      "universe": "Суперсемейка",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-7aa27e0fa08efa44",
+      "name": "Хиро Хамада",
+      "sources": [
+        "user-approved-addition"
+      ],
+      "image": null,
+      "universe": "Город героев",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-d509f173500fa5bf",
+      "name": "Шастик Парр",
+      "sources": [
+        "user-prompt"
+      ],
+      "image": null,
+      "universe": "Суперсемейка",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-e12b57a787a7e55f",
+      "name": "Эластика (Хелен Парр)",
+      "sources": [
+        "user-prompt"
+      ],
+      "image": null,
+      "universe": "Суперсемейка",
+      "exclusionReason": "Owner removal 2026-11-14: anime / Incredibles / Big Hero 6"
+    },
+    {
+      "id": "kn-0d29ba50e0d067f6",
+      "name": "Волчица",
+      "sources": [
+        "dc-personazhi.docx"
+      ],
+      "image": null,
+      "universe": "DC",
+      "exclusionReason": "Owner removal 2026-11-14: no suitable portrait"
+    },
+    {
+      "id": "kn-706c82983f6eac18",
+      "name": "Флекс Менталло (Роковой патруль)",
+      "sources": [
+        "dc-personazhi.docx"
+      ],
+      "image": null,
+      "universe": "DC",
+      "exclusionReason": "Owner removal 2026-11-14: no suitable portrait"
     }
   ]
 }

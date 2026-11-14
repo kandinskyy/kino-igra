@@ -303,3 +303,40 @@
  .kn-card-voters{top:auto;bottom:7px;left:3px;right:3px}
 }
 
+/* Portrait board: the secret face is rendered only from the server's projection. */
+.kn-board{max-width:1060px;margin-inline:auto}
+.kn-board .kn-card{display:block;aspect-ratio:2/3;min-height:0;padding:0;perspective:1000px;overflow:visible;isolation:isolate;animation:none;background:#eee9df}
+.kn-portrait-flipper{position:absolute;inset:0;display:block;border-radius:inherit;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.2,.75,.2,1)}
+.kn-portrait-front,.kn-portrait-back{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border-radius:inherit;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.kn-portrait-front{background:#eee9df;color:#152033}
+.kn-portrait-back{transform:rotateY(180deg);background:inherit;color:inherit;flex-direction:column;gap:12px;padding:12px 9px 42px}
+.kn-card.revealed .kn-portrait-flipper,.kn-card.leader-card .kn-portrait-flipper{transform:rotateY(180deg)}
+.kn-card.leader-card .kn-portrait-flipper{transition:none}
+.kn-card.color-blue .kn-portrait-back{background:#0872c8;color:#fff}
+.kn-card.color-red .kn-portrait-back{background:#d12d49;color:#fff4f3}
+.kn-card.color-black .kn-portrait-back{background:#171923;color:#fff0d2}
+.kn-card.color-neutral .kn-portrait-back{background:#b7bac1;color:#66512b}
+.kn-portrait-color-label{font:600 clamp(8px,.7vw,10px)/1.2 Oswald,sans-serif;letter-spacing:.06em}
+.kn-portrait-image{display:block;width:100%;height:100%;object-fit:cover}
+.kn-portrait-caption{position:absolute;inset:auto 0 0;display:flex;align-items:flex-end;justify-content:center;min-height:58%;padding:32px 8px 39px;color:#fff;font:500 clamp(12px,1.1vw,17px)/1.18 Oswald,sans-serif;text-align:center;text-wrap:balance;overflow-wrap:anywhere;background:linear-gradient(transparent,#05091199 35%,#050911ed);opacity:0;transition:opacity .22s ease}
+.kn-card:hover .kn-portrait-caption,.kn-card:focus-visible .kn-portrait-caption,.kn-card.has-votes .kn-portrait-caption{opacity:1}
+.kn-portrait-fallback{padding:10px 8px 38px;color:#152033;font:600 clamp(11px,1.1vw,17px)/1.2 Oswald,sans-serif;text-align:center;overflow-wrap:anywhere}
+.kn-portrait-caption.is-fallback{display:none}
+.kn-card.ready-card .kn-portrait-front{background:#18243a}
+.kn-card.has-votes::after{content:'';position:absolute;left:5px;right:5px;bottom:34px;height:3px;z-index:3;border-radius:2px;background:#1688e5;pointer-events:none}
+.kn-card.has-votes.vote-red::after{background:#eb405a}
+.kn-board .kn-card-voters{z-index:3;bottom:8px;flex-wrap:wrap;max-height:25px;gap:2px;overflow:auto;scrollbar-width:thin}
+.kn-card-confirmation{border-radius:0 0 8px 8px}
+@media(hover:none),(pointer:coarse){.kn-portrait-caption{opacity:1}}
+@media(max-width:760px){
+ .kn-screen .kn-clue-bar{position:static}
+ .kn-portrait-caption{opacity:1;font-size:clamp(9px,2.1vw,13px);line-height:1.12;padding:20px 3px 29px}
+ .kn-portrait-back{padding:7px 3px 29px;gap:5px}
+ .kn-portrait-back .kn-card-name{font-size:clamp(9px,2.1vw,13px);line-height:1.12}
+ .kn-portrait-color-label{font-size:7px;letter-spacing:0}
+ .kn-board .kn-card-avatar{width:17px;height:17px}
+ .kn-board .kn-card-voters{bottom:7px;max-height:18px}
+ .kn-card.has-votes::after{bottom:27px;height:2px}
+}
+@media(prefers-reduced-motion:reduce){.kn-portrait-flipper,.kn-portrait-caption{transition:none}}
+

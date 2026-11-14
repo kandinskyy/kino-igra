@@ -1,6 +1,7 @@
 import {useEffect, useId, useRef} from 'react';
 import './foyer-atmosphere.css';
 import {usePagePosters} from './page-posters.js';
+import RecoveringPoster from '../../src/components/RecoveringPoster.jsx';
 
 const POSTER_FALLBACK='/poster-placeholder.svg';
 const NATIVE={width:1672,height:941};
@@ -16,7 +17,7 @@ const WINDOW_CLIP=WINDOW_GLASS.map(points=>'M '+points.map(([x,y])=>`${x/NATIVE.
 
 function PosterFrame({side,movie}){
   return <div className={`foyer-poster foyer-poster-${side}`} data-poster-id={movie?.id} data-poster-title={movie?.title}>
-    <img className="foyer-poster-image is-visible" src={movie?.posterUrl||POSTER_FALLBACK} alt={movie?`Постер: ${movie.title}`:'Кинопостер'} draggable="false" onError={e=>{if(!e.currentTarget.src.endsWith(POSTER_FALLBACK))e.currentTarget.src=POSTER_FALLBACK;}}/>
+    <RecoveringPoster className="foyer-poster-image is-visible" src={movie?.posterUrl||POSTER_FALLBACK} alt={movie?`Постер: ${movie.title}`:'Кинопостер'} draggable="false"/>
   </div>;
 }
 

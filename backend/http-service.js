@@ -12,7 +12,21 @@ const downloadPoster = (file, size) => axios.get(`https://image.tmdb.org/t/p/w${
 module.exports = ({ app, server, movies, fetchPoster = downloadPoster }) => {
   const dist = path.join(__dirname, '../frontend/dist');
   const cache = new Map(), pending = new Map();
+  const posterQueue = [];
+  let activePosters = 0;
   let bytes = 0;
+  // Keep upstream concurrency bounded without rejecting normal multi-player bursts.
+  // `pending` includes queued work and coalesces identical file/size requests.
+  const schedulePoster = (file, size) => new Promise((resolve, reject) => {
+    const run = async () => {
+      activePosters++;
+      try { resolve(await fetchPoster(file, size)); }
+      catch (error) { reject(error); }
+      finally { activePosters--; posterQueue.shift()?.(); }
+    };
+    if (activePosters < 16) run();
+    else posterQueue.push(run);
+  });
   const posterFiles = new Set(movies.map(m => m.posterUrl));
   app.get('/api/preview-movies', (req, res) => {
     const pool = movies.filter(m => m.posterUrl?.startsWith('/api/poster/'));
@@ -34,6 +48,11 @@ module.exports = ({ app, server, movies, fetchPoster = downloadPoster }) => {
     if (!/^[a-zA-Z0-9_-]+\.(jpg|png|webp)$/.test(file) || !posterFiles.has('/api/poster/' + file)) return res.sendStatus(404);
     const size = req.query.w ?? '500';
     if (typeof size !== 'string' || !['185', '342', '500'].includes(size)) return res.sendStatus(400);
+    // User-supplied replacement: serve locally without depending on the removed TMDB record.
+    if (file === 'm407-user.png') {
+      return res.set('Cache-Control', 'public, max-age=31536000, immutable')
+        .sendFile(path.join(__dirname, '../ops/poster-seed/m407-user.png'));
+    }
     const cacheKey = size + '/' + file;
     try {
       let entry = cache.get(cacheKey);
@@ -41,8 +60,8 @@ module.exports = ({ app, server, movies, fetchPoster = downloadPoster }) => {
       if (entry) { cache.delete(cacheKey); cache.set(cacheKey, entry); }
       if (!entry) {
         if (!pending.has(cacheKey)) {
-          if (pending.size >= 16) return res.status(503).set('Retry-After', '2').end();
-          pending.set(cacheKey, fetchPoster(file, size).then(r => {
+          if (pending.size >= 128) return res.status(503).set('Retry-After', '2').set('Cache-Control', 'no-store').end();
+          pending.set(cacheKey, schedulePoster(file, size).then(r => {
             if (!/^image\/(jpeg|png|webp)/.test(r.headers['content-type'] || '')) throw Error('Invalid image');
             const result = { buffer: Buffer.from(r.data), type: r.headers['content-type'] };
             while (cache.size && bytes + result.buffer.length > 32 * 1024 * 1024) {

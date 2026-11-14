@@ -18,12 +18,12 @@
 }
 
 .full-cinema .full-game-screen .roster-player.current-critic {
-  background: #f08a9410;
-  box-shadow: inset 0 0 0 1px #f08a9430;
+  background: transparent;
+  box-shadow: none;
 }
 
 .full-cinema .full-game-screen .roster-player.current-critic strong {
-  color: #f3a0a6;
+  color: var(--critic-neon);
 }
 
 .full-cinema .full-game-screen .roster-player .ready-check {
@@ -108,6 +108,24 @@
 
 .full-cinema .full-game-screen .reveal-card .movie-poster img {
   border-radius: 5px;
+}
+
+.full-cinema .full-game-screen .movie-card:last-child {
+  padding-right: 14px;
+  border-right: 1px solid transparent;
+}
+
+.full-cinema .full-game-screen .movie-card .movie-poster {
+  width: min(100%, clamp(140px, 23.3333vh, 306.667px));
+  height: auto;
+  aspect-ratio: 2 / 3;
+  margin-inline: auto;
+}
+
+.full-cinema .full-game-screen .movie-card .movie-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .full-cinema .full-game-screen .reveal-card.guess-hit .movie-poster img {

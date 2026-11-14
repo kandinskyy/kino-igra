@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "file": "1B2YJCYyRudISmfSWCRfc95gAtq.jpg",
+      "sha256": "9c49247bc7425f7edcd991dbee34d37e3a13d25687b10f56b4ccd9906b7773d1",
+      "bytes": 128385,
+      "movieId": "tmdb-movie-464052",
+      "title": "Чудо-женщина: 1984 (2020)",
+      "tmdbId": 464052,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/1B2YJCYyRudISmfSWCRfc95gAtq.jpg"
+    },
+    {
+      "file": "1DU4MXFZkCDn9ZjsRgjk6r07qxq.jpg",
+      "sha256": "e22aad58ae0f4fcfef6ed05ac6432adbc17f95025f941ffe2398fadaf9b695e4",
+      "bytes": 118165,
+      "movieId": "tmdb-tv-75450",
+      "title": "Титаны (2018 - 2023)",
+      "tmdbId": 75450,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/1DU4MXFZkCDn9ZjsRgjk6r07qxq.jpg"
+    },
+    {
+      "file": "2Wk2yPr4SWvIsUmn6HahPISOw5E.jpg",
+      "sha256": "d1ee8e328f8453e17c5a697464df8f885f0d858acade99d6cd47aebf893cd3f0",
+      "bytes": 74305,
+      "movieId": "tmdb-tv-62126",
+      "title": "Люк Кейдж (2016 - 2018)",
+      "tmdbId": 62126,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/2Wk2yPr4SWvIsUmn6HahPISOw5E.jpg"
+    },
+    {
+      "file": "2YJXKSlNmf9WWmic0usBIo0x5s5.jpg",
+      "sha256": "c63578d3cb8596cdf648feb2a214362f7fb61418108344cf002a1bef8f302250",
+      "bytes": 97948,
+      "movieId": "tmdb-tv-114472",
+      "title": "Секретное вторжение (2023 - 2023)",
+      "tmdbId": 114472,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/2YJXKSlNmf9WWmic0usBIo0x5s5.jpg"
+    },
+    {
+      "file": "4AZco6uSdog5NbvJ6ILqnCveV8I.jpg",
+      "sha256": "e663c2cba272fdc40b583ba0b11315b81a2db1c548e3a5d8827655cec85c66e2",
+      "bytes": 122533,
+      "movieId": "tmdb-movie-68721",
+      "title": "Железный человек 3 (2013)",
+      "tmdbId": 68721,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/4AZco6uSdog5NbvJ6ILqnCveV8I.jpg"
+    },
+    {
+      "file": "4ULbCH7RO1bkCCsBEI9gAOm9cWp.jpg",
+      "sha256": "bedecd5ed1b2ba8c829ee7e2c927a5e5b0f7dffa89cace07655d5de24f416c0b",
+      "bytes": 115817,
+      "movieId": "tmdb-movie-1250",
+      "title": "Призрачный гонщик (2007)",
+      "tmdbId": 1250,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/4ULbCH7RO1bkCCsBEI9gAOm9cWp.jpg"
+    },
+    {
+      "file": "5M5f2qGojFc6eCSXs9FITA5jF8f.jpg",
+      "sha256": "b2f4058d4cf2df77e7e3684eb7e3971087110517e4b5481bb50202bf13da84c0",
+      "bytes": 106392,
+      "movieId": "tmdb-tv-85271",
+      "title": "ВандаВижн (2021 - 2021)",
+      "tmdbId": 85271,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/5M5f2qGojFc6eCSXs9FITA5jF8f.jpg"
+    },
+    {
+      "file": "5r85N1iOnHFoWkyC0EeOw9aEqOW.jpg",
+      "sha256": "79af72949a5e8178f6da6b8ac6fe91516cb98f2d1973aebbff8ed8e0e8e72ae6",
+      "bytes": 106761,
+      "movieId": "tmdb-movie-363088",
+      "title": "Человек-муравей и Оса (2018)",
+      "tmdbId": 363088,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/5r85N1iOnHFoWkyC0EeOw9aEqOW.jpg"
+    },
+    {
+      "file": "6C6ku1McHHOdSxWcZi830hoeaoY.jpg",
+      "sha256": "4e91183478e79c4174d602f367b284fec8207fbb54a06b16daefda610cfe0d91",
+      "bytes": 106377,
+      "movieId": "tmdb-movie-1452",
+      "title": "Возвращение Супермена (2006)",
+      "tmdbId": 1452,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/6C6ku1McHHOdSxWcZi830hoeaoY.jpg"
+    },
+    {
+      "file": "6xe7rhjTkVxLGRzwipL8VpXpz0l.jpg",
+      "sha256": "2e48206b1e9baf0b9f70a3cf4a3b6da95978d424ccb320162dfbceeb8525e8b5",
+      "bytes": 87537,
+      "movieId": "tmdb-movie-8536",
+      "title": "Супермен 2 (1980)",
+      "tmdbId": 8536,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/6xe7rhjTkVxLGRzwipL8VpXpz0l.jpg"
+    },
+    {
+      "file": "7K54OG3m8AJCC9yUCOc4DHG3kmw.jpg",
+      "sha256": "31933585820679c58752868cf8114ff61ce6be3cf9fc3bebdf8e0cdd8a68ca46",
+      "bytes": 76966,
+      "movieId": "tmdb-tv-38472",
+      "title": "Джессика Джонс (2015 - 2019)",
+      "tmdbId": 38472,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/7K54OG3m8AJCC9yUCOc4DHG3kmw.jpg"
+    },
+    {
+      "file": "7tfFwoh5gtATf0yFloSVnlgFQdj.jpg",
+      "sha256": "a100373fe7acc3a999ea8fa84d20bb995cf259f18317994f8191b8a06c91b560",
+      "bytes": 68253,
+      "movieId": "tmdb-tv-62688",
+      "title": "Супергёрл (2015 - 2021)",
+      "tmdbId": 62688,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/7tfFwoh5gtATf0yFloSVnlgFQdj.jpg"
+    },
+    {
+      "file": "7tJjv7vPBhG2pzcTIMgGBV1mL4w.jpg",
+      "sha256": "77f6ecebdaf41b329f1872e210b1d2a09a993b903ec637551bf0d93896f1477c",
+      "bytes": 104249,
+      "movieId": "tmdb-movie-297761",
+      "title": "Отряд самоубийц (2016)",
+      "tmdbId": 297761,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/7tJjv7vPBhG2pzcTIMgGBV1mL4w.jpg"
+    },
+    {
+      "file": "887tIQVg619TdJVnlQfqPmk8Na6.jpg",
+      "sha256": "d925004bbda67d78ed95e12ea937fc14aab532f50969c9b021faade85447d055",
+      "bytes": 65529,
+      "movieId": "tmdb-movie-526896",
+      "title": "Морбиус (2022)",
+      "tmdbId": 526896,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/887tIQVg619TdJVnlQfqPmk8Na6.jpg"
+    },
+    {
+      "file": "8BoKsen8orEAiFWCmQkwmONjuTX.jpg",
+      "sha256": "ba65aeaf1c73a6b0fbcc41c3acbaeaa9e65c198bb18f188520866c3f2a414faf",
+      "bytes": 107263,
+      "movieId": "tmdb-movie-640146",
+      "title": "Человек-муравей и Оса: Квантомания (2023)",
+      "tmdbId": 640146,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/8BoKsen8orEAiFWCmQkwmONjuTX.jpg"
+    },
+    {
+      "file": "8Gyl0fknqiZeCLm9XitxCXQmEL9.jpg",
+      "sha256": "31769a7624d9af18ef5139d973fcd1e99370094b38e9c09eb8d99551db5ce87c",
+      "bytes": 110193,
+      "movieId": "tmdb-movie-335983",
+      "title": "Веном (2018)",
+      "tmdbId": 335983,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/8Gyl0fknqiZeCLm9XitxCXQmEL9.jpg"
+    },
+    {
+      "file": "8WriKzjD9mx2CSuhUVhu1GW9yy6.jpg",
+      "sha256": "f7cbbe151fed5bf0ce092fbd1ba23ff86fbe8a11b4daf359cbdf666a14a24733",
+      "bytes": 99733,
+      "movieId": "tmdb-tv-202555",
+      "title": "Сорвиголова: Рождённый заново (2025 - ...)",
+      "tmdbId": 202555,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/8WriKzjD9mx2CSuhUVhu1GW9yy6.jpg"
+    },
+    {
+      "file": "8xevzZgfa6ed0vVrZ8kwf71py4w.jpg",
+      "sha256": "d738c477bf92a53885a451ed18b3fbe50ad2b26b211b4f7026eee32d392e95f6",
+      "bytes": 52034,
+      "movieId": "tmdb-tv-1412",
+      "title": "Стрела (2012 - 2020)",
+      "tmdbId": 1412,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/8xevzZgfa6ed0vVrZ8kwf71py4w.jpg"
+    },
+    {
+      "file": "9VnGpd2rXHikIwznL9I5r9i8TQJ.jpg",
+      "sha256": "aaef5fa1f83d36b7aaa717eb6e391ad4a797c47cba1c8531043ce01335105cc1",
+      "bytes": 72664,
+      "movieId": "tmdb-movie-10195",
+      "title": "Тор (2011)",
+      "tmdbId": 10195,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/9VnGpd2rXHikIwznL9I5r9i8TQJ.jpg"
+    },
+    {
+      "file": "b45kSKCLaGKol4cn3bXpOMFqUE8.jpg",
+      "sha256": "1088119266f860d3e8807f6f59e8f08fef7b676d5e7e9aa5f62dd5371b2f3f8b",
+      "bytes": 112503,
+      "movieId": "tmdb-movie-44912",
+      "title": "Зелёный Фонарь (2011)",
+      "tmdbId": 44912,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/b45kSKCLaGKol4cn3bXpOMFqUE8.jpg"
+    },
+    {
+      "file": "bWQjS9sPZ4H9KMGEPgF0yhrrT9C.jpg",
+      "sha256": "0c6cde6c6643969087d194a7de0013c9be0869409e40b6f33d4d36aa6e2da0bd",
+      "bytes": 96591,
+      "movieId": "tmdb-tv-88396",
+      "title": "Сокол и Зимний Солдат (2021 - 2021)",
+      "tmdbId": 88396,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/bWQjS9sPZ4H9KMGEPgF0yhrrT9C.jpg"
+    },
+    {
+      "file": "c47xj2YlMKPEMbLXlLriZaRnlXu.jpg",
+      "sha256": "d7f66a7e2492bd9656e97b1e85ec9391fc6697f49486e364c79e537e1d6f0d5c",
+      "bytes": 49720,
+      "movieId": "tmdb-tv-61889",
+      "title": "Сорвиголова (2015 - 2018)",
+      "tmdbId": 61889,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/c47xj2YlMKPEMbLXlLriZaRnlXu.jpg"
+    },
+    {
+      "file": "e2f1GaWLkk5Sj7cZMi38mUPXYdt.jpg",
+      "sha256": "10a5110c2201140342756dd181935a489a8c8152970018b32e3f19dbc43a5f94",
+      "bytes": 144893,
+      "movieId": "tmdb-movie-141052",
+      "title": "Лига справедливости (2017)",
+      "tmdbId": 141052,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/e2f1GaWLkk5Sj7cZMi38mUPXYdt.jpg"
+    },
+    {
+      "file": "ebtyQ43I2QSeEJiXYNFgSp4yuYT.jpg",
+      "sha256": "bc18d9e20c35e0b98f6169946496bbd1168b8d03faa600bd41e95b21512947cc",
+      "bytes": 87339,
+      "movieId": "tmdb-movie-436270",
+      "title": "Чёрный Адам (2022)",
+      "tmdbId": 436270,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/ebtyQ43I2QSeEJiXYNFgSp4yuYT.jpg"
+    },
+    {
+      "file": "eP4xdBTyLySFVoXyrbZ4btJeH3n.jpg",
+      "sha256": "6416d01e184cbc8a7089a1a3ef14d4b6e9d2a686be3473d13343445b6d84e772",
+      "bytes": 78123,
+      "movieId": "tmdb-movie-415",
+      "title": "Бэтмен и Робин (1997)",
+      "tmdbId": 415,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/eP4xdBTyLySFVoXyrbZ4btJeH3n.jpg"
+    },
+    {
+      "file": "fuoJC3cL9DaWU0ibgwL2arr9Wtd.jpg",
+      "sha256": "1d4b77f1711988c800c366aeadcd4aab88b6b92aa39a8b7b97eee9d5b8721d68",
+      "bytes": 106814,
+      "movieId": "tmdb-tv-95057",
+      "title": "Супермен и Лоис (2021 - 2024)",
+      "tmdbId": 95057,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/fuoJC3cL9DaWU0ibgwL2arr9Wtd.jpg"
+    },
+    {
+      "file": "gg2FoujYjmG2Oha24sAhd9aogvI.jpg",
+      "sha256": "ae5cb197445b8572fbf29bbd30a28c17143b00f546e24afa98bef71beaeda77a",
+      "bytes": 82380,
+      "movieId": "tmdb-tv-62285",
+      "title": "Защитники (2017 - 2017)",
+      "tmdbId": 62285,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/gg2FoujYjmG2Oha24sAhd9aogvI.jpg"
+    },
+    {
+      "file": "hA5rapmD3Lwv4I981yh6Ct8zvIC.jpg",
+      "sha256": "1e3183e4f90df66c9f39e384a5b745605f0b9674fce8cbce4f8e8746478b8d49",
+      "bytes": 92897,
+      "movieId": "tmdb-movie-297802",
+      "title": "Аквамен (2018)",
+      "tmdbId": 297802,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/hA5rapmD3Lwv4I981yh6Ct8zvIC.jpg"
+    },
+    {
+      "file": "hniUUxofvpNdqThmPpVbLXVlff.jpg",
+      "sha256": "e05f214ae01b866cdaeaad78ae5aa3ae5fa90e025210a0b9fb0e42b3740479c0",
+      "bytes": 78881,
+      "movieId": "tmdb-tv-88329",
+      "title": "Соколиный Глаз (2021 - 2021)",
+      "tmdbId": 88329,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/hniUUxofvpNdqThmPpVbLXVlff.jpg"
+    },
+    {
+      "file": "hu9eGudTohsMTChNbqAlXuiKeIU.jpg",
+      "sha256": "0d915609c7486205df7272f8c02fd58bd06d53c304c527515aad59c0c34af639",
+      "bytes": 85535,
+      "movieId": "tmdb-tv-62127",
+      "title": "Железный кулак (2017 - 2018)",
+      "tmdbId": 62127,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/hu9eGudTohsMTChNbqAlXuiKeIU.jpg"
+    },
+    {
+      "file": "kby3x8wic9Lx4qEfstLu2vFHTVj.jpg",
+      "sha256": "0135e5078dda658651352484febdce7a532e21d96ffd5765e14477a44eb04b9c",
+      "bytes": 162063,
+      "movieId": "tmdb-movie-1930",
+      "title": "Новый Человек-паук (2012)",
+      "tmdbId": 1930,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/kby3x8wic9Lx4qEfstLu2vFHTVj.jpg"
+    },
+    {
+      "file": "khIspz4hW7RyEJag16UKYxI9fuP.jpg",
+      "sha256": "939cab944a1c6efc8080629de121bdc10173bd881b18536023e4a9f32021f448",
+      "bytes": 123814,
+      "movieId": "tmdb-movie-299537",
+      "title": "Капитан Марвел (2019)",
+      "tmdbId": 299537,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/khIspz4hW7RyEJag16UKYxI9fuP.jpg"
+    },
+    {
+      "file": "kTzgnxJngIFxDKhoZr6mEcdASOE.jpg",
+      "sha256": "6c0d486c15560031f28e42f8814350c95d273588c367ccc83965d3b48738d870",
+      "bytes": 77308,
+      "movieId": "tmdb-tv-71663",
+      "title": "Черная молния (2018 - 2021)",
+      "tmdbId": 71663,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/kTzgnxJngIFxDKhoZr6mEcdASOE.jpg"
+    },
+    {
+      "file": "lijlPd9qEw0GcjaczLdmK0BqVKo.jpg",
+      "sha256": "d5a067b6d053265def4d69bad9a4ac1d28979a17b6f2885fd95ec69d891d2828",
+      "bytes": 122313,
+      "movieId": "tmdb-tv-122226",
+      "title": "Эхо (2024 - 2024)",
+      "tmdbId": 122226,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/lijlPd9qEw0GcjaczLdmK0BqVKo.jpg"
+    },
+    {
+      "file": "m0PtSqdeyTeeGmdkvEdMEjjTNZL.jpg",
+      "sha256": "91a27ef98d550bf71e05d2c8bbf303542d56dd3fbd86779f2e61e8958418b641",
+      "bytes": 76234,
+      "movieId": "tmdb-tv-60708",
+      "title": "Готэм (2014 - 2019)",
+      "tmdbId": 60708,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/m0PtSqdeyTeeGmdkvEdMEjjTNZL.jpg"
+    },
+    {
+      "file": "nck5rNe9ywCB0MFHlL3KY4aMBiw.jpg",
+      "sha256": "d840e7e80146cfee09fd7a5c93a65ad66f5ffe67ea7e418063d7cfdabdd9327f",
+      "bytes": 120084,
+      "movieId": "tmdb-tv-79501",
+      "title": "Роковой патруль (2019 - 2023)",
+      "tmdbId": 79501,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/nck5rNe9ywCB0MFHlL3KY4aMBiw.jpg"
+    },
+    {
+      "file": "ngNCHBZgNdbGisLbi1hImGh2SHl.jpg",
+      "sha256": "c0d2ff440c89f09cef16b8c6c90f42cd3e3579742d1551ecfec00d4de352add8",
+      "bytes": 143533,
+      "movieId": "tmdb-movie-559",
+      "title": "Человек-паук 3: Враг в отражении (2007)",
+      "tmdbId": 559,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/ngNCHBZgNdbGisLbi1hImGh2SHl.jpg"
+    },
+    {
+      "file": "nwEVXH05W49gbiry9edl2vDMU1g.jpg",
+      "sha256": "6a86efd32205895fae5fbc29cec1a836dbd41ef776c40314908ae646cb596162",
+      "bytes": 92349,
+      "movieId": "tmdb-tv-92749",
+      "title": "Лунный рыцарь (2022 - 2022)",
+      "tmdbId": 92749,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/nwEVXH05W49gbiry9edl2vDMU1g.jpg"
+    },
+    {
+      "file": "pmjeSQ4NocblwnqFDxk7zXggSQ7.jpg",
+      "sha256": "2644ccf82d4559f64a05f5bb3e3bbc68517192e7d412cb09ce2d032e176ce369",
+      "bytes": 163609,
+      "movieId": "tmdb-movie-71676",
+      "title": "Призрачный гонщик 2 (2011)",
+      "tmdbId": 71676,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/pmjeSQ4NocblwnqFDxk7zXggSQ7.jpg"
+    },
+    {
+      "file": "pZe4xYwDkmxhf3oA8DNEihOW4pW.jpg",
+      "sha256": "b9ee23b39379a2d2d82425eb4641b84f7f83d9a12a9572a47618a2518d5a140d",
+      "bytes": 97381,
+      "movieId": "tmdb-movie-580489",
+      "title": "Веном 2 (2021)",
+      "tmdbId": 580489,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/pZe4xYwDkmxhf3oA8DNEihOW4pW.jpg"
+    },
+    {
+      "file": "r174t1SLtGamhPx3Wwj6f6YSyAi.jpg",
+      "sha256": "b9cdad5e9df29a168c2470580db8f634dda6a1ec62768487f35926a2a2c7d257",
+      "bytes": 84750,
+      "movieId": "tmdb-movie-524434",
+      "title": "Вечные (2021)",
+      "tmdbId": 524434,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/r174t1SLtGamhPx3Wwj6f6YSyAi.jpg"
+    },
+    {
+      "file": "rmII9fsUpfRmuNBhzHtarBOtHnQ.jpg",
+      "sha256": "c9d3c8576179de6c8991851a4a5514c4d105751939e9105c9f0d4173092cad4c",
+      "bytes": 124017,
+      "movieId": "tmdb-movie-76338",
+      "title": "Тор 2: Царство тьмы (2013)",
+      "tmdbId": 76338,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/rmII9fsUpfRmuNBhzHtarBOtHnQ.jpg"
+    },
+    {
+      "file": "rT3JszXFT2C3iYJtXSSL4R0DkU7.jpg",
+      "sha256": "38453f7ca3d8745a30c528f23380db55ed528e5830d755a42a015e19bc96d0e6",
+      "bytes": 94173,
+      "movieId": "tmdb-movie-10138",
+      "title": "Железный человек 2 (2010)",
+      "tmdbId": 10138,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/rT3JszXFT2C3iYJtXSSL4R0DkU7.jpg"
+    },
+    {
+      "file": "s2p9z5CgMKLLqUejFdB4ath6qeU.jpg",
+      "sha256": "b6029699e4030260930daffe761da50c94a50c492d13efba246c755800b56fa6",
+      "bytes": 121879,
+      "movieId": "tmdb-movie-9531",
+      "title": "Супермен 3 (1983)",
+      "tmdbId": 9531,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/s2p9z5CgMKLLqUejFdB4ath6qeU.jpg"
+    },
+    {
+      "file": "s4byZ8CP7NLfH54FV3QF6l0JLSh.jpg",
+      "sha256": "18d2c459c5de553f58ec6105114fdefd2bb937c1332cd36ec895b24e31e15ff5",
+      "bytes": 74360,
+      "movieId": "tmdb-movie-287947",
+      "title": "Шазам! (2019)",
+      "tmdbId": 287947,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/s4byZ8CP7NLfH54FV3QF6l0JLSh.jpg"
+    },
+    {
+      "file": "t2Wy2p0lLg6BjOk10pYhrIiYWrL.jpg",
+      "sha256": "0f2db26275d66e905ff6093c4780a4bb971fd48c224501b8ebe5c44c5eaead7a",
+      "bytes": 105062,
+      "movieId": "tmdb-movie-594767",
+      "title": "Шазам! Ярость Богов (2023)",
+      "tmdbId": 594767,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/t2Wy2p0lLg6BjOk10pYhrIiYWrL.jpg"
+    },
+    {
+      "file": "t2zWZpjdKs7UJ5n2Tn1wgkl5k2E.jpg",
+      "sha256": "78d1aaf0512193e04f553b77f4ea13a32db2e5dbd8eb2bf9b83191c6ed1a168d",
+      "bytes": 35348,
+      "movieId": "tmdb-tv-61550",
+      "title": "Агент Картер (2015 - 2016)",
+      "tmdbId": 61550,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/t2zWZpjdKs7UJ5n2Tn1wgkl5k2E.jpg"
+    },
+    {
+      "file": "uzuKFjiWVQpU6oUkeubrePkz0KR.jpg",
+      "sha256": "617d45a36f4d82b60a8b4b5bdd2796bf08ce9944735df81d2f9d2b742378aa73",
+      "bytes": 95060,
+      "movieId": "tmdb-movie-36648",
+      "title": "Блэйд 3: Троица (2004)",
+      "tmdbId": 36648,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/uzuKFjiWVQpU6oUkeubrePkz0KR.jpg"
+    },
+    {
+      "file": "vn0OIQIDLVlCSSW3VMURUyQU57x.jpg",
+      "sha256": "7eb1553df465930440d44324bce7b6ece63b51bf1e6695ce155753f03916813c",
+      "bytes": 105731,
+      "movieId": "tmdb-movie-166424",
+      "title": "Фантастическая Четвёрка (2015)",
+      "tmdbId": 166424,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/vn0OIQIDLVlCSSW3VMURUyQU57x.jpg"
+    },
+    {
+      "file": "vRb7EUXQZFIWNye7y661mvTVP6O.jpg",
+      "sha256": "1323de251479df81da357887eb57c753ca2e4732bd7a87d8cc146315cd5daa2e",
+      "bytes": 123800,
+      "movieId": "tmdb-movie-9738",
+      "title": "Фантастическая четвёрка (2005)",
+      "tmdbId": 9738,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/vRb7EUXQZFIWNye7y661mvTVP6O.jpg"
+    },
+    {
+      "file": "vSt6VdhvT9gUa5wc6rkYYAlJpQJ.jpg",
+      "sha256": "be6a925eacb959557a39d470b2650fa2db6e9e6fa2ba9893328d6d96f7fbd348",
+      "bytes": 45649,
+      "movieId": "tmdb-tv-1403",
+      "title": "Агенты «Щ.И.Т.» (2013 - 2020)",
+      "tmdbId": 1403,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/vSt6VdhvT9gUa5wc6rkYYAlJpQJ.jpg"
+    },
+    {
+      "file": "vYvuKMkUWVW4UuPAE5vSmm5orBB.jpg",
+      "sha256": "78a3d5c7d2c695405be0eb12d13b1aa4776fedfe06e5309245db38e65e5f0c08",
+      "bytes": 94371,
+      "movieId": "tmdb-movie-1979",
+      "title": "Фантастическая четвёрка: Вторжение Серебряного сёрфера (2007)",
+      "tmdbId": 1979,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/vYvuKMkUWVW4UuPAE5vSmm5orBB.jpg"
+    },
+    {
+      "file": "wSphEs4KKbewWC01NBtmCJnlZ7y.jpg",
+      "sha256": "c2cabb00db19368cef02d6ce78710257264e127cccb5ceec67b87b4fd5e60cb5",
+      "bytes": 162898,
+      "movieId": "tmdb-movie-505642",
+      "title": "Чёрная Пантера: Ваканда навеки (2022)",
+      "tmdbId": 505642,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/wSphEs4KKbewWC01NBtmCJnlZ7y.jpg"
+    },
+    {
+      "file": "wUlX8npglxkoj8OX5eK8HpLoWSj.jpg",
+      "sha256": "98f6d4780a2aef32c9d59554b45ea1e2fa9f07a5d0d7e5811b2d37dbc1dafba8",
+      "bytes": 83724,
+      "movieId": "tmdb-tv-67178",
+      "title": "Каратель (2017 - 2019)",
+      "tmdbId": 67178,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/wUlX8npglxkoj8OX5eK8HpLoWSj.jpg"
+    },
+    {
+      "file": "xFZSUkpgnGQx9L5jMVhSUYkHFgP.jpg",
+      "sha256": "9adbc47eb01ae0029eeca19928aaa24b329c15e68af466299695de45c1bf028b",
+      "bytes": 122397,
+      "movieId": "tmdb-tv-62643",
+      "title": "Легенды завтрашнего дня (2016 - 2022)",
+      "tmdbId": 62643,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/xFZSUkpgnGQx9L5jMVhSUYkHFgP.jpg"
+    },
+    {
+      "file": "xWA0Av3mO7uH2bqGU7QMfckY9si.jpg",
+      "sha256": "3aaf80ff0621f8aab6cf94757f99e57f333fa92aaed80446e3eb1e1f8732e978",
+      "bytes": 101825,
+      "movieId": "tmdb-movie-616037",
+      "title": "Тор: Любовь и гром (2022)",
+      "tmdbId": 616037,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/xWA0Av3mO7uH2bqGU7QMfckY9si.jpg"
+    },
+    {
+      "file": "y23Sx4XJWgEbBY3LoVPX5kFw4YD.jpg",
+      "sha256": "0e6b932727a13333867e6e5676f48b54077d0076e5df36d39e61789a66e454d7",
+      "bytes": 77473,
+      "movieId": "tmdb-movie-11411",
+      "title": "Супермен 4: В поисках мира (1987)",
+      "tmdbId": 11411,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/y23Sx4XJWgEbBY3LoVPX5kFw4YD.jpg"
+    },
+    {
+      "file": "ydQMjes6xheS1kC0lJ6DZl54Yva.jpg",
+      "sha256": "624a5193f4f5f4a6921ed35de4964d177b2f5fa4aeb04bbad3c55852f2639288",
+      "bytes": 160792,
+      "movieId": "tmdb-movie-102382",
+      "title": "Новый Человек-паук: Высокое напряжение (2014)",
+      "tmdbId": 102382,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/ydQMjes6xheS1kC0lJ6DZl54Yva.jpg"
+    },
+    {
+      "file": "yQumBMAuJOhr3xJ34qqoUAoOxGi.jpg",
+      "sha256": "8ef8a81dc5c4152162915c4496091b108b581f01ce44ef164d8b1e47c43b8900",
+      "bytes": 82429,
+      "movieId": "tmdb-movie-414",
+      "title": "Бэтмен навсегда (1995)",
+      "tmdbId": 414,
+      "sourceUrl": "https://image.tmdb.org/t/p/w500/yQumBMAuJOhr3xJ34qqoUAoOxGi.jpg"
+    },
+    {
+      "file": "m407-user.png",
+      "sha256": "12dc9f4bb5264da0a4ff3c8229919c1287f47290d97ccd64c9091c6e9c68ed4e",
+      "bytes": 541045,
+      "movieId": "m407",
+      "title": "Властелин Колец: Братва и кольцо (2002)",
+      "source": "user-provided"
+    }
+  ]
+}

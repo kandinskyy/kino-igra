@@ -25,7 +25,7 @@ export default function MatchScores({ game: g, me, animation: a }) {
     >
       {visible.map((p) => (
         <div
-          className={`match-score-row ${!g.hiddenMode && g.mode === "opinion" && p.id === g.criticId ? "current-critic" : ""}`}
+          className={`match-score-row ${!g.hiddenMode && g.mode === "opinion" && p.id === g.criticId ? "current-critic" : ""} ${g.state==='reveal'&&g.mode==='opinion'&&g.isPerfect?.[p.id]?'perfect-player':''}`}
           style={criticNameStyle(p.color)}
           key={p.id}
           data-score-id={p.id}

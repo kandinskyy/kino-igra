@@ -20,5 +20,5 @@ export function criticNameStyle(color) {
   let hue=0;
   if (delta) hue=max===r?((g-b)/delta)%6:max===g?(b-r)/delta+2:(r-g)/delta+4;
   hue=(hue*60+360)%360;
-  return {'--critic-neon':`hsl(${Math.round(hue)} 100% 72%)`};
+  return {'--player-name-color':robotColor(color),'--critic-neon':`hsl(${Math.round(hue)} 100% 72%)`};
 }

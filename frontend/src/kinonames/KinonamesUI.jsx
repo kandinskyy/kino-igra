@@ -4,6 +4,7 @@ import {useGame} from '../GameContext.jsx';
 import {defaultKinonamesSettings, mergeKinonamesSettings} from './settings.js';
 import {useKinonamesAudio} from './useKinonamesAudio.js';
 import {Avatar} from '../components/Identity.jsx';
+import portraits from './portraits.json';
 import './kinonames.css';
 
 export function KinonamesSettings({value, editable, onSave, compact = false}) {
@@ -209,10 +210,15 @@ export function KinonamesScreen() {
             const cardVoting=count>0&&model.phase==='guess';
             const voterIds=Object.entries(model.votes||{}).filter(([,id])=>id===card.id).map(([id])=>id);
             const name=card.name||'Новая карточка';
+            const portrait=portraits[card.id];
             return <button key={card.id} type="button" className={`kn-card ${readyPhase?'ready-card':''} ${showSecret?'leader-card':''} ${revealed?'revealed':''} ${color&&(!readyPhase||revealed)?`color-${color}`:''} ${isSelected?'voted':''} ${cardVoting?'has-votes':''} ${model.phase==='guess'&&model.activeTeam==='red'?'vote-red':''}`} aria-label={readyPhase?'Карточка скрыта до начала партии':`${name}${color&&(revealed||showSecret)?`, ${colorLabel(color)}`:''}${revealed?', открыта':''}${count?`, голосов: ${count}`:''}`} aria-pressed={leader?undefined:isSelected} disabled={showSecret||revealed||readyPhase||!canVote||busy} onClick={()=>cardPress(card)}>
-              <span className="kn-card-name">{readyPhase?'':name}</span>
+              <span className="kn-portrait-flipper" aria-hidden="true">
+                <span className="kn-portrait-front">
+                  {!readyPhase&&!showSecret&&<CardPortrait key={card.id} portrait={portrait} name={name}/>}
+                </span>
+                <span className="kn-portrait-back"><span className="kn-card-name">{readyPhase?'':name}</span>{color&&<span className="kn-portrait-color-label">{colorLabel(color)}</span>}</span>
+              </span>
               {voterIds.length>0&&<span className="kn-card-voters" aria-label={`${voterIds.length} голосов`}>{voterIds.map(id=>{const voter=playerById[id];return voter?<span className="kn-card-avatar" key={id} title={voter.nickname} aria-label={`Голос: ${voter.nickname}`}><Avatar player={voter}/></span>:null;})}</span>}
-              {color&&revealed&&<span className="kn-card-team">{colorLabel(color)}</span>}
               {model.confirmation?.cardId===card.id&&<span className={`kn-card-confirmation ${model.activeTeam==='red'?'red':'blue'}`} role="progressbar" aria-label={`Карточка откроется через ${left??3} секунды`} aria-valuemin="0" aria-valuemax="3" aria-valuenow={displayNow==null?0:Math.max(0,3-Math.min(3,(model.confirmation.deadline-displayNow)/1000))}><span style={{'--kn-confirm-progress':`${displayNow==null?0:Math.max(0,Math.min(100,(1-(model.confirmation.deadline-displayNow)/3000)*100))}%`}}/></span>}
             </button>;
           })}
@@ -232,6 +238,14 @@ export function KinonamesScreen() {
     </dialog>
     <button className="kn-exit-room" onClick={async()=>{if(await showConfirm('Выйти из комнаты и вернуться в главное меню?',{title:'Выйти из игры',confirmText:'Выйти'}))leaveGame();}}>Выйти из комнаты</button>
   </main>;
+}
+
+function CardPortrait({portrait,name}) {
+  const [failed,setFailed]=useState(false);
+  return <>
+    {portrait&&!failed?<img className="kn-portrait-image" src={portrait.src} alt="" width="360" height="540" decoding="async" style={{objectPosition:portrait.objectPosition||'50% 50%'}} onError={()=>setFailed(true)}/>:<span className="kn-portrait-fallback">{name}</span>}
+    <span className={`kn-portrait-caption${!portrait||failed?' is-fallback':''}`}>{name}</span>
+  </>;
 }
 
 function TeamSidebar({team,players,assignments,history,remaining,active}){

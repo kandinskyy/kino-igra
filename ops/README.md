@@ -22,6 +22,15 @@ normal gameplay does not contact Render or TMDB for these posters. Run the
 preloader with `sharp` installed in `/opt/overrated-tools`; reruns skip complete
 files. Future catalog additions must include their local poster files too.
 
+For subsequent releases, bundle new originals in `ops/poster-seed/` with the
+`manifest.json` SHA-256 and byte size. `poster-cache.cjs` verifies those seeds,
+creates only missing 185/342/500 variants with the already installed Sharp, and
+checks every current catalog poster exists in all three sizes. Existing nonempty
+cache files are preserved. It does not fetch images, change nginx, or restart a
+service. `cinema-release.sh` runs this preflight before swapping the live frontend
+or restarting the application; an incomplete cache blocks the release. Additive
+new files do not prevent rollback to the previous catalog.
+
 `firstbyte-smoke.cjs` checks the actual nginx endpoint, three-player gameplay,
 history and a real `systemctl restart` with session restoration. Run it only
 before admitting players because it restarts the service.

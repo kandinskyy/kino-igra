@@ -48,6 +48,10 @@ test -s frontend/.cinema-next/prototype/night-club/assets/cinema-foyer.png
 test -s frontend/.cinema-next/prototype/full-cinema/assets/spiral-portal.png
 test -s frontend/.cinema-next/prototype/night-club/assets/Oswald.ttf
 test -s frontend/.cinema-next/index.html
+# nginx serves posters from its separate disk cache. Refuse release if a new
+# catalog entry has neither cached variants nor a checksum-verified bundled seed.
+# This is additive only: existing files remain valid for rollback to older code.
+node ops/poster-cache.cjs
 [[ ! -d frontend/dist/assets ]] || cp -an frontend/dist/assets/. frontend/.cinema-next/assets/
 [[ ! -d frontend/dist ]] || mv frontend/dist "$backup/previous-live-dist"
 mv frontend/.cinema-next frontend/dist

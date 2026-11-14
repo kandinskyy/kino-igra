@@ -1,0 +1,35 @@
+{
+  "version": 3,
+  "updated": "2026-11-14",
+  "style": "comic-first-with-animation-and-live-action-fallbacks",
+  "visualPriority": [
+    "comic illustration",
+    "recognizable animation still",
+    "recognizable live-action character portrait"
+  ],
+  "allowedVisuals": [
+    "comic illustration",
+    "recognizable animation still",
+    "recognizable live-action character portrait"
+  ],
+  "excludedVisuals": [
+    "anime",
+    "poster text",
+    "watermark",
+    "wrong character or mantle holder"
+  ],
+  "candidateProviders": [
+    "superheroapi",
+    "comicvine",
+    "tvmaze"
+  ],
+  "tvmazeAllowedShowTypes": [
+    "Animation",
+    "Scripted"
+  ],
+  "excludedProviders": [
+    "anilist"
+  ],
+  "manualStyleReviewRequired": true,
+  "notes": "Owner priority: comics > animation > film/TV. Live-action portraits are allowed fallbacks. Provider metadata alone does not establish actual visual style. Use recognizable costume and exact identity; retain explicit rejections."
+}

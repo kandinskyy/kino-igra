@@ -61,7 +61,7 @@ function GroupedBallots({game:g,movie,me}) {
     const r=rating(p), isCritic=opinion&&p.id===g.criticId;
     const points=opinion ? (!isCritic&&r===g.criticRatings?.[movie.id]?1:0) : Math.max(0,(g.roundDetails?.[movie.id]?.[r]?.length||0)-1);
     const auto=isCritic?g.criticAuto?.[movie.id]:g.autoRatings?.[p.id]?.[movie.id];
-    return <li key={p.id} className={(featured?'own-ballot ':'')+(isCritic?'current-critic':'')} style={isCritic?criticNameStyle(p.color):undefined}>
+    return <li key={p.id} className={(featured?'own-ballot ':'')+(isCritic?'current-critic ':'')+(opinion&&g.isPerfect?.[p.id]?'perfect-player':'')} style={criticNameStyle(p.color)}>
       <Avatar player={p}/>
       <span className="ballot-name">{p.nickname}{auto&&<small> · Авто</small>}</span>
       {featured&&<strong className={'ballot-rank rank-'+r}>{r||'—'}</strong>}

@@ -192,7 +192,7 @@ export default function FullGameScreen({settledRevealTitle}) {
       {!g.hiddenMode&&<div className="game-roster">
         {g.players.map((p) => (
           <div
-            className={`roster-player ${!p.connected ? "offline" : ""} ${opinion && p.id === g.criticId ? "current-critic" : ""}`}
+            className={`roster-player ${!p.connected ? "offline" : ""} ${opinion && p.id === g.criticId ? "current-critic" : ""} ${reveal&&opinion&&g.isPerfect?.[p.id]?'perfect-player':''}`}
             style={criticNameStyle(p.color)}
             key={p.id}
           >
@@ -239,11 +239,6 @@ export default function FullGameScreen({settledRevealTitle}) {
               >
                 <div className="movie-poster">
                   <Poster movie={m} priority={index === 0} />
-                  {mine[m.id] && (
-                    <span className={`rank-stamp rank-${mine[m.id]}`}>
-                      {mine[m.id]}
-                    </span>
-                  )}
                 </div>
                 <h2>{m.title.replace(/ \(\d{4}(?: - (?:\d{4}|\.\.\.))?\)$/, "")}</h2>
                 <span className="movie-year">

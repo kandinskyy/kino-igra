@@ -2268,7 +2268,9 @@ svg {
 
 /* Round presentation: shared visual language, no role disclosure in hidden games. */
 
+.roster-player strong,.match-score-row>strong,.film-ballots .ballot-name{color:var(--player-name-color,var(--text))}
 .roster-player.current-critic strong,.match-score-row.current-critic>strong,.current-critic .ballot-name,.critic-name{color:var(--critic-neon);text-shadow:0 0 6px color-mix(in srgb,var(--critic-neon) 80%,transparent),0 0 18px color-mix(in srgb,var(--critic-neon) 48%,transparent)}
+.roster-player.perfect-player strong,.match-score-row.perfect-player>strong,.film-ballots .perfect-player .ballot-name{color:#f4d483;text-shadow:0 0 14px #f4d48355}
 .roster-player>div{min-width:0}.roster-player strong{display:flex;align-items:center;flex-wrap:wrap;gap:4px 0;line-height:1.5}.current-critic .avatar{box-shadow:0 0 0 2px #141e32,0 0 0 4px var(--critic-neon),0 0 14px color-mix(in srgb,var(--critic-neon) 55%,transparent)}
 .round-announcement{position:fixed;inset:0;z-index:1100;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;background:#080e20f5;backdrop-filter:blur(14px);animation:announcement-in .5s ease both,announcement-out .35s ease 3.85s forwards}
 .round-announcement-content{text-align:center;max-width:660px;width:100%}.round-announcement-content h2{font-size:clamp(36px,6vw,76px);line-height:1.1;letter-spacing:-.045em;margin:18px 0 0;color:#edf1ff}.round-announcement-content p{font-size:clamp(15px,1.5vw,19px);color:#b7c4dc;line-height:1.6;margin:0 auto;max-width:470px}.announcement-character{height:260px;display:grid;place-items:center;margin:12px 0}.announcement-character>.character{width:210px;height:260px}.announcement-dismiss{margin-top:30px;color:#d1dcf4;min-height:44px}.round-announcement::before{content:'';position:absolute;inset:30% 0;background:radial-gradient(ellipse,#8b9edc16,transparent 65%);pointer-events:none}.round-announcement-content,.announcement-dismiss{position:relative}

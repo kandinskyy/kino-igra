@@ -1,3 +1,23 @@
+# Current active roster
+
+2026-11-14: **336** (209 DC +127 others). Owner removed DC Волчица and Флекс Менталло due to missing suitable portraits. IDs of remaining records and original source documents are unchanged; removed records retained in catalog.excluded.json. Portrait priority: comics > animation > film/TV.
+
+## Update 2026-11-14 — comics-only direction
+
+Active pool: **338** (211 DC + 127 non-DC). Owner removed One Punch Man (2), Sailor Moon (1), The Incredibles (7), Big Hero 6 (2). Portraits must be comic illustrations, excluding film/TV photos, animation stills and 3D renders; provider metadata alone is insufficient. Historical counts below are retained.
+
+## Update 2026-11-14 — owner removal
+
+Active pool: **350** characters (211 DC + 139 non-DC). Removed Seven Deadly Sins at owner request; original source list retained. Wenwu remains one entry; no duplicate Mandarin exists in active pool. Portrait first-pass review is in design-previews/kinonames-images/multi-source/VISUAL_REVIEW.md.
+
+## Update 2026-11-14 — second approved addition
+
+Active pool: **351** characters (212 DC + 139 non-DC). Added 11 approved characters: six Marvel, Baymax and Hiro Hamada, three Invincible. Elektra Natchios remains distinct from the supplied DC Livewire entry. Existing IDs preserved. Earlier counts below are historical.
+
+## Update 2026-11-14
+
+Active pool: **340** characters (212 DC + 128 non-DC). Added 18 explicitly approved characters; Mandarin/Wenwu approval represented by the film character Wenwu, without an extra Mandarin duplicate. Existing IDs preserved; 24 engine/demo tests pass. Counts below describe the previous revision.
+
 # Kinonames character catalog
 
 ## Active shortlist — 2026-11-13
