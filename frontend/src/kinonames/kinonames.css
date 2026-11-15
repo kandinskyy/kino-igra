@@ -310,8 +310,7 @@
 .kn-portrait-front,.kn-portrait-back{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border-radius:inherit;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .kn-portrait-front{background:#eee9df;color:#152033}
 .kn-portrait-back{transform:rotateY(180deg);background:inherit;color:inherit;flex-direction:column;gap:12px;padding:12px 9px 42px}
-.kn-card.revealed .kn-portrait-flipper,.kn-card.leader-card .kn-portrait-flipper{transform:rotateY(180deg)}
-.kn-card.leader-card .kn-portrait-flipper{transition:none}
+.kn-card.revealed .kn-portrait-flipper{transform:rotateY(180deg)}
 .kn-card.color-blue .kn-portrait-back{background:#0872c8;color:#fff}
 .kn-card.color-red .kn-portrait-back{background:#d12d49;color:#fff4f3}
 .kn-card.color-black .kn-portrait-back{background:#171923;color:#fff0d2}
@@ -346,8 +345,16 @@
 .kn-clue-request-progress{position:relative;isolation:isolate;overflow:hidden;min-width:170px;padding:8px 12px;border-radius:8px;background:#18243a;font-size:.85rem}
 .kn-clue-request-progress>span{position:absolute;inset:0 auto 0 0;background:#385e77;z-index:-1;transition:width .25s linear}
 .kn-screen .kn-board .kn-card.leader-card .kn-portrait-flipper{transition:transform .55s cubic-bezier(.2,.7,.2,1)}
-.kn-screen .kn-board .kn-card.leader-card.portrait-pinned:not(.revealed) .kn-portrait-flipper{transform:rotateY(0deg)}
+.kn-screen .kn-board .kn-card.revealed.portrait-pinned .kn-portrait-flipper,
+.kn-screen .kn-board .kn-card.revealed:focus-visible .kn-portrait-flipper{transform:rotateY(0deg)}
 .kn-opened-mark{position:absolute;z-index:4;bottom:8px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;white-space:nowrap;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.65);color:white;font-size:11px;font-weight:600}
 .kn-board .kn-card.revealed .kn-portrait-back{box-shadow:inset 0 0 0 5px rgba(255,255,255,.2)}
-@media(hover:hover){.kn-screen .kn-board .kn-card.leader-card:not(.revealed):hover .kn-portrait-flipper{transform:rotateY(0deg)}}
+@media(hover:hover){.kn-screen .kn-board .kn-card.revealed:hover .kn-portrait-flipper{transform:rotateY(0deg)}}
 @media(prefers-reduced-motion:reduce){.kn-screen .kn-board .kn-card.leader-card .kn-portrait-flipper{transition:none}}
+
+/* Leaders frame portraits using only their server-projected colors. */
+.kn-board .kn-card:is(.leader-card,.revealed){--kn-frame:#b7bac1;border:3px solid var(--kn-frame);box-shadow:0 3px 16px color-mix(in srgb,var(--kn-frame) 45%,transparent)}
+.kn-board .kn-card:is(.leader-card,.revealed).color-blue{--kn-frame:#1688ef}
+.kn-board .kn-card:is(.leader-card,.revealed).color-red{--kn-frame:#ef3657}
+.kn-board .kn-card:is(.leader-card,.revealed).color-black{--kn-frame:#191c26;box-shadow:0 0 0 1px #858998,0 3px 14px #080a10}
+.kn-card.revealed{cursor:pointer}
