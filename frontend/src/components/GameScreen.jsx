@@ -147,20 +147,6 @@ export default function GameScreen() {
               )}
             </div>
           )}
-          <button
-            className="quiet-button"
-            onClick={async () => {
-              if (
-                await showConfirm(
-                  "Выйти из игры? Вернуться можно из этого браузера.",
-                  { title: "Выйти из игры" },
-                )
-              )
-                leaveGame();
-            }}
-          >
-            Выйти
-          </button>
         </div>
       </div>
       {!opinion && g.pausedDueToDisconnect && (
@@ -238,12 +224,12 @@ export default function GameScreen() {
                 <div className="movie-poster">
                   <Poster movie={m} priority={index === 0} />
                 </div>
-                <h2>{m.title.replace(/ \(\d{4}(?: - (?:\d{4}|\.\.\.))?\)$/, "")}</h2>
+                <h2>{m.kind === "character" ? m.title : m.title.replace(/ \(\d{4}(?: - (?:\d{4}|\.\.\.))?\)$/, "")}</h2>
                 <span className="movie-year">
-                  {m.title.match(/\((\d{4}(?: - (?:\d{4}|\.\.\.))?)\)$/)?.[1] || ""}
+                  {m.kind === "character" ? m.universe : m.title.match(/\((\d{4}(?: - (?:\d{4}|\.\.\.))?)\)$/)?.[1] || ""}
                 </span>
                 {(!opinion ? host : g.isCritic && g.phase === 'critic') && <button className="reroll-button" disabled={pending || g.waitingForPlayers || g.rerolledSlots?.includes(index)} onClick={async () => { setPending(true); await request('reroll_movie', { lobbyId: g.id, movieId: m.id, roundId: g.roundId }); setPending(false); }} aria-label={`Заменить: ${m.title}`}>
-                  {g.rerolledSlots?.includes(index) ? 'Замена использована' : 'Заменить произведение'}
+                  {g.rerolledSlots?.includes(index) ? 'Замена использована' : m.kind === "character" ? 'Заменить персонажа' : 'Заменить произведение'}
                 </button>}
                 <div
                   className="rank-options"

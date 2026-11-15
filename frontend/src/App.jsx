@@ -11,6 +11,7 @@ import { Cloud } from "./components/Identity";
 import { prepareGameAudio } from "./utils/gameAudio";
 import { KinonamesScreen } from "./kinonames/KinonamesUI.jsx";
 import WaitingRoom from './components/WaitingRoom.jsx';
+import RoomExit from "./components/RoomExit.jsx";
 export default function App() {
   const { gameState, player, isConnected, connectionMessage, reconnect } =
     useGame();
@@ -28,10 +29,13 @@ export default function App() {
       <ModalDialog />
       <div className={`site-shell ${allVoted ? "ready-theme" : ""}`}>
         <header className="site-header">
-          <span className="brand">
-            <Cloud />
-            OVERRATED
-          </span>
+          <div className="site-header-brand">
+            <span className="brand">
+              <Cloud />
+              OVERRATED
+            </span>
+            <RoomExit />
+          </div>
           <div className="header-actions">
           {(!gameState || gameState.state === "lobby" || gameState.state === "game_over") && <SupportDevelopment />}
           {gameState && (

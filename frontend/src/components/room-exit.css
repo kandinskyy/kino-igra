@@ -1,0 +1,31 @@
+.room-exit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  gap: 7px;
+  min-height: 38px;
+  padding: 7px 11px;
+  border: 1px solid #a2adff55;
+  border-radius: 8px;
+  background: #101724a8;
+  color: #e7e1d8;
+  font: inherit;
+  font-size: 12px;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+}
+.room-exit.room-exit svg { width: 15px; height: 15px; stroke-width: 2; }
+.room-exit.room-exit span { font: inherit; letter-spacing: normal; }
+.room-exit:hover { background: #25314b; border-color: #a2adff; color: #fff; }
+.room-exit:focus-visible { outline: 2px solid #a2adff; outline-offset: 3px; }
+.site-header-brand { display: inline-flex; align-items: center; gap: 16px; min-width: 0; }
+.entrance-brand .room-exit, .study-brand .room-exit { margin-left: clamp(2px, .5vw, 8px); }
+@media (max-width: 760px) {
+  .room-exit { min-width: 40px; min-height: 40px; padding: 8px; }
+  .room-exit.room-exit span { display: none; }
+  .room-exit.room-exit svg { width: 17px; height: 17px; }
+}
+@media (prefers-reduced-motion: reduce) { .room-exit { transition: none; } }

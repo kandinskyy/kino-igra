@@ -5,6 +5,7 @@ import {flushSync} from 'react-dom';
 import {CloudRain, Play} from 'lucide-react';
 import {useGame} from '../../src/GameContext.jsx';
 import SupportDevelopment from '../../src/components/SupportDevelopment.jsx';
+import RoomExit from '../../src/components/RoomExit.jsx';
 import ModalDialog from '../../src/components/ModalDialog.jsx';
 import {storage} from '../../src/utils/storage.js';
 
@@ -131,7 +132,7 @@ export default function FullEntrance(){
       {loadedError&&<p className="entrance-load-error" role="alert">Не удалось загрузить фон. Обновите страницу.</p>}
       {inLobby&&(mobile?<div className="lobby-arrival is-mobile"><CinemaLobby onStart={enterGame} startDisabled={!isConnected||gameState.players.filter(p=>p.connected).length<2}/><CinemaChat/></div>:<ScreenPassage onRequestStart={completeGameTransition?enterGame:undefined} autoStart={gameTransitionPending} onEntered={completeGameTransition||enterGame} startDisabled={!isConnected||gameState.players.filter(p=>p.connected).length<2} vortexTextureUrl="/prototype/full-cinema/assets/spiral-portal.png"/>)}
     </section>
-    <div className="entrance-header-frame"><header className="entrance-masthead"><div className="entrance-brand"><CloudRain aria-hidden="true"/><span>OVERRATED</span></div><SupportDevelopment/></header></div>
+    <div className="entrance-header-frame"><header className="entrance-masthead"><div className="entrance-brand"><CloudRain aria-hidden="true"/><span>OVERRATED</span>{inLobby&&<RoomExit/>}</div><SupportDevelopment/></header></div>
     <ModalDialog/>
   </div>;
 }

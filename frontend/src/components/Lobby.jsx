@@ -11,7 +11,6 @@ export default function Lobby() {
     socket,
     gameState: g,
     player,
-    leaveGame,
     closeLobby,
     showToast,
     showConfirm,
@@ -85,9 +84,6 @@ export default function Lobby() {
           <h1>Комната ожидания</h1>
         </div>
         <div className="heading-actions">
-          <button className="btn-secondary" onClick={leaveGame}>
-            Выйти
-          </button>
           {host && (
             <button
               className="quiet-button danger"

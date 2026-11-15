@@ -11,7 +11,7 @@ import {KinonamesSettings, KinonamesTeams} from '../../src/kinonames/KinonamesUI
 import {defaultKinonamesSettings} from '../../src/kinonames/settings.js';
 
 export default function CinemaLobby({onStart,startDisabled=false}){
-  const {gameState:g,player,socket,leaveGame,closeLobby,showToast,showConfirm}=useGame();
+  const {gameState:g,player,socket,closeLobby,showToast,showConfirm}=useGame();
   const host=g.host===player?.id, me=g.players.find(p=>p.id===player?.id)||player;
   const [busy,setBusy]=useState(false), [categories,setCategories]=useState(g.categories);
   const categoryDialog=useRef(null),rulesDialog=useRef(null);
@@ -39,7 +39,7 @@ export default function CinemaLobby({onStart,startDisabled=false}){
         {host&&p.id!==player?.id&&<div className="player-hover-actions"><button aria-label={`Передать права: ${p.nickname}`} title={p.bot?'Бот не может быть ведущим':'Передать права ведущего'} disabled={!p.connected||p.bot} onClick={()=>manage('transfer_host',p)}><Crown size={15}/></button><button aria-label={`Исключить ${p.nickname}`} title="Исключить" onClick={()=>manage('kick_player',p)}><UserRoundX size={15}/></button></div>}
       </div>)}</div>}
       {kinonames?<KinonamesTeams game={g.kinonames} players={g.players} player={player} settings={kn} onAssign={assignKinonames} compact/>:<CharacterPicker color={me.color} players={g.players} playerId={player.id} availableColors={g.allColors} onSave={color=>request('change_color',{lobbyId:g.id,color})}/>}
-      <footer className="company-footer"><button className="quiet-button" onClick={leaveGame}>Выйти из комнаты</button>{host&&<button className="quiet-button close-room" onClick={async()=>{if(await showConfirm('Закрыть комнату для всех участников?',{title:'Закрыть комнату',confirmText:'Закрыть комнату',isDanger:true}))closeLobby();}}>Закрыть комнату</button>}</footer>
+      {host&&<footer className="company-footer"><button className="quiet-button close-room" onClick={async()=>{if(await showConfirm('Закрыть комнату для всех участников?',{title:'Закрыть комнату',confirmText:'Закрыть комнату',isDanger:true}))closeLobby();}}>Закрыть комнату</button></footer>}
     </section>
     <aside className="arch-panel cinema-settings" aria-labelledby="settings-title">
       <header className="arch-heading"><h2 id="settings-title">Параметры игры</h2></header>

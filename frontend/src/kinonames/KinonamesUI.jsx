@@ -125,7 +125,7 @@ export function KinonamesTeams({game, players=[], player, settings=defaultKinona
 function secondsLeft(deadline,now) { return deadline==null?null:Math.max(0,Math.ceil((deadline-now)/1000)); }
 
 export function KinonamesScreen() {
-  const {gameState:g,player,socket,showToast,showConfirm,leaveGame}=useGame();
+  const {gameState:g,player,socket,showToast}=useGame();
   const model=g?.kinonames?.game;
   const assignments=model?.assignments||EMPTY_ASSIGNMENTS;
   const mine=assignments[player?.id]||{};
@@ -135,6 +135,8 @@ export function KinonamesScreen() {
   const [clueWord,setClueWord]=useState('');
   const [clueCount,setClueCount]=useState('1');
   const [busy,setBusy]=useState(false);
+  const [pinned,setPinned]=useState({});
+  useEffect(()=>setPinned({}),[model?.gameId,mine.leader]);
   const roleDialog=useRef(null);
   const serverOffset=useRef(0);
   useEffect(()=>{if(Number.isFinite(model?.serverNow))serverOffset.current=model.serverNow-Date.now();},[model?.serverNow]);
@@ -177,6 +179,10 @@ export function KinonamesScreen() {
     try{const result=await socket.timeout(10000).emitWithAck('restart_game',g.id);if(!result?.success)throw Error(result?.message||'Не удалось подготовить новую партию');}
     catch(e){showToast(e.message||'Не удалось подготовить новую партию','error');}
   }
+  async function returnToLobby(){
+    try{const result=await socket.timeout(10000).emitWithAck('kinonames_return_lobby',{lobbyId:g.id});if(!result?.success)throw Error(result?.message||'Не удалось вернуться в лобби');}
+    catch(e){showToast(e.message,'error');}
+  }
   const connected=(g.players||[]).filter(p=>p.connected!==false&&!p.waiting);
   const playerById=Object.fromEntries(connected.map(p=>[p.id,p]));
   const showTimer=variant==='competitive'&&(timerDeadline!=null||!!model.leaderGrace);
@@ -188,6 +194,7 @@ export function KinonamesScreen() {
     <div className="kn-clue-bar" aria-live="polite">
       {model.clue?<><span className="kn-clue-label">Подсказка</span><strong>{model.clue.word} — {model.clue.count}</strong><span>от {model.clue.team==='red'?'красной':'синей'} команды</span></>:<span>{readyPhase?'Карточки и роли перемешаны':model.leaderGrace?'Таймер остановлен на время перезахода':'Ждём первую подсказку'}</span>}
       {ownRole.traitor&&<span className="kn-secret-role"><ShieldAlert size={14}/> Ваша секретная роль: предатель</span>}
+      {variant==='coop'&&<span className="kn-clues-remaining">Подсказок осталось: <strong>{model.remainingClues}</strong></span>}
       <div className="kn-match-tools"><button className="kn-change-role" type="button" onClick={()=>roleDialog.current?.showModal()}>Сменить роль</button></div>
     </div>
     {model.phase==='finished'&&<section className="kn-result" aria-live="assertive"><h2>{model.result?.winner?(model.result.winner==='blue'?'Синяя команда победила':'Красная команда победила'):'Игра окончена'}</h2><p>{resultReason(model.result?.reason)}</p></section>}
@@ -196,7 +203,11 @@ export function KinonamesScreen() {
       <label>Число<input type="number" min="1" max="25" value={clueCount} onChange={e=>setClueCount(e.target.value)}/></label>
       <button className="btn-primary" disabled={busy||!clueWord.trim()}>{model.clue?'Отправить подсказку':'Дать первую подсказку'}</button>
     </form>}
-    {!leader&&ownRole.team&&model.phase==='guess'&&variant==='coop'&&ownRole.team==='blue'&&<button className="kn-request-clue btn-secondary" disabled={busy||model.remainingClues<1} onClick={()=>action({type:'request_clue'})}>{model.remainingClues>0?'Запросить новую подсказку':'Подсказки закончились — продолжайте угадывать'}</button>}
+    {variant==='coop'&&model.phase==='guess'&&<div className="kn-clue-request">
+      {canVote&&<button className="kn-request-clue btn-secondary" aria-pressed={!!model.clueRequestVotes?.[player?.id]} disabled={busy||model.remainingClues<1} onClick={()=>action({type:'request_clue',selected:!model.clueRequestVotes?.[player?.id]})}>{model.remainingClues<1?'Подсказки закончились — продолжайте угадывать':model.clueRequestVotes?.[player?.id]?'Отменить запрос подсказки':'Запросить новую подсказку'}</button>}
+      {Object.keys(model.clueRequestVotes||{}).length>0&&<span>За новую подсказку: {Object.keys(model.clueRequestVotes).length} / {model.voterIds?.length||0}</span>}
+      {model.clueRequestConfirmation&&<div className="kn-clue-request-progress" role="progressbar" aria-label="Подтверждение новой подсказки" aria-valuemin={0} aria-valuemax={3} aria-valuenow={displayNow==null?0:Math.max(0,Math.min(3,3-(model.clueRequestConfirmation.deadline-displayNow)/1000))}><span style={{width:`${displayNow==null?0:Math.max(0,Math.min(100,(1-(model.clueRequestConfirmation.deadline-displayNow)/3000)*100))}%`}}/>Запрос через {displayNow==null?3:secondsLeft(model.clueRequestConfirmation.deadline,displayNow)} с</div>}
+    </div>}
     <div className={`kn-match-layout ${variant}`}>
       {sideTeams.slice(0,1).map(team=><TeamSidebar key={team} team={team} players={connected} assignments={assignments} history={teamHistories[team]} remaining={model.remaining?.[team]} active={model.activeTeam===team}/>) }
       <section className="kn-match-center">
@@ -211,13 +222,14 @@ export function KinonamesScreen() {
             const voterIds=Object.entries(model.votes||{}).filter(([,id])=>id===card.id).map(([id])=>id);
             const name=card.name||'Новая карточка';
             const portrait=portraits[card.id];
-            return <button key={card.id} type="button" className={`kn-card ${readyPhase?'ready-card':''} ${showSecret?'leader-card':''} ${revealed?'revealed':''} ${color&&(!readyPhase||revealed)?`color-${color}`:''} ${isSelected?'voted':''} ${cardVoting?'has-votes':''} ${model.phase==='guess'&&model.activeTeam==='red'?'vote-red':''}`} aria-label={readyPhase?'Карточка скрыта до начала партии':`${name}${color&&(revealed||showSecret)?`, ${colorLabel(color)}`:''}${revealed?', открыта':''}${count?`, голосов: ${count}`:''}`} aria-pressed={leader?undefined:isSelected} disabled={showSecret||revealed||readyPhase||!canVote||busy} onClick={()=>cardPress(card)}>
+            return <button key={card.id} type="button" className={`kn-card ${readyPhase?'ready-card':''} ${showSecret?'leader-card':''} ${pinned[card.id]?'portrait-pinned':''} ${revealed?'revealed':''} ${color&&(!readyPhase||revealed)?`color-${color}`:''} ${isSelected?'voted':''} ${cardVoting?'has-votes':''} ${model.phase==='guess'&&model.activeTeam==='red'?'vote-red':''}`} aria-label={readyPhase?'Карточка скрыта до начала партии':`${name}${color&&(revealed||showSecret)?`, ${colorLabel(color)}`:''}${revealed?', открыта':''}${count?`, голосов: ${count}`:''}`} aria-pressed={leader?!!pinned[card.id]:isSelected} disabled={revealed||readyPhase||(!showSecret&&!canVote)||busy} onClick={()=>showSecret?setPinned(prev=>({...prev,[card.id]:!prev[card.id]})):cardPress(card)}>
               <span className="kn-portrait-flipper" aria-hidden="true">
                 <span className="kn-portrait-front">
-                  {!readyPhase&&!showSecret&&<CardPortrait key={card.id} portrait={portrait} name={name}/>}
+                  {!readyPhase&&<CardPortrait key={card.id} portrait={portrait} name={name}/>}
                 </span>
                 <span className="kn-portrait-back"><span className="kn-card-name">{readyPhase?'':name}</span>{color&&<span className="kn-portrait-color-label">{colorLabel(color)}</span>}</span>
               </span>
+              {revealed&&<span className="kn-opened-mark"><Check size={14}/> Открыта</span>}
               {voterIds.length>0&&<span className="kn-card-voters" aria-label={`${voterIds.length} голосов`}>{voterIds.map(id=>{const voter=playerById[id];return voter?<span className="kn-card-avatar" key={id} title={voter.nickname} aria-label={`Голос: ${voter.nickname}`}><Avatar player={voter}/></span>:null;})}</span>}
               {model.confirmation?.cardId===card.id&&<span className={`kn-card-confirmation ${model.activeTeam==='red'?'red':'blue'}`} role="progressbar" aria-label={`Карточка откроется через ${left??3} секунды`} aria-valuemin="0" aria-valuemax="3" aria-valuenow={displayNow==null?0:Math.max(0,3-Math.min(3,(model.confirmation.deadline-displayNow)/1000))}><span style={{'--kn-confirm-progress':`${displayNow==null?0:Math.max(0,Math.min(100,(1-(model.confirmation.deadline-displayNow)/3000)*100))}%`}}/></span>}
             </button>;
@@ -228,7 +240,7 @@ export function KinonamesScreen() {
     </div>
     <footer className="kn-game-footer">
       {!finished&&<p>{leader?<><Crown size={15}/> Ведущий команды {mine.team==='red'?'Красной':'Синей'}</>:canVote?<><Users size={15}/> Все игроки вашей команды должны выбрать одну карточку.</>:<><EyeOff size={15}/> {readyPhase?'Карточки скрыты до старта':`Ожидайте хода ${model.activeTeam==='red'?'красной':'синей'} команды.`}</>}</p>}
-      {finished&&<div className="kn-result-actions"><button className="btn-primary" disabled={g.host!==player?.id} onClick={newParty}>Новая партия</button>{g.host!==player?.id&&<p className="kn-setting-note">Ожидаем ведущего, чтобы начать новую партию.</p>}</div>}
+      {finished&&<div className="kn-result-actions"><button className="btn-primary" disabled={g.host!==player?.id} onClick={newParty}>Новая партия</button>{g.host===player?.id&&<button className="btn-secondary" onClick={returnToLobby}>В лобби</button>}{g.host!==player?.id&&<p className="kn-setting-note">Ожидаем ведущего, чтобы начать новую партию.</p>}</div>}
       {readyPhase&&<div className="kn-round-ready"><button type="button" className={`kn-ready-button${readyIds.includes(player?.id)?' selected':''}`} disabled={readyIds.includes(player?.id)||busy} onClick={()=>action({type:'ready'})}>{readyIds.includes(player?.id)?<><Check size={16}/> Вы готовы</>:'Готов'}</button><p className="kn-setting-note">Готовы: {readyIds.length} / {connected.length}</p></div>}
     </footer>
     <dialog ref={roleDialog} className="kn-role-dialog" aria-label="Сменить роль">
@@ -236,7 +248,6 @@ export function KinonamesScreen() {
         <KinonamesTeams game={model} players={g.players||[]} player={player} settings={g.kinonames?.settings||model.settings} readyIds={readyIds} onAssign={async role=>{try{await assignRole(role);if(role.type!=='ready')showToast('Роль обновлена','success');}catch(e){showToast(e.message||'Не удалось сменить роль','error');}}}/>
       </section>
     </dialog>
-    <button className="kn-exit-room" onClick={async()=>{if(await showConfirm('Выйти из комнаты и вернуться в главное меню?',{title:'Выйти из игры',confirmText:'Выйти'}))leaveGame();}}>Выйти из комнаты</button>
   </main>;
 }
 

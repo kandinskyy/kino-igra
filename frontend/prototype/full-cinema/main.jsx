@@ -10,6 +10,7 @@ import CinemaChat from '../night-club/CinemaChat.jsx';
 import FullProvider from './FullProvider.jsx';
 import FullEntrance from './FullEntrance.jsx';
 import BotAdmin from './BotAdmin.jsx';
+import RoomExit from '../../src/components/RoomExit.jsx';
 import {prepareGameAudio} from '../../src/utils/gameAudio.js';
 import '../../src/index.css';
 import '../night-club/style.css';
@@ -34,7 +35,7 @@ export function Cinema(){
  }
  return <div className={`full-cinema round-study round-looks look-light motion-studies`} data-scene={scene}>
   {playing?<div className={`study-run study-game ${g.state==='reveal'?'study-revealed':''} ${g.allVoted&&g.state==='round_start'?'scene-ready':''}`}>
-   <header className="study-masthead"><div className="study-brand"><CloudRain/><div><strong>OVERRATEDKINO</strong><span>Зал {g.id}</span></div></div><SupportDevelopment/></header>
+   <header className="study-masthead"><div className="study-brand"><CloudRain/><div><strong>OVERRATEDKINO</strong><span>Зал {g.id}</span></div><RoomExit/></div><SupportDevelopment/></header>
    <main className="projection-screen"><div key={g.roundId} className="projection-content"><GameScreen settledRevealTitle="Раунд завершён"/></div></main><CinemaChat/><ModalDialog/>
   </div>:<FullEntrance/>}
   <BotAdmin/>

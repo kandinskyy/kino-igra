@@ -25,6 +25,7 @@ export function Poster({
   ...props
 }) {
   const proxied = movie.posterUrl?.startsWith("/api/poster/");
+  const isCharacter = movie.kind === "character";
   const sizes =
     variant === "fan"
       ? "(max-width: 720px) 87px, (max-width: 1100px) 94px, 122px"
@@ -44,8 +45,9 @@ export function Poster({
       height="750"
       decoding="async"
       fetchPriority={priority ? "high" : "auto"}
-      alt={`Постер «${movie.title}»`}
+      alt={isCharacter ? `Портрет «${movie.title}»` : `Постер «${movie.title}»`}
       {...props}
+      style={movie.posterObjectPosition ? { objectPosition: movie.posterObjectPosition, ...props.style } : props.style}
     />
   );
 }

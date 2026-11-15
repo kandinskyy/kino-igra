@@ -54,8 +54,11 @@ test('leader clue consumes one, exhaustion does not end game and prevents furthe
 test('request new clue resets pending votes, retains history, consumes only on publication', () => {
   const { state: s, ps } = setup(); clue(s, ps); select(s, ps, s.board[0]);
   act(s, 'p1', { type: 'request_clue' }, ps, 1300);
+  assert.equal(s.phase, 'guess'); assert.equal(s.confirmation, null);
+  act(s, 'p2', { type: 'request_clue' }, ps, 1300);
+  K.tick(s, ps, 4300);
   assert.equal(s.phase, 'clue'); assert.equal(s.confirmation, null); assert.equal(s.remainingClues, 8);
-  clue(s, ps, 1400); assert.equal(s.remainingClues, 7); assert.equal(s.history.length, 2);
+  clue(s, ps, 4400); assert.equal(s.remainingClues, 7); assert.equal(s.history.length, 2);
 });
 test('coop black loses lives but keeps guessing; all blue wins and zero lives loses', () => {
   const { state: s, ps } = setup(); clue(s, ps);

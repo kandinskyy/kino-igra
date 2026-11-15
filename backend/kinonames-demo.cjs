@@ -44,6 +44,9 @@ function createDemo({now = Date.now(),mode='competitive'} = {}) {
       action(leader.id,{type:'clue',word:game.activeTeam==='blue'?'Сила':'Легенда',count:Math.min(3,game.board.filter(c=>c.color===game.activeTeam&&!c.revealed).length)});
       f.label=`${leader.nickname}: подсказка · ${settings.variant==='coop'?'угадываем без таймера':'минута угадывающим'}`;return f;
     }
+    if(game.clueRequestConfirmation){
+      f.clock=game.clueRequestConfirmation.deadline;K.tick(game,players,f.clock);f.label='Новая подсказка подтверждена командой';return f;
+    }
     if(game.confirmation){
       f.clock=game.confirmation.deadline;const name=game.board.find(c=>c.id===game.confirmation.cardId).name;K.tick(game,players,f.clock);
       f.label=game.phase==='finished'?labelForResult(game):`Открыта карточка: ${name}`;return f;
@@ -51,7 +54,8 @@ function createDemo({now = Date.now(),mode='competitive'} = {}) {
     const coop=game.settings.variant==='coop';
     const open=c=>game.board.some(card=>card.color===c&&card.revealed);
     if(coop&&game.board.filter(c=>c.color==='blue'&&c.revealed).length===3&&game.history.length===1&&game.remainingClues>0){
-      const guesser=players.find(p=>!game.roles[p.id].leader);action(guesser.id,{type:'request_clue'});f.label='Команда запросила новую подсказку';return f;
+      const guesser=players.find(p=>!game.roles[p.id].leader&&!game.clueRequestVotes?.[p.id]);
+      action(guesser.id,{type:'request_clue'});f.label=game.clueRequestConfirmation?'Запрос подсказки · подтверждение 3 секунды':`${guesser.nickname}: запрос новой подсказки`;return f;
     }
     const color=coop?(game.lives>1&&!open('black')&&game.board.some(c=>c.color==='black')?'black':!open('neutral')&&game.board.some(c=>c.color==='neutral')?'neutral':'blue'):
       game.turnId===1?'neutral':game.turnId===2?(open('red')?'neutral':'red'):game.activeTeam;
@@ -87,6 +91,12 @@ function createDemo({now = Date.now(),mode='competitive'} = {}) {
     const id=view==='player'?'blue-1':'blue-leader';
     if(event==='launch_game'){if(id!=='blue-leader')throw Error('Начать игру может только хост');if(current.scene!=='lobby')throw Error('Сначала откройте фойе');K.validateStart(players,settings,current.assignments);load(cursor+1);return;}
     if(event==='restart_game'){if(id!=='blue-leader')throw Error('Новую партию запускает хост');newParty();return;}
+    if(event==='kinonames_return_lobby'){
+      if(id!=='blue-leader')throw Error('Вернуться в лобби может только хост');
+      if(current.game?.phase!=='finished')throw Error('Сначала завершите партию');
+      current.assignments=Object.fromEntries(Object.entries(current.game.roles).map(([id,role])=>[id,{team:role.team,leader:role.leader}]));current.game=null;current.scene='lobby';
+      branch('Возвращение в фойе · настройки игры');return;
+    }
     if(event==='leave_lobby'){load(0,true);return;}
     if(event==='kinonames_action'){if(!current.game)throw Error('Партия ещё не началась');K.act(current.game,id,data.action,players,current.clock);branch('Действие пользователя');return;}
     if(event==='kinonames_settings'){

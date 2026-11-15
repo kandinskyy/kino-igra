@@ -3,5 +3,6 @@
   { "id": "anime", "label": "Аниме" },
   { "id": "series", "label": "Сериалы" },
   { "id": "cartoons", "label": "Мультсериалы" },
-  { "id": "superheroes", "label": "Супергероика", "special": true }
+  { "id": "superheroes", "label": "Супергероика", "special": true },
+  { "id": "superhero_characters", "label": "Супергероика — персонажи", "special": true }
 ]

@@ -101,6 +101,7 @@ function startGame({ players, settings, assignments = {}, catalog, now = Date.no
     gameId: crypto.randomUUID(), settings, roles, phase: ready?'ready':'clue', activeTeam: firstTeam, turnId: 1,
     board: shuffled([...unique.values()], rng).slice(0, 25).map((c, i) => ({ id: c.id, name: c.name, image: c.image || null, color: distribution[i], revealed: false })),
     clue: null, history: [], votes: Object.create(null), confirmation: null,
+    clueRequestVotes: Object.create(null), clueRequestConfirmation: null,
     deadline: ready||coop ? null : now + settings.competitive.clueSeconds * 1000,
     remainingClues: coop ? settings.coop.clues : null, lives: coop ? settings.coop.lives : null,
     result: null, revision: 0, readyIds:[], leaderGrace:null,
@@ -109,11 +110,16 @@ function startGame({ players, settings, assignments = {}, catalog, now = Date.no
 function voters(state, players) {
   return players.filter(p => p.connected !== false && own(state.roles, p.id) && state.roles[p.id].team === state.activeTeam && !state.roles[p.id].leader).map(p => p.id);
 }
+function clearClueRequests(state) {
+  state.clueRequestVotes = Object.create(null); state.clueRequestConfirmation = null;
+}
 function finish(state, winner, reason) {
+  clearClueRequests(state);
   state.phase = 'finished'; state.result = { winner, reason }; state.deadline = null;
   state.votes = Object.create(null); state.confirmation = null; state.leaderGrace=null; state.revision++;
 }
 function nextTurn(state, now) {
+  clearClueRequests(state);
   state.activeTeam = state.activeTeam === 'blue' ? 'red' : 'blue';
   state.phase = 'clue'; state.turnId++; state.clue = null;
   state.votes = Object.create(null); state.confirmation = null; state.leaderGrace=null;
@@ -134,6 +140,7 @@ function changeRole(state, actorId, team, leader, players, now=Date.now()) {
     }
   }
   state.roles[actorId]={...role,team,leader};
+  clearClueRequests(state);
   state.votes=Object.create(null);state.confirmation=null;state.readyIds=[];state.revision++;
   tick(state,players,now);
   return true;
@@ -161,12 +168,14 @@ function leaderConnection(state,players,now){
   }
   // With one remaining guesser, continue without inventing a replacement clue.
   state.phase='guess';state.leaderGrace=null;state.votes=Object.create(null);state.confirmation=null;
+  clearClueRequests(state);
   state.deadline=state.settings.variant==='coop'?null:now+state.settings.competitive.guessSeconds*1000;
   state.revision++;return true;
 }
 function openCard(state, cardId, now) {
   const card = state.board.find(c => c.id === cardId);
   if (!card || card.revealed || state.phase !== 'guess') return false;
+  clearClueRequests(state);
   card.revealed = true; state.votes = Object.create(null); state.confirmation = null; state.revision++;
   const coop = state.settings.variant === 'coop';
   if (card.color === 'black') {
@@ -210,6 +219,30 @@ function reconcileVotes(state, players, now) {
   if (changed) state.revision++;
   return changed;
 }
+function reconcileClueRequests(state, players, now) {
+  // Old persisted games predate this optional vote state.
+  state.clueRequestVotes ||= Object.create(null);
+  const eligible = state.settings.variant === 'coop' && state.phase === 'guess' && state.remainingClues > 0
+    ? voters(state, players) : [];
+  let changed = false;
+  for (const id of Object.keys(state.clueRequestVotes)) {
+    if (!eligible.includes(id)) { delete state.clueRequestVotes[id]; changed = true; }
+  }
+  const unanimous = eligible.length > 0 && eligible.every(id => state.clueRequestVotes[id] === true);
+  const roster = eligible.slice().sort().join('|');
+  if (!unanimous) {
+    if (state.clueRequestConfirmation) { state.clueRequestConfirmation = null; changed = true; }
+  } else if (state.clueRequestConfirmation?.roster === roster) {
+    if (now >= state.clueRequestConfirmation.deadline) {
+      state.phase = 'clue'; state.turnId++; state.votes = Object.create(null); state.confirmation = null;
+      clearClueRequests(state); state.revision++; return true;
+    }
+  } else {
+    state.clueRequestConfirmation = {deadline: now + 3000, roster}; changed = true;
+  }
+  if (changed) state.revision++;
+  return changed;
+}
 function tick(state, players, now = Date.now()) {
   if (state.phase === 'finished') return false;
   if(state.phase==='ready'){
@@ -235,7 +268,10 @@ function tick(state, players, now = Date.now()) {
   if (state.settings.variant === 'competitive' && state.deadline!=null && now >= state.deadline) {
     nextTurn(state, now); return true;
   }
-  if (state.phase === 'guess') return reconcileVotes(state, players, now);
+  if (state.phase === 'guess') {
+    const requestChanged = reconcileClueRequests(state, players, now);
+    return (state.phase === 'guess' && reconcileVotes(state, players, now)) || requestChanged || leaderChanged;
+  }
   return leaderChanged;
 }
 function act(state, actorId, action, players, now = Date.now()) {
@@ -258,18 +294,26 @@ function act(state, actorId, action, players, now = Date.now()) {
     if (state.settings.variant === 'coop' && state.remainingClues <= 0) throw Error('Подсказки закончились');
     const clue = { word: action.word.trim(), count: action.count, team: role.team, turnId: state.turnId };
     state.clue = clue; state.history.push(clue); state.phase = 'guess';
+    clearClueRequests(state);
     if (state.settings.variant === 'coop') state.remainingClues--;
     else state.deadline = now + state.settings.competitive.guessSeconds * 1000;
   } else if (action.type === 'request_clue') {
     if (state.settings.variant !== 'coop' || state.phase !== 'guess' || role.leader) throw Error('Сейчас нельзя запросить подсказку');
     if (state.remainingClues <= 0) throw Error('Подсказки закончились. Продолжайте угадывать по предыдущим подсказкам');
-    state.phase = 'clue'; state.turnId++; state.votes = Object.create(null); state.confirmation = null;
+    if (action.selected !== undefined && typeof action.selected !== 'boolean') throw Error('Некорректный голос за подсказку');
+    state.clueRequestVotes ||= Object.create(null);
+    if (action.selected === false) delete state.clueRequestVotes[actorId];
+    else { state.clueRequestVotes[actorId] = true; delete state.votes[actorId]; }
+    reconcileVotes(state, players, now);
+    reconcileClueRequests(state, players, now);
   } else if (action.type === 'vote') {
     if (role.leader || state.phase !== 'guess') throw Error('Сейчас вы не можете голосовать');
     if (action.cardId !== null && !state.board.some(c => c.id === action.cardId && !c.revealed)) throw Error('Выберите закрытую карточку');
+    if (state.clueRequestVotes) delete state.clueRequestVotes[actorId];
     if (action.cardId === null) delete state.votes[actorId];
     else state.votes[actorId] = action.cardId;
     reconcileVotes(state, players, now);
+    reconcileClueRequests(state, players, now);
   } else throw Error('Неизвестное действие Kinonames');
   state.revision++;
   return true;
@@ -288,6 +332,8 @@ function publicView(state, viewerId, players = []) {
     clue: state.clue ? { ...state.clue } : null, history: state.history.map(c => ({ ...c })),
     votes: { ...state.votes }, voterIds: state.phase === 'guess' ? voters(state, players) : [],
     confirmation: state.confirmation ? { cardId: state.confirmation.cardId, deadline: state.confirmation.deadline } : null,
+    clueRequestVotes: {...state.clueRequestVotes},
+    clueRequestConfirmation: state.clueRequestConfirmation ? {deadline: state.clueRequestConfirmation.deadline} : null,
     deadline: state.deadline, leaderGrace:state.leaderGrace?{...state.leaderGrace}:null,readyIds:[...(state.readyIds||[])],remainingClues: state.remainingClues, lives: state.lives,
     remaining: Object.fromEntries(['blue', 'red'].map(team => [team, state.board.filter(c => c.color === team && !c.revealed).length])),
     result: state.result ? { ...state.result } : null,

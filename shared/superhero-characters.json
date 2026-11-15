@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "kn-f421fb5dff6a5b79",
+    "title": "Абра Кадабра",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f421fb5dff6a5b79.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c206be06e624f0bc",
+    "title": "Агата Харкнесс",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c206be06e624f0bc.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-bba15c009f73894f",
+    "title": "Азраил",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-bba15c009f73894f.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-418b7cea3ebcfd29",
+    "title": "Аквалэд",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-418b7cea3ebcfd29.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-5c3d1c96f5e18610",
+    "title": "Аквамен",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-5c3d1c96f5e18610.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-b5fb3b3c655d5034",
+    "title": "Алая Ведьма (Ванда Максимофф)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b5fb3b3c655d5034.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-04e3414fc6b4bdf2",
+    "title": "Альтрон",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-04e3414fc6b4bdf2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-bfa703066e8f5ed8",
+    "title": "Альфред Пенниуорт",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-bfa703066e8f5ed8.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-d8a8fdfd5983db9e",
+    "title": "Аманда Уоллер",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-d8a8fdfd5983db9e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-b31c24ffcfa8b56a",
+    "title": "Анархия",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b31c24ffcfa8b56a.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c98a9278098d7969",
+    "title": "Анти-Монитор",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c98a9278098d7969.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-784072f9f8417e12",
+    "title": "Апокалипсис (Эн Сабах Нур)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-784072f9f8417e12.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-a58f57336a57237e",
+    "title": "Арес",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a58f57336a57237e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-02e9c31d6814522c",
+    "title": "Арсенал/Спиди",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-02e9c31d6814522c.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f4fb77f169c7ce28",
+    "title": "Атом",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f4fb77f169c7ce28.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f404e7a55cc2f5a4",
+    "title": "Атомная Ева (Саманта Ив Уилкинс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f404e7a55cc2f5a4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Неуязвимый"
+  },
+  {
+    "id": "kn-6d1a67c8eb2e1de2",
+    "title": "Атроцитус",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-6d1a67c8eb2e1de2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-10970c664d0da61b",
+    "title": "Безумие (песочный человек)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-10970c664d0da61b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-3224f1a0c3a90fa1",
+    "title": "Безумный шляпник",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-3224f1a0c3a90fa1.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-a1999fef28481ad7",
+    "title": "Бейн",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a1999fef28481ad7.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-b5ab1bbc216c7dfc",
+    "title": "Белый Дракон",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b5ab1bbc216c7dfc.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-e79562afd6160a7d",
+    "title": "Бессмертный",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e79562afd6160a7d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Неуязвимый"
+  },
+  {
+    "id": "kn-8f8e5f7b8d2506e7",
+    "title": "Биззаро",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8f8e5f7b8d2506e7.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-45402cdae3dd0f66",
+    "title": "Билли Бутчер",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-45402cdae3dd0f66.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пацаны"
+  },
+  {
+    "id": "kn-5d9c3746785908e4",
+    "title": "Бист бой",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-5d9c3746785908e4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-7e3d7cbc246aa3c2",
+    "title": "Бладспорт",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-7e3d7cbc246aa3c2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-5e37a20f33205a1b",
+    "title": "Блэйд (Эрик Брукс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-5e37a20f33205a1b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-f76b763c366b97d1",
+    "title": "Блэкваер",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f76b763c366b97d1.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-745e319d124f82b0",
+    "title": "Болотная тварь",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-745e319d124f82b0.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-377eb33aa0626941",
+    "title": "Большая Барда",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-377eb33aa0626941.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-1d4589292995f650",
+    "title": "Брэйниак",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-1d4589292995f650.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-3580c836f04bc09e",
+    "title": "Бустер Голд",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-3580c836f04bc09e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-d4c765001dc61cdd",
+    "title": "Бэтвумен - Кетрин Кейн",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-d4c765001dc61cdd.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-82c1e16f54aa3316",
+    "title": "Бэтгерл - Барбара Гордон",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-82c1e16f54aa3316.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-a7c4af2bfe6654a2",
+    "title": "Бэтгерл - Кассандра Кейн",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a7c4af2bfe6654a2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-2e6850838dc14814",
+    "title": "Бэтмен - Брюс Уэйн",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-2e6850838dc14814.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-2dbfec4a077f2a22",
+    "title": "Бэтмен - Томас Уэйн",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-2dbfec4a077f2a22.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-65b60b9ce6d71185",
+    "title": "Бэтмен Беспощадный",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-65b60b9ce6d71185.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-cc8ece28b9c96024",
+    "title": "Бэтмен будущего - Терренс «Терри» Макгиннис",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-cc8ece28b9c96024.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-7daefc022becbd17",
+    "title": "Бэтмен который смеется",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-7daefc022becbd17.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-06f7fb8921f20358",
+    "title": "Бэтмен Машина убийства",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-06f7fb8921f20358.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-67da605da400b4d9",
+    "title": "Бэтмен Разрушитель",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-67da605da400b4d9.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-8d685cffc021aad9",
+    "title": "Бэтмен Рассветящий",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8d685cffc021aad9.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-03e05fd4522f31fe",
+    "title": "Вандал Сэвэдж",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-03e05fd4522f31fe.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-819766ff7034514f",
+    "title": "Веном (Эдди Брок)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-819766ff7034514f.webp",
+    "posterObjectPosition": "58% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-ba13d901cb42b0aa",
+    "title": "Вижн",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ba13d901cb42b0aa.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-9ac7f53ffb760cc3",
+    "title": "Виктор Засз",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-9ac7f53ffb760cc3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-cfe9890c84d0f2ee",
+    "title": "Воитель (Джеймс Роудс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-cfe9890c84d0f2ee.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-f77c450889c65728",
+    "title": "Волчок",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f77c450889c65728.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-5e2a858f9bc55e70",
+    "title": "Вонг",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-5e2a858f9bc55e70.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-917c261433ea840f",
+    "title": "Вэньву",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-917c261433ea840f.webp",
+    "posterObjectPosition": "52% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-90af071cc674e929",
+    "title": "Галактус",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-90af071cc674e929.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-1f0aa926e444565a",
+    "title": "Гамбит (Реми Лебо)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-1f0aa926e444565a.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-02b4cf5018eb0bb6",
+    "title": "Гамора",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-02b4cf5018eb0bb6.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-b7e119ddfdf10d94",
+    "title": "Гвен-паук (Гвен Стейси)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b7e119ddfdf10d94.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-153f01249df139b1",
+    "title": "Генерал Зод",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-153f01249df139b1.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-b444349c8dc65ad2",
+    "title": "Гепарда",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b444349c8dc65ad2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-ef64a1dce57ddf4f",
+    "title": "Гиганта",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ef64a1dce57ddf4f.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-abc7b008378b8b96",
+    "title": "Глиноликий - Базиль Карло",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-abc7b008378b8b96.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-1edd56757a31be9d",
+    "title": "Горр Убийца богов",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-1edd56757a31be9d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-20482602e0acb6f2",
+    "title": "Горрила Гродд",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-20482602e0acb6f2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-de4db21308d6c83a",
+    "title": "Грут",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-de4db21308d6c83a.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-3a1a4103f5018c32",
+    "title": "Гэбриел",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-3a1a4103f5018c32.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-faccf0e7deaed1f5",
+    "title": "Дарксайд",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-faccf0e7deaed1f5.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-55552e60275b11b3",
+    "title": "Двуликий - Харви Дент",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-55552e60275b11b3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-dbe96bfd0aa10ac3",
+    "title": "Детстроук",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-dbe96bfd0aa10ac3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-795bb3f44bf4b2cd",
+    "title": "Джаггернаут (Кейн Марко)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-795bb3f44bf4b2cd.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-a7938aac3723db5c",
+    "title": "Джесси Квик",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a7938aac3723db5c.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-e36b15271ef6c9c2",
+    "title": "Джессика Джонс",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e36b15271ef6c9c2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-805527cb4fae9f79",
+    "title": "Джим Гордон",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-805527cb4fae9f79.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-bb16b2e4d76f48a2",
+    "title": "Джин Грей",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-bb16b2e4d76f48a2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-bb27d3f94bf0c319",
+    "title": "Джокер",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-bb27d3f94bf0c319.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-15df47a5ff474595",
+    "title": "Джон константин",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-15df47a5ff474595.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-6acfec7bafdaa981",
+    "title": "Дзюдомастер",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-6acfec7bafdaa981.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-b159ce4074d1158f",
+    "title": "Добрая бабушка",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b159ce4074d1158f.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-60208acef5ab70e2",
+    "title": "Доктор Алхимия",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-60208acef5ab70e2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-755f16f25df68f76",
+    "title": "Доктор Дум (Виктор фон Дум)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-755f16f25df68f76.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-f00bd755dcf5923a",
+    "title": "Доктор Манхэттен",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f00bd755dcf5923a.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-4a5242dee5410e00",
+    "title": "Доктор Осьминог (Отто Октавиус)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-4a5242dee5410e00.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-6b9f053627d1c0b6",
+    "title": "Доктор Смерть",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-6b9f053627d1c0b6.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-3e3e39acb1b94532",
+    "title": "Доктор Стрэндж (Стивен Стрэндж)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-3e3e39acb1b94532.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-856e73c22a6948cc",
+    "title": "Доктор Судьба (песочный человек)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-856e73c22a6948cc.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f9f99fcd245b7bf2",
+    "title": "Доктор Фейт",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f9f99fcd245b7bf2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-47ea0d671f40342b",
+    "title": "Доктор Фосфор",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-47ea0d671f40342b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-3da3614d8b96b5bd",
+    "title": "Домино (Нина Турман)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-3da3614d8b96b5bd.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-a4f23bad5e37c02b",
+    "title": "Донателло",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a4f23bad5e37c02b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Черепашки-ниндзя"
+  },
+  {
+    "id": "kn-0e44fa55c12e9345",
+    "title": "Дормамму",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-0e44fa55c12e9345.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-13bbe912b2692078",
+    "title": "Дракс Разрушитель",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-13bbe912b2692078.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-b518951b6436237f",
+    "title": "Дэдпул (Уэйд Уилсон)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b518951b6436237f.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-4ab49840bfd00c46",
+    "title": "Дэдшот",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-4ab49840bfd00c46.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-804493cf2dfb47d1",
+    "title": "Железный человек (Тони Старк)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-804493cf2dfb47d1.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-9e82224e32f29c7e",
+    "title": "Жена Франкенштейна",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-9e82224e32f29c7e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-7a5cd127bc61eb8d",
+    "title": "Женщина кошка - Селина Кайл",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-7a5cd127bc61eb8d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-e6c231818c26057f",
+    "title": "Женщина-Халк (Дженнифер Уолтерс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e6c231818c26057f.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-f5289d68fff7dc29",
+    "title": "Животно-растительно-минеральный-человек (Роковой патруль)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f5289d68fff7dc29.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-a063df45bda565d4",
+    "title": "Загадочник",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a063df45bda565d4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-ad2f2b915434f05d",
+    "title": "Затанна",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ad2f2b915434f05d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-b0a98a14d80c79f0",
+    "title": "Звёздный Лорд (Питер Квилл)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b0a98a14d80c79f0.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-49db2b129bc8d4d4",
+    "title": "Звездный сапфир",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-49db2b129bc8d4d4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c740eb5f016e2948",
+    "title": "Зверь (Хэнк Маккой)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c740eb5f016e2948.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-899b45159d0e8bf9",
+    "title": "Зеленая стрела",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-899b45159d0e8bf9.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-9085eca55e325c4b",
+    "title": "Зелёный Гоблин (Норман Озборн)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-9085eca55e325c4b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-414ff0ffbbb0ebcd",
+    "title": "Зеленый фонарь - Гай Гарднер",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-414ff0ffbbb0ebcd.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-844cc6fd399ab95b",
+    "title": "Зеленый фонарь - Джон Стюарт",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-844cc6fd399ab95b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-8a77cb0019368f00",
+    "title": "Зеленый фонарь - Кайл Райнер",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8a77cb0019368f00.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-9fe27ff8cc02c022",
+    "title": "Зеленый фонарь - Хэл Джордан",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-9fe27ff8cc02c022.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-56523b185ba3c2bf",
+    "title": "Зимний солдат (Баки Барнс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-56523b185ba3c2bf.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-8d2543a3e4406aeb",
+    "title": "Золотой Глайдер",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8d2543a3e4406aeb.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-e6dd3a9a38cee070",
+    "title": "Зум - Хантер Соломон",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e6dd3a9a38cee070.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-a3e237fb3880a18a",
+    "title": "Ибак",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a3e237fb3880a18a.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-ea0552c6101846ce",
+    "title": "Игрушечник",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ea0552c6101846ce.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-7348e2bf3a854976",
+    "title": "Йонду Удонта",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-7348e2bf3a854976.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-716504e7718a1656",
+    "title": "Капитан Америка (Стив Роджерс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-716504e7718a1656.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-174d684a8d9fbf72",
+    "title": "Капитан Америка (Сэм Уилсон)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-174d684a8d9fbf72.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-8e3111d2d51f6c85",
+    "title": "Капитан Бумеранг",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8e3111d2d51f6c85.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-4613d035b4d27864",
+    "title": "Капитан Марвел (Кэрол Дэнверс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-4613d035b4d27864.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-274d3da4b109efb1",
+    "title": "Капитан Холод",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-274d3da4b109efb1.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-1ec25b9680b881e4",
+    "title": "Каратель (Фрэнк Касл)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-1ec25b9680b881e4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-bc41083a4b058acb",
+    "title": "Кармайн Фальконе",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-bc41083a4b058acb.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-85b34dfa441071de",
+    "title": "Карнаж (Клетус Кэседи)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-85b34dfa441071de.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-e06b799f547a04a3",
+    "title": "Катана",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e06b799f547a04a3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-862806f284169791",
+    "title": "Кей Чаллис “Безумная Джейн” (Роковой патруль)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-862806f284169791.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-72b5beb531200ed5",
+    "title": "Кейбл (Нейтан Саммерс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-72b5beb531200ed5.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-29eb05c34628ee15",
+    "title": "Киборг",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-29eb05c34628ee15.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-d1627111bae7e0ec",
+    "title": "Киборг Супермен",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-d1627111bae7e0ec.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-08e9f20ef7b185cd",
+    "title": "Килворг",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-08e9f20ef7b185cd.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-feda8595bde71af6",
+    "title": "Киллмонгер (Н’Джадака)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-feda8595bde71af6.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-c205c992a9c73ef4",
+    "title": "Кимико Миясиро",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c205c992a9c73ef4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пацаны"
+  },
+  {
+    "id": "kn-ab7d4a16a6004b09",
+    "title": "Кингпин (Уилсон Фиск)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ab7d4a16a6004b09.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-c24ff6697f5b6c26",
+    "title": "Клифф Стил “Роботмен” (Роковой патруль)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c24ff6697f5b6c26.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-fdd680a7c0b61b02",
+    "title": "Коготь",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-fdd680a7c0b61b02.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-15ed66cf3db0a9b6",
+    "title": "Колосс (Пётр Распутин)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-15ed66cf3db0a9b6.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-4389fe7a02b2122e",
+    "title": "Комедиант",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-4389fe7a02b2122e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-39eef13b39ae752b",
+    "title": "Коринфянин",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-39eef13b39ae752b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-819fe573e728f7a4",
+    "title": "Королева Мэйв (Мэгги Шоу)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-819fe573e728f7a4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пацаны"
+  },
+  {
+    "id": "kn-8c376462ba22135e",
+    "title": "Король Акул",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8c376462ba22135e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-d4d335216b614454",
+    "title": "Король вампиров",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-d4d335216b614454.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-974e72399fafddd3",
+    "title": "Красная смерть",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-974e72399fafddd3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-e47740e2492c4afd",
+    "title": "Красный колпак - Джейсон Тодд",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e47740e2492c4afd.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-aa05e9df38ca4406",
+    "title": "Красный Страж (Алексей Шостаков)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-aa05e9df38ca4406.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-10baabaa6e79cd82",
+    "title": "Красный Череп (Иоганн Шмидт)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-10baabaa6e79cd82.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-a7aefc94f209d76b",
+    "title": "Крысолов",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a7aefc94f209d76b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-2c2e15f633165f83",
+    "title": "Купидон",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-2c2e15f633165f83.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c8b8e75407711494",
+    "title": "Ларри Трейнор “Негативный человек” (Роковой патруль)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c8b8e75407711494.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-4d62e7d7d09bcc63",
+    "title": "Ларфлиз",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-4d62e7d7d09bcc63.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-e133c3acc698a2cc",
+    "title": "Ласка",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e133c3acc698a2cc.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-bfe7f308d5c3f025",
+    "title": "Леди Баг (Маринетт Дюпен-Чен)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-bfe7f308d5c3f025.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Леди Баг и Супер-Кот"
+  },
+  {
+    "id": "kn-83f280a96e1e4070",
+    "title": "Леди Шива",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-83f280a96e1e4070.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c0777be0c65df5c2",
+    "title": "Лекс Лютор",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c0777be0c65df5c2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-86cd991877bcf3ac",
+    "title": "Леонардо",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-86cd991877bcf3ac.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Черепашки-ниндзя"
+  },
+  {
+    "id": "kn-430f8209b2c15ee7",
+    "title": "Линчеватель",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-430f8209b2c15ee7.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f3e8839cd0ff1a7d",
+    "title": "Лобо",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f3e8839cd0ff1a7d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c12fdda346bf0a11",
+    "title": "Локи",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c12fdda346bf0a11.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-9cfd20fdb9b754df",
+    "title": "Лунный рыцарь (Марк Спектор)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-9cfd20fdb9b754df.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-06314007f26877d7",
+    "title": "Люк Кейдж",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-06314007f26877d7.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-c48aaff1b3bb8393",
+    "title": "Люцифер",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c48aaff1b3bb8393.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-5a9b9b6805a7b2e3",
+    "title": "Магнето (Эрик Леншерр)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-5a9b9b6805a7b2e3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-a35e6cf6373ffe91",
+    "title": "Максвелл Лорд",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a35e6cf6373ffe91.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-e84df23d60cbeeac",
+    "title": "Малькольм Мерлин",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e84df23d60cbeeac.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-e465d01d57e97dde",
+    "title": "Мантис",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e465d01d57e97dde.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-c7719a59c15d7e92",
+    "title": "Марсианский охотник",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c7719a59c15d7e92.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-9b6e0021e26070da",
+    "title": "Маска (Стэнли Ипкисс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-9b6e0021e26070da.webp",
+    "posterObjectPosition": "50% 48%",
+    "universe": "Маска"
+  },
+  {
+    "id": "kn-232beaeeb3412bc9",
+    "title": "Мастер зеркал",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-232beaeeb3412bc9.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-51b7c6d6431de446",
+    "title": "Мегамозг",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-51b7c6d6431de446.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Мегамозг"
+  },
+  {
+    "id": "kn-b54a276df3e06704",
+    "title": "Медуза",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b54a276df3e06704.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-2c13ddd951c3cf15",
+    "title": "Менбэт",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-2c13ddd951c3cf15.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-58fdaf47049d716a",
+    "title": "Мера",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-58fdaf47049d716a.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c48998570e65cee2",
+    "title": "Мертвец (Deadman)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c48998570e65cee2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-e59cfa6b2c1e0699",
+    "title": "Металло",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e59cfa6b2c1e0699.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-28d36dd67d89f869",
+    "title": "Метаморфо",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-28d36dd67d89f869.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-32b12b27559704d8",
+    "title": "Метромэн",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-32b12b27559704d8.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Мегамозг"
+  },
+  {
+    "id": "kn-adedb97ea870f6ea",
+    "title": "Микеланджело",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-adedb97ea870f6ea.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Черепашки-ниндзя"
+  },
+  {
+    "id": "kn-99f6448a4916c224",
+    "title": "Миротворец",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-99f6448a4916c224.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-32bf408ab682a60b",
+    "title": "Мисс Марсианка",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-32bf408ab682a60b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f55eddfa5b397bc6",
+    "title": "Мистер Миракл",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f55eddfa5b397bc6.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-1389c0fb09276ab9",
+    "title": "Мистер Мксиптлк (это реальное имя, не опечатка)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-1389c0fb09276ab9.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-ad8f6b236a794d76",
+    "title": "Мистер Никто (Роковой патруль)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ad8f6b236a794d76.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-72da7f31edcd64ee",
+    "title": "Мистер Пиг",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-72da7f31edcd64ee.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-06aff6eff2c10f88",
+    "title": "Мистер Террифик",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-06aff6eff2c10f88.webp",
+    "posterObjectPosition": "56% 42%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-8080cbdbd5a463bf",
+    "title": "Мистер Фантастик (Рид Ричардс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8080cbdbd5a463bf.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-b76969abdc8689ff",
+    "title": "Мистер Флор",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b76969abdc8689ff.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-ae66b34b6d7b4b25",
+    "title": "Мистер Фриз - Виктор Фрис",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ae66b34b6d7b4b25.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-bb4eebd0f1927b2f",
+    "title": "Мистерио (Квентин Бек)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-bb4eebd0f1927b2f.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-36bca3363e50803d",
+    "title": "Мистик (Рейвен Даркхолм)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-36bca3363e50803d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-675889d374f6338e",
+    "title": "Мыслитель - Клиффард ДеВо",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-675889d374f6338e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-fe2098655f8a4f1d",
+    "title": "Найтвинг - Дик Грейсон",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-fe2098655f8a4f1d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-538b67c0a59400cf",
+    "title": "Небула",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-538b67c0a59400cf.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-01379827150595ee",
+    "title": "Невидимая Леди (Сьюзан Шторм)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-01379827150595ee.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-b45a08b7508f9e65",
+    "title": "Некрон",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b45a08b7508f9e65.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-2e9330cf7e0d140f",
+    "title": "Неуязвимый (Марк Грейсон)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-2e9330cf7e0d140f.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Неуязвимый"
+  },
+  {
+    "id": "kn-62551a7846ee4c95",
+    "title": "Ник Фьюри",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-62551a7846ee4c95.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-38e426d0687e4638",
+    "title": "Нина Мазурски",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-38e426d0687e4638.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-d323b1af7eee9f39",
+    "title": "Носорог (Алексей Сицевич)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-d323b1af7eee9f39.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-df686f88a6dd35b2",
+    "title": "Ночная сова",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-df686f88a6dd35b2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-a97e55504847dc42",
+    "title": "Ночной Змей (Курт Вагнер)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a97e55504847dc42.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-f9d301067c7d787d",
+    "title": "Огненный Шторм",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f9d301067c7d787d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c5cffb9e60232cdf",
+    "title": "Один",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c5cffb9e60232cdf.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-a594d1c430f9216a",
+    "title": "Озимандия",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a594d1c430f9216a.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c66429c3a9d6fe15",
+    "title": "Омни-Мэн (Нолан Грейсон)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c66429c3a9d6fe15.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Неуязвимый"
+  },
+  {
+    "id": "kn-dca915f5b688e733",
+    "title": "Орлица",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-dca915f5b688e733.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-7e54acc1ce39f1ed",
+    "title": "Орм",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-7e54acc1ce39f1ed.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-73ae65a6c9520072",
+    "title": "Оса (Хоуп ван Дайн)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-73ae65a6c9520072.webp",
+    "posterObjectPosition": "48% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-87ad607779e8b82b",
+    "title": "Отчаяние (песочный человек)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-87ad607779e8b82b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-ed61b2740385bbc2",
+    "title": "Охотница",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ed61b2740385bbc2.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-cf6511797cd55c9d",
+    "title": "Панчлайн",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-cf6511797cd55c9d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-416f7c0f5ae696dc",
+    "title": "Папа Миднайт",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-416f7c0f5ae696dc.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-066b2c924929f728",
+    "title": "Паразит",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-066b2c924929f728.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-721181f1e884dec3",
+    "title": "Параллакс",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-721181f1e884dec3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-9364c2b07b2f96bf",
+    "title": "Пауэргерл",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-9364c2b07b2f96bf.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f32e41f820a8cd6e",
+    "title": "Первый из Падших (Сатана)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f32e41f820a8cd6e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-ad07683bba691ec6",
+    "title": "Песочный человек (Флинт Марко)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ad07683bba691ec6.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-fcd582d9d481c0e5",
+    "title": "Пингвин - Освальд Кобблпотт",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-fcd582d9d481c0e5.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-8ebdbb17ba6bbb11",
+    "title": "Пипец (Дэйв Лизевски)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8ebdbb17ba6bbb11.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пипец"
+  },
+  {
+    "id": "kn-1b62a51de7984a30",
+    "title": "Погодный волшебник",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-1b62a51de7984a30.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-57dd5d444805987d",
+    "title": "Подводный (Кевин Московиц)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-57dd5d444805987d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пацаны"
+  },
+  {
+    "id": "kn-4a827f09d6cf99e1",
+    "title": "Поезд-А (Реджи Франклин)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-4a827f09d6cf99e1.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пацаны"
+  },
+  {
+    "id": "kn-3448f6d1d6593f22",
+    "title": "Порпетуя",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-3448f6d1d6593f22.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-b443443540e75d44",
+    "title": "Призрачный гонщик (Джонни Блейз)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b443443540e75d44.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-1ada323839ebf674",
+    "title": "Прометей",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-1ada323839ebf674.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-77181c723449931a",
+    "title": "Профессор Зум (Обратный Флэш)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-77181c723449931a.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-ee69ecc955cc5ad4",
+    "title": "Профессор Икс (Чарльз Ксавьер)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ee69ecc955cc5ad4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-01857325d94c6d64",
+    "title": "Пугало",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-01857325d94c6d64.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-13d622dbe3a7215b",
+    "title": "Разрушение (песочный человек)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-13d622dbe3a7215b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-6e6699792f09f602",
+    "title": "Ракета",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-6e6699792f09f602.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-b31fcb8178ee9135",
+    "title": "Рас Аль Гул",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b31fcb8178ee9135.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-1f9fb6280e549690",
+    "title": "Рафаэль",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-1f9fb6280e549690.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Черепашки-ниндзя"
+  },
+  {
+    "id": "kn-da5c02e639f1c015",
+    "title": "Рейвен",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-da5c02e639f1c015.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c66926463fdd285e",
+    "title": "Рекс Сплоуд (Рекс Слоун)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c66926463fdd285e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Неуязвимый"
+  },
+  {
+    "id": "kn-f8737f3658ea2f5a",
+    "title": "Рик Флэг",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f8737f3658ea2f5a.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-baf1b9fce82c79ff",
+    "title": "Рита Фарр “Эластичная девушка” (Роковой патруль)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-baf1b9fce82c79ff.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-179ed23f13034d09",
+    "title": "Робин - Дэмиен Уэйн",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-179ed23f13034d09.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-62ccec77b77e9fe0",
+    "title": "Робин - Келли Керри",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-62ccec77b77e9fe0.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f0392dc5aa8f5d89",
+    "title": "Робин - Тим Дрейк",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f0392dc5aa8f5d89.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-e7811b1e3559a65b",
+    "title": "Робот (Рудольф Коннерс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e7811b1e3559a65b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Неуязвимый"
+  },
+  {
+    "id": "kn-a407f773862b4be9",
+    "title": "Роршах",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a407f773862b4be9.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-848f38adab1693b9",
+    "title": "Росомаха (Логан)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-848f38adab1693b9.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-e1ffb5431842e249",
+    "title": "Росомаха (Лора Кинни)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e1ffb5431842e249.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-8a6692ebabf10407",
+    "title": "Ртуть (Пьетро Максимофф)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8a6692ebabf10407.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-8ac6b6a1247a9078",
+    "title": "Саббак",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8ac6b6a1247a9078.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-3358e63f5bf589d6",
+    "title": "Саблезубый (Виктор Крид)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-3358e63f5bf589d6.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-44e69a1d69f15b0d",
+    "title": "Савитар",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-44e69a1d69f15b0d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c5b21017f0bcae93",
+    "title": "Светлячок - Гарфилд Линнс",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c5b21017f0bcae93.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-2ffc7caa720e9ba4",
+    "title": "Себастьян Блад",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-2ffc7caa720e9ba4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-518b59a28b73197d",
+    "title": "Серебряный Сёрфер (Норрин Радд)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-518b59a28b73197d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-f35cb5cedfc973b4",
+    "title": "Синестро",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f35cb5cedfc973b4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-047816b08c3f439c",
+    "title": "Синий жук",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-047816b08c3f439c.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f3fe264a0baef4c8",
+    "title": "Смерть (песочный человек)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f3fe264a0baef4c8.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-a5f7546a3f2bd007",
+    "title": "Соколиный глаз (Клинт Бартон)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a5f7546a3f2bd007.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-a601b5eeeb41a756",
+    "title": "Солдатик (Бен)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a601b5eeeb41a756.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пацаны"
+  },
+  {
+    "id": "kn-63cb541d020644bb",
+    "title": "Соломон Гранди",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-63cb541d020644bb.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f216eb28c8cbfbc4",
+    "title": "Сон/Морфей (песочный человек)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f216eb28c8cbfbc4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-ad2fa394943a4481",
+    "title": "Сорвиголова (Мэтт Мёрдок)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ad2fa394943a4481.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-bbe64387176fd4a5",
+    "title": "Спаун (Эл Симмонс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-bbe64387176fd4a5.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Спаун"
+  },
+  {
+    "id": "kn-8212de093f26aa72",
+    "title": "Сплинтер",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8212de093f26aa72.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Черепашки-ниндзя"
+  },
+  {
+    "id": "kn-46efac3a59468a23",
+    "title": "Старгерл",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-46efac3a59468a23.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f8332e757e4cf12f",
+    "title": "Старлайт (Энни Дженьюэри)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f8332e757e4cf12f.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пацаны"
+  },
+  {
+    "id": "kn-e92acf66508a46b3",
+    "title": "Старфаер",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e92acf66508a46b3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-6cca0e6213643f88",
+    "title": "Статик",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-6cca0e6213643f88.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-5a0a910011188bc7",
+    "title": "Степпенвульф",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-5a0a910011188bc7.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-042cba34f5f5dd34",
+    "title": "Стервятник (Эдриан Тумс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-042cba34f5f5dd34.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-5c58ba4e2655b398",
+    "title": "Стив Тревор",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-5c58ba4e2655b398.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-400c12c0222f4ff0",
+    "title": "Страсть (песочный человек)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-400c12c0222f4ff0.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-45bb786c0ea7c5f0",
+    "title": "Судьба (песочный человек)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-45bb786c0ea7c5f0.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-b4d0ad0573c293ee",
+    "title": "Супер-Кот (Адриан Агрест)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b4d0ad0573c293ee.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Леди Баг и Супер-Кот"
+  },
+  {
+    "id": "kn-f1485b5a6b3cb9ec",
+    "title": "Супербой",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f1485b5a6b3cb9ec.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-8fa95d604142a045",
+    "title": "Супергерл",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8fa95d604142a045.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-cd9dbd02d753aaaf",
+    "title": "Супермен",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-cd9dbd02d753aaaf.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-c23ddd715fac4d07",
+    "title": "Существо (Бен Гримм)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c23ddd715fac4d07.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-6f35b021b2284fed",
+    "title": "Талия Аль Гул",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-6f35b021b2284fed.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-edf245dd86ec6904",
+    "title": "Танос",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-edf245dd86ec6904.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-fb27e0a859d28ed9",
+    "title": "Тёмный Плащ (Кряк Лапчатый)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-fb27e0a859d28ed9.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Тёмный Плащ"
+  },
+  {
+    "id": "kn-2c9391e6d32889d5",
+    "title": "Тор (Тор Одинсон)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-2c9391e6d32889d5.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-0e4f239bd11101d6",
+    "title": "Тригон",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-0e4f239bd11101d6.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-0037dc1078ac2a33",
+    "title": "Убивашка (Минди Маккриди)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-0037dc1078ac2a33.webp",
+    "posterObjectPosition": "68% 48%",
+    "universe": "Пипец"
+  },
+  {
+    "id": "kn-ddc1673a8bba3e9b",
+    "title": "Убийца Крок",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ddc1673a8bba3e9b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-ee0eebe844d4869d",
+    "title": "Убийца мороз",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-ee0eebe844d4869d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-5d9a197c43d25cd3",
+    "title": "Удлиняющийся человек",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-5d9a197c43d25cd3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-1e17127a5aef84fe",
+    "title": "Ультрамен",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-1e17127a5aef84fe.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-49b49d5ba631301b",
+    "title": "Флэш - Барри Аллен",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-49b49d5ba631301b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-11dfec25dad77def",
+    "title": "Флэш - Барт Аллен",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-11dfec25dad77def.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-56b58ec881463f09",
+    "title": "Флэш - Джей Гаррик",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-56b58ec881463f09.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-254e06b3cc143823",
+    "title": "Флэш - Уолли Уэст",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-254e06b3cc143823.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-29341a8d686e299d",
+    "title": "Халк (Брюс Бэннер)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-29341a8d686e299d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-64f88d77f60b9552",
+    "title": "Харл Квин - Харлин Квинзель",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-64f88d77f60b9552.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-1c954d5b3aba84e6",
+    "title": "Хаш",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-1c954d5b3aba84e6.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-4aa04a3894d5c154",
+    "title": "Хеймдалль",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-4aa04a3894d5c154.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-8d427949db9b3e7e",
+    "title": "Хела",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8d427949db9b3e7e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-23a284e92f9ee8d6",
+    "title": "Хеллбой (Анунг Ун Рама)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-23a284e92f9ee8d6.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Хеллбой"
+  },
+  {
+    "id": "kn-12fd9957539f8f42",
+    "title": "Хитвейв",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-12fd9957539f8f42.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-6d97a330c929dcee",
+    "title": "Хоумлендер (Джон)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-6d97a330c929dcee.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пацаны"
+  },
+  {
+    "id": "kn-21e222680923ea39",
+    "title": "Хьюго Стрендж",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-21e222680923ea39.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-aa851f57b05c2ca0",
+    "title": "Хьюи Кэмпбелл",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-aa851f57b05c2ca0.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пацаны"
+  },
+  {
+    "id": "kn-b4f9f68d874547e9",
+    "title": "Хэнкок (Джон Хэнкок)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b4f9f68d874547e9.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Хэнкок"
+  },
+  {
+    "id": "kn-8218849112d2b3fd",
+    "title": "Циклоп (Скотт Саммерс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8218849112d2b3fd.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-23d17453a68534b0",
+    "title": "Цирцея",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-23d17453a68534b0.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-e3141c928527a75b",
+    "title": "Чаровница",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-e3141c928527a75b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-5b5e595ea02f9bd4",
+    "title": "Человек в горошек",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-5b5e595ea02f9bd4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-7815669598e136f3",
+    "title": "Человек-лёд (Бобби Дрейк)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-7815669598e136f3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-5210e2426d7a85b9",
+    "title": "Человек-муравей (Скотт Лэнг)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-5210e2426d7a85b9.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-6b4b247ddc51ce44",
+    "title": "Человек-паук (Майлз Моралес)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-6b4b247ddc51ce44.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-eb8d17723c8000ea",
+    "title": "Человек-паук (Питер Паркер)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-eb8d17723c8000ea.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-dc2403d342215e67",
+    "title": "Человек-факел (Джонни Шторм)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-dc2403d342215e67.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-094c86dd77457824",
+    "title": "Человек-черепаха",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-094c86dd77457824.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-b47c9ad2293303a3",
+    "title": "Человек-Ястреб",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b47c9ad2293303a3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f82824440e879efd",
+    "title": "Чёрная вдова (Елена Белова)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f82824440e879efd.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-d06aace3493083af",
+    "title": "Чёрная вдова (Наташа Романофф)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-d06aace3493083af.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-9945695e9524951e",
+    "title": "Черная канарейка",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-9945695e9524951e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-8bc389247a580039",
+    "title": "Чёрная кошка (Фелиция Харди)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8bc389247a580039.webp",
+    "posterObjectPosition": "23% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-fe8029fdb08cc3d4",
+    "title": "Черная Манта",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-fe8029fdb08cc3d4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-9a27320d95877af3",
+    "title": "Черная Маска",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-9a27320d95877af3.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-9e657bad8743e68f",
+    "title": "Черная молния",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-9e657bad8743e68f.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-935777bd0569c31c",
+    "title": "Чёрная Пантера (Т’Чалла)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-935777bd0569c31c.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-db88497b625180c0",
+    "title": "Черная рука",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-db88497b625180c0.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-f580793832312efe",
+    "title": "Черный Адам",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-f580793832312efe.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-22820726569e8c94",
+    "title": "Черный жук",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-22820726569e8c94.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-8071159988e301c4",
+    "title": "Чёрный Нуар (Эрвинг)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8071159988e301c4.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пацаны"
+  },
+  {
+    "id": "kn-d4eda978cc90b0be",
+    "title": "Черный Флэш",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-d4eda978cc90b0be.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-81986eeab60caa2e",
+    "title": "Чуда девушка",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-81986eeab60caa2e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-97bfb40510357200",
+    "title": "Чудо женщина",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-97bfb40510357200.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-524b2eae73d4da90",
+    "title": "Шазам",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-524b2eae73d4da90.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-8bed960ec035100d",
+    "title": "Шан-Чи",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-8bed960ec035100d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-9c93cda7ef5a4f5d",
+    "title": "Шелковая тень (Хранители)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-9c93cda7ef5a4f5d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-d3efa50524ccee41",
+    "title": "Шельма (Анна-Мария)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-d3efa50524ccee41.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-6ed8447d99d1efcc",
+    "title": "Шреддер (Ороку Саки)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-6ed8447d99d1efcc.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Черепашки-ниндзя"
+  },
+  {
+    "id": "kn-181b57c1cc06032f",
+    "title": "Шторм (Ороро Монро)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-181b57c1cc06032f.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-07be88ac3f26b640",
+    "title": "Штормфронт (Клара Райзингер)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-07be88ac3f26b640.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Пацаны"
+  },
+  {
+    "id": "kn-b7e03c48d6e1eb8c",
+    "title": "Электра (Электра Начиос)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-b7e03c48d6e1eb8c.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-bc670d37ee9389c1",
+    "title": "Электра (livewire)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-bc670d37ee9389c1.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-939af48f126ff59d",
+    "title": "Электро (Макс Диллон)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-939af48f126ff59d.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-c3ac4fc15722d162",
+    "title": "Эль Диабло",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-c3ac4fc15722d162.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-a2fa871781c20828",
+    "title": "Энимал мен",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-a2fa871781c20828.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-85caf88b17e3bf5a",
+    "title": "Эрик Франкенштейн",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-85caf88b17e3bf5a.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-55da7987cbcbe41e",
+    "title": "Этриган",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-55da7987cbcbe41e.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-00b235e07959b4fc",
+    "title": "Ядовитый плющ",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-00b235e07959b4fc.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  },
+  {
+    "id": "kn-fc2e73eb34f3280b",
+    "title": "Ящер (Курт Коннорс)",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-fc2e73eb34f3280b.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "Marvel"
+  },
+  {
+    "id": "kn-1db66fd038b5faeb",
+    "title": "G.I. Робот",
+    "kind": "character",
+    "category": "superhero_characters",
+    "posterUrl": "/kinonames/portraits/kn-1db66fd038b5faeb.webp",
+    "posterObjectPosition": "50% 50%",
+    "universe": "DC"
+  }
+]

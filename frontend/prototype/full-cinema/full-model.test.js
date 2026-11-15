@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {addBots,createRoom,defaultBotConfig,dispatch,publicView,resetToLobby,sendBotVotes,startRound,tickTimer,validateBotConfig} from './full-model.js';
+import superheroCharacters from '../../../shared/superhero-characters.json' with { type: 'json' };
+import superheroCatalog from '../../../shared/superhero-catalog.json' with { type: 'json' };
 
 const tiers=['S','A','B','C','D'];
 function roomWithBots(count=3){const room=createRoom('Хост','TEST42');addBots(room,count);return room;}
@@ -94,4 +96,18 @@ test('room and bot inputs are bounded and no bots are implicit',()=>{
   const room=createRoom('Я');assert.equal(room.players.length,1);assert.throws(()=>startRound(room,true));assert.throws(()=>addBots(room,16));assert.throws(()=>addBots(room,-1));
   addBots(room,15);assert.equal(room.players.length,16);assert.equal(new Set(room.players.map(p=>p.color)).size,16);assert.throws(()=>addBots(room,1));
   assert.throws(()=>createRoom(' '));assert.throws(()=>dispatch(room,'update_target_vp',{categories:'films'}));assert.throws(()=>dispatch(room,'update_target_vp',{hiddenMode:'yes'}));
+});
+
+test('special superhero collections are exclusive and character draws retain portrait metadata',()=>{
+  const room=roomWithBots(1);
+  assert.throws(()=>dispatch(room,'update_target_vp',{categories:['superhero_characters','films']}));
+  assert.throws(()=>dispatch(room,'update_target_vp',{categories:['superhero_characters','superheroes']}));
+  dispatch(room,'update_target_vp',{categories:['superhero_characters']});
+  startRound(room,true);
+  assert.equal(room.movies.length,5);
+  assert.ok(room.movies.every(character=>character.kind==='character'&&character.category==='superhero_characters'&&character.posterUrl.startsWith('/kinonames/portraits/')&&character.universe));
+  assert.ok(room.movies.every(character=>superheroCharacters.some(record=>record.id===character.id)));
+  const filmRoom=roomWithBots(1);
+  dispatch(filmRoom,'update_target_vp',{categories:['superheroes']});startRound(filmRoom,true);
+  assert.ok(filmRoom.movies.every(movie=>superheroCatalog.works.some(work=>work.id===movie.id)));
 });

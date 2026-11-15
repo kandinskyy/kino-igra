@@ -35,10 +35,16 @@ test('game sound unlocks from an app gesture, ignores old mute preferences and n
     assert.equal(sound.playClockTick(),true);
     assert.equal(oscillators.length,8);
     assert.ok(oscillators.slice(-2).every(o=>o.stopsAt<12.1));
+    const previousPeaks=peaks.length;
+    assert.equal(sound.playKinonamesCue('vote'),true);
+    assert.equal(sound.playKinonamesCue('clue'),true);
+    assert.equal(oscillators.length,12);
+    assert.ok(peaks.slice(previousPeaks).every(value=>value<=.045));
     audio.state='suspended';
     assert.equal(sound.playRoundCue(),false);
     assert.equal(sound.playClockTick(),false);
-    assert.equal(oscillators.length,8);
+    assert.equal(sound.playKinonamesCue('clue'),false);
+    assert.equal(oscillators.length,12);
     cleanup(); assert.equal(listeners.size,0);
   } finally { Object.assign(globalThis,originals); }
 });

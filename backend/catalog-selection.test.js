@@ -6,13 +6,33 @@ const { validCategorySelection, selectedCatalog } = require('./catalog-selection
 const { draw, reroll } = require('./room-actions');
 
 test('special collection is exclusive while ordinary combinations remain valid', () => {
-  for (const selection of [['films'], ['films', 'cartoons'], ['superheroes'], ['superheroes', 'superheroes']]) {
+  for (const selection of [['films'], ['films', 'cartoons'], ['superheroes'], ['superheroes', 'superheroes'], ['superhero_characters']]) {
     assert.equal(validCategorySelection(selection), true);
   }
-  for (const selection of [null, 'films', [], ['unknown'], [{}], ['superheroes', 'films'], ['cartoons', 'superheroes']]) {
+  for (const selection of [null, 'films', [], ['unknown'], [{}], ['superheroes', 'films'], ['cartoons', 'superheroes'], ['superhero_characters', 'films'], ['superhero_characters', 'superheroes']]) {
     assert.equal(validCategorySelection(selection), false);
     assert.throws(() => selectedCatalog(catalog, selection));
   }
+});
+
+test('character collection binds every unique identity to its packaged portrait', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const characters = require('../shared/kinonames/catalog.json').records;
+  const portraits = require('../frontend/src/kinonames/portraits.json');
+  const pool = selectedCatalog(catalog, ['superhero_characters']);
+  assert.equal(pool.length, characters.length);
+  assert.equal(new Set(pool.map(item => item.id)).size, pool.length);
+  for (const item of pool) {
+    assert.equal(item.title, characters.find(character => character.id === item.id).name);
+    assert.equal(item.kind, 'character');
+    assert.equal(item.posterUrl, portraits[item.id].src);
+    assert.match(item.posterUrl, /^\/kinonames\/portraits\/kn-[\w-]+\.webp$/);
+    assert.ok(fs.statSync(path.join(__dirname, '../frontend/public', item.posterUrl)).size > 0);
+  }
+  pool[0].title = 'changed';
+  assert.notEqual(selectedCatalog(catalog, ['superhero_characters'])[0].title, 'changed');
+  assert.ok(!selectedCatalog(catalog, ['films']).some(item => item.kind === 'character'));
 });
 
 test('Marvel and DC collection references unique films, series and animation without copying records', () => {
@@ -39,9 +59,10 @@ test('Marvel and DC collection references unique films, series and animation wit
 });
 
 test('superhero rounds and rerolls stay inside their collection even after history exhaustion', () => {
-  const ids = new Set(collection.map(work => work.id));
+  for (const category of ['superheroes', 'superhero_characters']) {
+  const ids = new Set(selectedCatalog(catalog, [category]).map(work => work.id));
   for (const mode of ['original', 'opinion']) {
-    const room = { categories: ['superheroes'], mode, state: 'round_start', host: 'a', criticId: 'b', phase: 'critic', roundId: 1,
+    const room = { categories: [category], mode, state: 'round_start', host: 'a', criticId: 'b', phase: 'critic', roundId: 1,
       players: [{ id: 'a', connected: true }, { id: 'b', connected: true }], ratings: {} };
     for (let round = 0; round < 30; round++) {
       room.movies = draw(room, catalog, 5);
@@ -55,5 +76,6 @@ test('superhero rounds and rerolls stay inside their collection even after histo
     assert.ok(ids.has(replacement.id));
     assert.ok(!before.includes(replacement.id));
     assert.equal(new Set(room.movies.map(movie => movie.id)).size, 5);
+  }
   }
 });

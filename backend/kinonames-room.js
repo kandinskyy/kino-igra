@@ -42,6 +42,27 @@ module.exports = function kinonamesRooms({ lobbies, emit, clearTimer, catalog })
     room.movies = []; room.ratings = {}; room.roundDetails = {}; room.roundPoints = {};
   }
   function register(socket) {
+    socket.on('kinonames_return_lobby', (payload, ack) => {
+      const lobbyId = payload?.lobbyId;
+      const room = typeof lobbyId === 'string' ? lobbies.get(lobbyId) : null;
+      if (!room) throw Error('Комната не найдена');
+      const player = room.players.find(p => p.id === socket.data.playerId && p.socketId === socket.id && p.connected && !p.waiting);
+      if (!player || player.id !== room.host) throw Error('Вернуться в лобби может только хост');
+      if (room.mode !== 'kinonames' || room.state !== 'game_over' || room.kinonames?.game?.phase !== 'finished') throw Error('Сначала завершите партию Kinonames');
+      const data = room.kinonames;
+      // Preserve the final seats, including role handoffs made during the party.
+      const assignments = Object.fromEntries(Object.entries(data.game.roles).map(([id, role]) => [id, {team:role.team, leader:role.leader}]));
+      const players = [...room.players, ...(room.waitingPlayers || []).map(p => ({...p, waiting:false}))];
+      const nextAssignments = engine.defaultAssignments(players, data.settings, assignments);
+      clearTimer(room);
+      room.players = players;
+      room.waitingPlayers = [];
+      data.assignments = nextAssignments;
+      data.game = null;
+      room.state = 'lobby';
+      room.winner = null;
+      emit(lobbyId, room); ack({success:true});
+    });
     socket.on('kinonames_settings', ({ lobbyId, settings }, ack) => {
       const room = lobbies.get(lobbyId);
       if (room.mode !== 'kinonames' || room.state !== 'lobby') throw Error('Настройки доступны до начала Kinonames');

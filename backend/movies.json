@@ -21472,5 +21472,2405 @@
     ],
     "fromStream": false,
     "sourceUrl": "https://www.themoviedb.org/tv/202555"
+  },
+  {
+    "id": "tmdb-tv-4607",
+    "title": "Остаться в живых (2004 - 2010)",
+    "category": "series",
+    "tmdbId": 4607,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/jR6yfKTUv7HqvyROtoRMuKzlFCb.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.96,
+    "voteCount": 5466,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/4607"
+  },
+  {
+    "id": "tmdb-tv-2288",
+    "title": "Побег (2005 - 2017)",
+    "category": "series",
+    "tmdbId": 2288,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/728jOvI7AyRfiV3Iu3ZzDBJ3Oku.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.059,
+    "voteCount": 6271,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/2288"
+  },
+  {
+    "id": "tmdb-tv-1398",
+    "title": "Клан Сопрано (1999 - 2007)",
+    "category": "series",
+    "tmdbId": 1398,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/l7kBNxisz66jJApaa82WxqjtKbb.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.68,
+    "voteCount": 3799,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1398"
+  },
+  {
+    "id": "tmdb-tv-1438",
+    "title": "Прослушка (2002 - 2008)",
+    "category": "series",
+    "tmdbId": 1438,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/aoy6XphJtLvCfVmLFqBLaR56BAW.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.634,
+    "voteCount": 2908,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1438"
+  },
+  {
+    "id": "tmdb-tv-4087",
+    "title": "Секретные материалы (1993 - 2018)",
+    "category": "series",
+    "tmdbId": 4087,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/nMKS5l1lEmZQVZxCnbKs44mOfxc.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.4,
+    "voteCount": 3792,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/4087"
+  },
+  {
+    "id": "tmdb-tv-1402",
+    "title": "Ходячие мертвецы (2010 - 2022)",
+    "category": "series",
+    "tmdbId": 1402,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/3metsxLVhlJU0mNj5gVfKIih0EF.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.077,
+    "voteCount": 18369,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1402"
+  },
+  {
+    "id": "tmdb-tv-60574",
+    "title": "Острые козырьки (2013 - 2022)",
+    "category": "series",
+    "tmdbId": 60574,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/pVJzfWgb3sHN29hLaiI5jmBN9vx.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.522,
+    "voteCount": 11540,
+    "originCountries": [
+      "GB"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/60574"
+  },
+  {
+    "id": "tmdb-tv-60059",
+    "title": "Лучше звоните Солу (2015 - 2022)",
+    "category": "series",
+    "tmdbId": 60059,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/o2jgxiP6PNaZQzlql8DgouwTBvz.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.716,
+    "voteCount": 7096,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/60059"
+  },
+  {
+    "id": "tmdb-tv-62560",
+    "title": "Мистер Робот (2015 - 2019)",
+    "category": "series",
+    "tmdbId": 62560,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/v0O3GfmruiKwBCFUKc1cEM1PVLF.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.267,
+    "voteCount": 5707,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/62560"
+  },
+  {
+    "id": "tmdb-tv-42009",
+    "title": "Чёрное зеркало (2011 - ...)",
+    "category": "series",
+    "tmdbId": 42009,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/usjxU1cyXk9FDVCJFwIT01iCLty.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.293,
+    "voteCount": 6688,
+    "originCountries": [
+      "GB"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/42009"
+  },
+  {
+    "id": "tmdb-tv-70523",
+    "title": "Тьма (2017 - 2020)",
+    "category": "series",
+    "tmdbId": 70523,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/ikhUNN25WVfMN2uvoJLLKYXp8jE.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.428,
+    "voteCount": 8001,
+    "originCountries": [
+      "DE"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/70523"
+  },
+  {
+    "id": "tmdb-tv-87108",
+    "title": "Чернобыль (2019 - 2019)",
+    "category": "series",
+    "tmdbId": 87108,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/qhzSVp06AGGcziMoibInZ5PY0Eg.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.732,
+    "voteCount": 8542,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/87108"
+  },
+  {
+    "id": "tmdb-tv-95396",
+    "title": "Разделение (2022 - ...)",
+    "category": "series",
+    "tmdbId": 95396,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/Ag7gBPnh8Cpn5xvCdPPA4RJRN1L.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.388,
+    "voteCount": 3130,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/95396"
+  },
+  {
+    "id": "tmdb-tv-76331",
+    "title": "Наследники (2018 - 2023)",
+    "category": "series",
+    "tmdbId": 76331,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/5vZjUwl2NxNJY2cH7e8tmXdIjBA.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.307,
+    "voteCount": 1855,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/76331"
+  },
+  {
+    "id": "tmdb-tv-93405",
+    "title": "Игра в кальмара (2021 - 2025)",
+    "category": "series",
+    "tmdbId": 93405,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/6zHKgCKht3vwrtSXFvSUntSRsJh.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.851,
+    "voteCount": 17946,
+    "originCountries": [
+      "KR"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/93405"
+  },
+  {
+    "id": "tmdb-tv-119051",
+    "title": "Уэнсдэй (2022 - ...)",
+    "category": "series",
+    "tmdbId": 119051,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/lx7ipUuzHmbOa1qzMPj4ypZ7A8u.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.323,
+    "voteCount": 10970,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/119051"
+  },
+  {
+    "id": "tmdb-tv-106379",
+    "title": "Фоллаут (2024 - ...)",
+    "category": "series",
+    "tmdbId": 106379,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/7o3XRf31lEtAaRNtgupOGTDD3sP.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.102,
+    "voteCount": 3255,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/106379"
+  },
+  {
+    "id": "tmdb-tv-126308",
+    "title": "Сёгун (2024 - ...)",
+    "category": "series",
+    "tmdbId": 126308,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/cOKLRblbdBtcuf4TkAzsyJpZr23.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.428,
+    "voteCount": 1984,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/126308"
+  },
+  {
+    "id": "tmdb-tv-45994",
+    "title": "Кухня (2012 - 2016)",
+    "category": "series",
+    "tmdbId": 45994,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/juqlBUbTxc4T90lMSYxvEYTQsL.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.7,
+    "voteCount": 113,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/45994"
+  },
+  {
+    "id": "tmdb-tv-32651",
+    "title": "Интерны (2010 - 2016)",
+    "category": "series",
+    "tmdbId": 32651,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/nGRNrIyBo6J0WiuCtlammxtSUoC.jpg",
+    "posterLanguage": "ru",
+    "rating": 6.843,
+    "voteCount": 124,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/32651"
+  },
+  {
+    "id": "tmdb-tv-64281",
+    "title": "Бандитский Петербург (2000 - 2007)",
+    "category": "series",
+    "tmdbId": 64281,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/qrNzJB2Vr39748SQ6lDfU0ebTOZ.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.3,
+    "voteCount": 18,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/64281"
+  },
+  {
+    "id": "tmdb-tv-234763",
+    "title": "Слово пацана. Кровь на асфальте (2023 - 2023)",
+    "category": "series",
+    "tmdbId": 234763,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/nucFuQegKrLMX6C4kQrOTqPZnwE.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.549,
+    "voteCount": 234,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/234763"
+  },
+  {
+    "id": "tmdb-tv-40008",
+    "title": "Ганнибал (2013 - 2015)",
+    "category": "series",
+    "tmdbId": 40008,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/rMzzRn0esJ7w9ZSbcLzTT4QN9Fv.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.3,
+    "voteCount": 3133,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/40008"
+  },
+  {
+    "id": "tmdb-tv-46296",
+    "title": "Спартак: Кровь и песок (2010 - 2013)",
+    "category": "series",
+    "tmdbId": 46296,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/bLAYKXC077lHKmOgC5SAe885EzB.jpg",
+    "posterLanguage": "ru",
+    "rating": 8,
+    "voteCount": 3118,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/46296"
+  },
+  {
+    "id": "tmdb-tv-1891",
+    "title": "Рим (2005 - 2007)",
+    "category": "series",
+    "tmdbId": 1891,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/iku76TStBOYeWOMDvX5UNZAbOF0.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.238,
+    "voteCount": 1622,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1891"
+  },
+  {
+    "id": "tmdb-tv-4613",
+    "title": "Братья по оружию (2001 - 2001)",
+    "category": "series",
+    "tmdbId": 4613,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/3IghRHb3ZHVO6x1dRDaRyCMJxRn.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.611,
+    "voteCount": 4477,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/4613"
+  },
+  {
+    "id": "tmdb-tv-1973",
+    "title": "24 часа (2001 - 2014)",
+    "category": "series",
+    "tmdbId": 1973,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/cmIM4XPv4rg05w1MLjnc0mMZhXD.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.8,
+    "voteCount": 1931,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1973"
+  },
+  {
+    "id": "tmdb-tv-8358",
+    "title": "Обмани меня (2009 - 2011)",
+    "category": "series",
+    "tmdbId": 8358,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/7jFLrBhsaNy6FG1eFEOfJByTRCX.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.9,
+    "voteCount": 1762,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/8358"
+  },
+  {
+    "id": "tmdb-tv-1419",
+    "title": "Касл (2009 - 2016)",
+    "category": "series",
+    "tmdbId": 1419,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/a1W27BURM6NM6PxSw3DerUaPJCb.jpg",
+    "posterLanguage": "ru",
+    "rating": 8,
+    "voteCount": 2177,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1419"
+  },
+  {
+    "id": "tmdb-tv-37680",
+    "title": "Форс-мажоры (2011 - 2019)",
+    "category": "series",
+    "tmdbId": 37680,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/xMh0HsI037m9dgDz1vUlNN66dgx.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.22,
+    "voteCount": 6031,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/37680"
+  },
+  {
+    "id": "tmdb-tv-1418",
+    "title": "Теория большого взрыва (2007 - 2019)",
+    "category": "series",
+    "tmdbId": 1418,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/8bMqIo5IXcqboKuVm8SbFAJLsQa.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.93,
+    "voteCount": 12967,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1418"
+  },
+  {
+    "id": "tmdb-tv-4327",
+    "title": "Мистер Бин (1990 - 1995)",
+    "category": "series",
+    "tmdbId": 4327,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/2NDnIxoe4z4IrHkapRUsPMEFn6J.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.008,
+    "voteCount": 1675,
+    "originCountries": [
+      "GB"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/4327"
+  },
+  {
+    "id": "tmdb-tv-4658",
+    "title": "Альф (1986 - 1990)",
+    "category": "series",
+    "tmdbId": 4658,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/shRed7ZrCRjdIMEYNx2YBVFkkNu.jpg",
+    "posterLanguage": "en",
+    "rating": 7.6,
+    "voteCount": 1288,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/4658"
+  },
+  {
+    "id": "tmdb-tv-1981",
+    "title": "Зачарованные (1998 - 2006)",
+    "category": "series",
+    "tmdbId": 1981,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/l66qYuj0h7r6aPfcznkRzVHiFLU.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.2,
+    "voteCount": 2620,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1981"
+  },
+  {
+    "id": "tmdb-tv-95",
+    "title": "Баффи — истребительница вампиров (1997 - 2003)",
+    "category": "series",
+    "tmdbId": 95,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/y7fVZkyheCEQHDUEHwNmYENGfT2.jpg",
+    "posterLanguage": "en",
+    "rating": 8.1,
+    "voteCount": 2111,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/95"
+  },
+  {
+    "id": "tmdb-tv-76479",
+    "title": "Пацаны (2019 - 2026)",
+    "category": "series",
+    "tmdbId": 76479,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/3NqlBDpWI83TgQ9nmeFwTVxEmtZ.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.423,
+    "voteCount": 13678,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/76479"
+  },
+  {
+    "id": "tmdb-tv-71446",
+    "title": "Бумажный дом (2017 - 2021)",
+    "category": "series",
+    "tmdbId": 71446,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/x9YQ28gwAkAXCSw7n1cAsPbJaTF.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.229,
+    "voteCount": 19802,
+    "originCountries": [
+      "ES"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/71446"
+  },
+  {
+    "id": "tmdb-tv-205715",
+    "title": "Поколение «Ви» (2023 - 2025)",
+    "category": "series",
+    "tmdbId": 205715,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/3GwfVhGcXMqv87cr1S8OAzSSiUl.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.606,
+    "voteCount": 1681,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/205715"
+  },
+  {
+    "id": "tmdb-tv-94997",
+    "title": "Дом Дракона (2022 - ...)",
+    "category": "series",
+    "tmdbId": 94997,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/sjvCNO13MKN5C76d2InFQXRaorZ.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.377,
+    "voteCount": 7321,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/94997"
+  },
+  {
+    "id": "tmdb-tv-71912",
+    "title": "Ведьмак (2019 - ...)",
+    "category": "series",
+    "tmdbId": 71912,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/rY2c2LhN07CRKlAbRaDZxN2XjvK.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.877,
+    "voteCount": 7019,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/71912"
+  },
+  {
+    "id": "tmdb-tv-83867",
+    "title": "Андор (2022 - 2025)",
+    "category": "series",
+    "tmdbId": 83867,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/jzL9WLPi4GLg4ricmVuiWYkjbTb.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.322,
+    "voteCount": 2337,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/83867"
+  },
+  {
+    "id": "tmdb-tv-87739",
+    "title": "Ход королевы (2020 - 2020)",
+    "category": "series",
+    "tmdbId": 87739,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/s2s3E4yNyErQZ081jDEONfLFYxb.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.424,
+    "voteCount": 5911,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/87739"
+  },
+  {
+    "id": "tmdb-tv-63351",
+    "title": "Нарко (2015 - 2017)",
+    "category": "series",
+    "tmdbId": 63351,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/51et4U2FGR7eEroNrAxdL3nSP0O.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.093,
+    "voteCount": 3553,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/63351"
+  },
+  {
+    "id": "tmdb-tv-69740",
+    "title": "Озарк (2017 - 2022)",
+    "category": "series",
+    "tmdbId": 69740,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/uRvsisd0e9vLtJyGWz9GSptVRW4.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.191,
+    "voteCount": 2997,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/69740"
+  },
+  {
+    "id": "tmdb-tv-136315",
+    "title": "Медведь (2022 - 2026)",
+    "category": "series",
+    "tmdbId": 136315,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/moFSxli4RPhKtCU26WyW6tJj0Vm.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.151,
+    "voteCount": 2046,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/136315"
+  },
+  {
+    "id": "tmdb-tv-111803",
+    "title": "Белый лотос (2021 - ...)",
+    "category": "series",
+    "tmdbId": 111803,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/m50tjkb2PuvVmGHifRpVXCMswxn.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.597,
+    "voteCount": 1613,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/111803"
+  },
+  {
+    "id": "tmdb-tv-125988",
+    "title": "Бункер (2023 - ...)",
+    "category": "series",
+    "tmdbId": 125988,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/gRkvq6FgiGRdtCwhVIozaUqhoDL.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.23,
+    "voteCount": 2915,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/125988"
+  },
+  {
+    "id": "tmdb-tv-108545",
+    "title": "Задача трёх тел (2024 - ...)",
+    "category": "series",
+    "tmdbId": 108545,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/d4e2b1UiJNgU9V0kBvOxnbVPslE.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.493,
+    "voteCount": 1752,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/108545"
+  },
+  {
+    "id": "tmdb-tv-107113",
+    "title": "Убийства в одном здании (2021 - ...)",
+    "category": "series",
+    "tmdbId": 107113,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/3rYfn2on6qdgRLYCl3RldXMr0hK.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.393,
+    "voteCount": 2338,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/107113"
+  },
+  {
+    "id": "tmdb-tv-71728",
+    "title": "Детство Шелдона (2017 - 2024)",
+    "category": "series",
+    "tmdbId": 71728,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/9bZR5H7LrEo4i9gYoKvUhvcfr1y.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.02,
+    "voteCount": 3158,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/71728"
+  },
+  {
+    "id": "tmdb-tv-63435",
+    "title": "Мажор (2014 - ...)",
+    "category": "series",
+    "tmdbId": 63435,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/kDEpaBqnD40tI7XpRDUFWn4JWcA.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.157,
+    "voteCount": 51,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/63435"
+  },
+  {
+    "id": "tmdb-tv-64446",
+    "title": "Метод (2015 - 2025)",
+    "category": "series",
+    "tmdbId": 64446,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/bChmceUFowRGkwghHw8EePyYSch.jpg",
+    "posterLanguage": "ru",
+    "rating": 6.797,
+    "voteCount": 86,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/64446"
+  },
+  {
+    "id": "tmdb-tv-65953",
+    "title": "Полицейский с Рублёвки (2016 - 2019)",
+    "category": "series",
+    "tmdbId": 65953,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/3la60SBas5hWMP2C5mzb6WXL89S.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.681,
+    "voteCount": 72,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/65953"
+  },
+  {
+    "id": "tmdb-tv-46005",
+    "title": "Реальные пацаны (2010 - 2023)",
+    "category": "series",
+    "tmdbId": 46005,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/rBKPke3vBSCFkL1FCS2yJsjUnfs.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.4,
+    "voteCount": 76,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/46005"
+  },
+  {
+    "id": "tmdb-tv-46087",
+    "title": "Универ (2008 - 2011)",
+    "category": "series",
+    "tmdbId": 46087,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/iYKcVZGi7lSr32Ycn4OliCWkXef.jpg",
+    "posterLanguage": "ru",
+    "rating": 5.92,
+    "voteCount": 50,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/46087"
+  },
+  {
+    "id": "tmdb-tv-46014",
+    "title": "Сваты (2008 - 2021)",
+    "category": "series",
+    "tmdbId": 46014,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/cgech7lyFtB1PwfN5j93fmZcQqX.jpg",
+    "posterLanguage": "ru",
+    "rating": 6.2,
+    "voteCount": 44,
+    "originCountries": [
+      "UA"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/46014"
+  },
+  {
+    "id": "tmdb-tv-105136",
+    "title": "Вампиры средней полосы (2021 - 2026)",
+    "category": "series",
+    "tmdbId": 105136,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/clHLjRvAGdNV0uQggne6LnbgIeA.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.226,
+    "voteCount": 93,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/105136"
+  },
+  {
+    "id": "tmdb-tv-99671",
+    "title": "Триггер (2020 - ...)",
+    "category": "series",
+    "tmdbId": 99671,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/uuazbi6lYO7NsFrslI4UU96NJ30.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.821,
+    "voteCount": 67,
+    "originCountries": [],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/99671"
+  },
+  {
+    "id": "tmdb-movie-348",
+    "title": "Чужой (1979)",
+    "category": "films",
+    "tmdbId": 348,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/zg4fcO8IuYRllK9wWVNqNlYpueL.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.176,
+    "voteCount": 17139,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/348"
+  },
+  {
+    "id": "tmdb-movie-539",
+    "title": "Психо (1960)",
+    "category": "films",
+    "tmdbId": 539,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/9EyfrnAmZg9qru4RaEFqaeEVRWG.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.405,
+    "voteCount": 11444,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/539"
+  },
+  {
+    "id": "tmdb-movie-311",
+    "title": "Однажды в Америке (1984)",
+    "category": "films",
+    "tmdbId": 311,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/yXytlW8D8TLIN0iA8tSWMY8NjoR.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.364,
+    "voteCount": 6322,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/311"
+  },
+  {
+    "id": "tmdb-movie-289",
+    "title": "Касабланка (1942)",
+    "category": "films",
+    "tmdbId": 289,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/swLYxE9yB5icF85Ee873r6SpFEP.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.143,
+    "voteCount": 6331,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/289"
+  },
+  {
+    "id": "tmdb-movie-567",
+    "title": "Окно во двор (1954)",
+    "category": "films",
+    "tmdbId": 567,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/nGpaOtvqlU95OSIJvLLAtf8nNwi.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.331,
+    "voteCount": 7499,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/567"
+  },
+  {
+    "id": "tmdb-movie-346",
+    "title": "Семь самураев (1954)",
+    "category": "films",
+    "tmdbId": 346,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/6UzaYYURo3T6e4jBHHWaUWRNayZ.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.5,
+    "voteCount": 4461,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/346"
+  },
+  {
+    "id": "tmdb-movie-1832",
+    "title": "Догма (1999)",
+    "category": "films",
+    "tmdbId": 1832,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/ap7VMKICoxEkTyHgyYlsYYFJRmT.jpg",
+    "posterLanguage": "ru",
+    "rating": 6.943,
+    "voteCount": 3038,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/1832"
+  },
+  {
+    "id": "tmdb-movie-1064213",
+    "title": "Анора (2024)",
+    "category": "films",
+    "tmdbId": 1064213,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/lA51ZjHnbVmReYeFBAt2T0LPHAO.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.072,
+    "voteCount": 3652,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/1064213"
+  },
+  {
+    "id": "tmdb-movie-1138194",
+    "title": "Еретик (2024)",
+    "category": "films",
+    "tmdbId": 1138194,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/4lkzFgDXdTXHWeiO0WtY9VIK2FV.jpg",
+    "posterLanguage": "ru",
+    "rating": 6.954,
+    "voteCount": 3050,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/1138194"
+  },
+  {
+    "id": "tmdb-movie-679",
+    "title": "Чужие (1986)",
+    "category": "films",
+    "tmdbId": 679,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/sSCmIDZ2EO1oLa8QMq6dL8kNFKq.jpg",
+    "posterLanguage": "ru",
+    "rating": 8,
+    "voteCount": 11384,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/679"
+  },
+  {
+    "id": "tmdb-movie-15",
+    "title": "Гражданин Кейн (1941)",
+    "category": "films",
+    "tmdbId": 15,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/1MZdaKrhI6ZguYGW3KfOM9ryXb6.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.96,
+    "voteCount": 6347,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/15"
+  },
+  {
+    "id": "tmdb-movie-426",
+    "title": "Головокружение (1958)",
+    "category": "films",
+    "tmdbId": 426,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/9vz61IT7YzgPknag4VNxy25BwSu.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.132,
+    "voteCount": 6623,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/426"
+  },
+  {
+    "id": "tmdb-movie-11778",
+    "title": "Охотник на оленей (1978)",
+    "category": "films",
+    "tmdbId": 11778,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/ix9CpH26y90cV1gJxQsiON6Jjgk.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.956,
+    "voteCount": 4475,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/11778"
+  },
+  {
+    "id": "tmdb-movie-571",
+    "title": "Птицы (1963)",
+    "category": "films",
+    "tmdbId": 571,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/kUl33sEsCYSqfXAvuXyfFjOQENX.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.507,
+    "voteCount": 4650,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/571"
+  },
+  {
+    "id": "tmdb-movie-239",
+    "title": "В джазе только девушки (1959)",
+    "category": "films",
+    "tmdbId": 239,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/b6I7D1gRgjGntHr9WzdLb20ueXo.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.076,
+    "voteCount": 4063,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/239"
+  },
+  {
+    "id": "tmdb-movie-164",
+    "title": "Завтрак у Тиффани (1961)",
+    "category": "films",
+    "tmdbId": 164,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/hHIH5UuzRmpjWVGwNEs8MlT0o9o.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.605,
+    "voteCount": 4633,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/164"
+  },
+  {
+    "id": "tmdb-movie-804",
+    "title": "Римские каникулы (1953)",
+    "category": "films",
+    "tmdbId": 804,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/ikYy5PeH2RGfeiE0mRlKgsXsQgq.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.9,
+    "voteCount": 2373,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/804"
+  },
+  {
+    "id": "tmdb-movie-829",
+    "title": "Китайский квартал (1974)",
+    "category": "films",
+    "tmdbId": 829,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/t6rlXoc0U0T8597NHrYuUWUfoWg.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.907,
+    "voteCount": 4491,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/829"
+  },
+  {
+    "id": "tmdb-movie-2292",
+    "title": "Клерки (1994)",
+    "category": "films",
+    "tmdbId": 2292,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/fu9HSQvEUksA9EzRVsNPsndau3q.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.362,
+    "voteCount": 2922,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/2292"
+  },
+  {
+    "id": "tmdb-movie-20994",
+    "title": "Жмурки (2005)",
+    "category": "films",
+    "tmdbId": 20994,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/vNjfpcetUTMU8wo22Wo7p7jGuFg.jpg",
+    "posterLanguage": "ru",
+    "rating": 6.786,
+    "voteCount": 187,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/20994"
+  },
+  {
+    "id": "tmdb-movie-20874",
+    "title": "Кин-дза-дза! (1986)",
+    "category": "films",
+    "tmdbId": 20874,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/wBEwCZODMBz9oiPzJo3Qt1awyxr.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.637,
+    "voteCount": 317,
+    "originCountries": [
+      "SU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/20874"
+  },
+  {
+    "id": "tmdb-movie-20847",
+    "title": "Игла (1988)",
+    "category": "films",
+    "tmdbId": 20847,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/4chl1lipiktJtK1mNm70eUeumuT.jpg",
+    "posterLanguage": "ru",
+    "rating": 6.8,
+    "voteCount": 97,
+    "originCountries": [
+      "SU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/20847"
+  },
+  {
+    "id": "tmdb-movie-47985",
+    "title": "Асса (1987)",
+    "category": "films",
+    "tmdbId": 47985,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/3Lu4Glnrf5Gek2CbIzg8LxkGNEj.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.024,
+    "voteCount": 84,
+    "originCountries": [
+      "SU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/47985"
+  },
+  {
+    "id": "tmdb-movie-34869",
+    "title": "Груз 200 (2007)",
+    "category": "films",
+    "tmdbId": 34869,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/xOMHr6AjDF96wKRWpadRDTjjh7A.jpg",
+    "posterLanguage": "ru",
+    "rating": 6.829,
+    "voteCount": 251,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/34869"
+  },
+  {
+    "id": "tmdb-movie-37176",
+    "title": "Покровские ворота (1983)",
+    "category": "films",
+    "tmdbId": 37176,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/wrf1p3LFAllzrm7wgXRWOg6c4We.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.303,
+    "voteCount": 71,
+    "originCountries": [
+      "SU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/37176"
+  },
+  {
+    "id": "tmdb-movie-43680",
+    "title": "Собачье сердце (1988)",
+    "category": "films",
+    "tmdbId": 43680,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/yxDzbPhdc2Of7hkAVYATHpvnwkd.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.946,
+    "voteCount": 214,
+    "originCountries": [
+      "SU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/43680"
+  },
+  {
+    "id": "tmdb-movie-945961",
+    "title": "Чужой: Ромул (2024)",
+    "category": "films",
+    "tmdbId": 945961,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/A2CU4WbCZlkYbz9gEFIpchlIGpq.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.152,
+    "voteCount": 5068,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/945961"
+  },
+  {
+    "id": "tmdb-movie-1137350",
+    "title": "Финикийская схема (2025)",
+    "category": "films",
+    "tmdbId": 1137350,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/sgOjBiCjtE8lrrL444bGvKoTk8c.jpg",
+    "posterLanguage": "ru",
+    "rating": 6.522,
+    "voteCount": 1117,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/1137350"
+  },
+  {
+    "id": "tmdb-movie-929590",
+    "title": "Падение империи (2024)",
+    "category": "films",
+    "tmdbId": 929590,
+    "mediaType": "movie",
+    "posterUrl": "/api/poster/6xwsk0pBLs429CgzNf7fboCb7jN.jpg",
+    "posterLanguage": "ru",
+    "rating": 6.841,
+    "voteCount": 4732,
+    "originCountries": [
+      "GB",
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/movie/929590"
+  },
+  {
+    "id": "tmdb-tv-30991",
+    "title": "Ковбой Бибоп (1998 - 1999)",
+    "category": "anime",
+    "tmdbId": 30991,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/zw3vD1XBR0wmr5XR8a3U8Vhvekh.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.488,
+    "voteCount": 2076,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/30991"
+  },
+  {
+    "id": "tmdb-tv-1063",
+    "title": "Самурай Чамплу (2004 - 2005)",
+    "category": "anime",
+    "tmdbId": 1063,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/Y0Pp0xQlmE8abh9Our7MQamKFQ.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.313,
+    "voteCount": 836,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1063"
+  },
+  {
+    "id": "tmdb-tv-35935",
+    "title": "Берсерк (1997 - 1998)",
+    "category": "anime",
+    "tmdbId": 35935,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/rKCYDYqbta7ubmRLWPEiZmx9bPh.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.508,
+    "voteCount": 883,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/35935"
+  },
+  {
+    "id": "tmdb-tv-26453",
+    "title": "Триган (1998 - 1998)",
+    "category": "anime",
+    "tmdbId": 26453,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/clvyqPm3nnJZung0nKJyB2gFirE.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.075,
+    "voteCount": 520,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/26453"
+  },
+  {
+    "id": "tmdb-tv-16830",
+    "title": "Хеллсинг (2001 - 2002)",
+    "category": "anime",
+    "tmdbId": 16830,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/jZhoZV4kSvM4o6yQUFjvDIUT7MG.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.871,
+    "voteCount": 631,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/16830"
+  },
+  {
+    "id": "tmdb-tv-42671",
+    "title": "Эльфийская песнь (2004 - 2004)",
+    "category": "anime",
+    "tmdbId": 42671,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/yXaej7MUNZtMBszZ9QNFSN1Au.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.289,
+    "voteCount": 1508,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/42671"
+  },
+  {
+    "id": "tmdb-tv-61459",
+    "title": "Паразит: Учение о жизни (2014 - 2015)",
+    "category": "anime",
+    "tmdbId": 61459,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/tKArAWlgpuEl7q8CRmBfSVLnFan.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.32,
+    "voteCount": 1494,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/61459"
+  },
+  {
+    "id": "tmdb-tv-85937",
+    "title": "Клинок, рассекающий демонов (2019 - 2024)",
+    "category": "anime",
+    "tmdbId": 85937,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/zg3GrU3jAoTGxmlGGhkfNYMOHlb.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.635,
+    "voteCount": 7574,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/85937"
+  },
+  {
+    "id": "tmdb-tv-65930",
+    "title": "Моя геройская академия (2016 - 2025)",
+    "category": "anime",
+    "tmdbId": 65930,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/aqOnGXW5eCQpfyx74Lu3GTt0AXU.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.6,
+    "voteCount": 5434,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/65930"
+  },
+  {
+    "id": "tmdb-tv-88803",
+    "title": "Сага о Винланде (2019 - ...)",
+    "category": "anime",
+    "tmdbId": 88803,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/aFJf2FeSFSGGBFUm4L97tUw1nQe.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.508,
+    "voteCount": 1068,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/88803"
+  },
+  {
+    "id": "tmdb-tv-65249",
+    "title": "Город, в котором меня нет (2016 - 2016)",
+    "category": "anime",
+    "tmdbId": 65249,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/zJOoyPtDy5FSMdbKXUXAMaPz1Ud.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.462,
+    "voteCount": 1322,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/65249"
+  },
+  {
+    "id": "tmdb-tv-86031",
+    "title": "Доктор Стоун (2019 - 2026)",
+    "category": "anime",
+    "tmdbId": 86031,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/sv5t4C0Nj6aJYS1N3K2AvHmnw67.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.529,
+    "voteCount": 1817,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/86031"
+  },
+  {
+    "id": "tmdb-tv-37305",
+    "title": "Пожиратель душ (2008 - 2009)",
+    "category": "anime",
+    "tmdbId": 37305,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/jw5VHSXXP4pQaPq7FM3THyL8et.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.781,
+    "voteCount": 377,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/37305"
+  },
+  {
+    "id": "tmdb-tv-207784",
+    "title": "Подземелье вкусностей (2024 - ...)",
+    "category": "anime",
+    "tmdbId": 207784,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/lqvcusvxvLIeJf94Pv3pxyoCEfH.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.4,
+    "voteCount": 379,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/207784"
+  },
+  {
+    "id": "tmdb-tv-37863",
+    "title": "Стальной алхимик (2003 - 2004)",
+    "category": "anime",
+    "tmdbId": 37863,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/4LdSE5btk3v6MVC6efGAjWmu6T3.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.212,
+    "voteCount": 1103,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/37863"
+  },
+  {
+    "id": "tmdb-tv-46261",
+    "title": "Хвост Феи (2009 - 2019)",
+    "category": "anime",
+    "tmdbId": 46261,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/q5GiuJHgJJwwk14ufs0ToxFkKt6.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.9,
+    "voteCount": 1066,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/46261"
+  },
+  {
+    "id": "tmdb-tv-83097",
+    "title": "Обещанный Неверленд (2019 - 2021)",
+    "category": "anime",
+    "tmdbId": 83097,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/eY2WprrRHCCD2J00PjNJ1Itodlr.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.258,
+    "voteCount": 1333,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/83097"
+  },
+  {
+    "id": "tmdb-tv-72636",
+    "title": "Созданный в Бездне (2017 - 2022)",
+    "category": "anime",
+    "tmdbId": 72636,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/9u7l9e66evlo9XM9LYkYkJNUUT5.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.347,
+    "voteCount": 692,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/72636"
+  },
+  {
+    "id": "tmdb-tv-83100",
+    "title": "Дороро (2019 - 2019)",
+    "category": "anime",
+    "tmdbId": 83100,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/oudk6QIrLLtMlmVBBQoheNzcqeI.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.5,
+    "voteCount": 1375,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/83100"
+  },
+  {
+    "id": "tmdb-tv-61223",
+    "title": "Убийца Акаме! (2014 - 2014)",
+    "category": "anime",
+    "tmdbId": 61223,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/3Jtt3UgwtjJHRFDWZBFwaOji9F.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.225,
+    "voteCount": 1283,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/61223"
+  },
+  {
+    "id": "tmdb-tv-64710",
+    "title": "Бездомный бог (2014 - 2015)",
+    "category": "anime",
+    "tmdbId": 64710,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/jYHu9SJ1IdSZpdFEHWejj2nv76Y.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.185,
+    "voteCount": 733,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/64710"
+  },
+  {
+    "id": "tmdb-tv-88046",
+    "title": "Пламенная бригада пожарных (2019 - 2026)",
+    "category": "anime",
+    "tmdbId": 88046,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/1SxLmik7KMwxiufMlkKu4ULIb0r.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.312,
+    "voteCount": 674,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/88046"
+  },
+  {
+    "id": "tmdb-tv-61663",
+    "title": "Твоя апрельская ложь (2014 - 2015)",
+    "category": "anime",
+    "tmdbId": 61663,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/6nRbyiZN5DaVuV13FNPA2cpZ3ZG.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.569,
+    "voteCount": 1208,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/61663"
+  },
+  {
+    "id": "tmdb-tv-42916",
+    "title": "Торадора! (2008 - 2009)",
+    "category": "anime",
+    "tmdbId": 42916,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/bc1LfbKTWxT5eBUuH5gcuxCrOqO.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.181,
+    "voteCount": 697,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/42916"
+  },
+  {
+    "id": "tmdb-tv-42942",
+    "title": "Ангельские ритмы! (2010 - 2010)",
+    "category": "anime",
+    "tmdbId": 42942,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/6FGbsF8k9dJrHfFVYV9mkoMRWvn.jpg",
+    "posterLanguage": null,
+    "rating": 7.885,
+    "voteCount": 501,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/42942"
+  },
+  {
+    "id": "tmdb-tv-56568",
+    "title": "Нана (2006 - 2007)",
+    "category": "anime",
+    "tmdbId": 56568,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/hZbS5NnsJbR4DK0hjS6J2yTVjI4.jpg",
+    "posterLanguage": null,
+    "rating": 8.5,
+    "voteCount": 274,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/56568"
+  },
+  {
+    "id": "tmdb-tv-36041",
+    "title": "Бакуман (2010 - 2013)",
+    "category": "anime",
+    "tmdbId": 36041,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/fAVxZaCS4j93ebPIpGwTMLLpjOZ.jpg",
+    "posterLanguage": null,
+    "rating": 8.117,
+    "voteCount": 163,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/36041"
+  },
+  {
+    "id": "tmdb-tv-1097",
+    "title": "Эрго Прокси (2006 - 2006)",
+    "category": "anime",
+    "tmdbId": 1097,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/rObNchuE0AHF6KSsA5bVxpj2Lre.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.668,
+    "voteCount": 426,
+    "originCountries": [
+      "JP"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1097"
+  },
+  {
+    "id": "tmdb-tv-246",
+    "title": "Аватар: Легенда об Аанге (2005 - 2008)",
+    "category": "cartoons",
+    "tmdbId": 246,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/pbTLpt8c7YUT4Vr6DE2ai3HY6U7.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.788,
+    "voteCount": 5232,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/246"
+  },
+  {
+    "id": "tmdb-tv-387",
+    "title": "Губка Боб Квадратные Штаны (1999 - ...)",
+    "category": "cartoons",
+    "tmdbId": 387,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/nm6f8EP0IUqGPEnDxacTAnoW6hC.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.722,
+    "voteCount": 3309,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/387"
+  },
+  {
+    "id": "tmdb-tv-7842",
+    "title": "Том и Джерри (1975 - 1975)",
+    "category": "cartoons",
+    "tmdbId": 7842,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/um2758jtENjV7WwgP56aCPLfQGo.jpg",
+    "posterLanguage": "en",
+    "rating": 7.698,
+    "voteCount": 1177,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/7842"
+  },
+  {
+    "id": "tmdb-tv-6138",
+    "title": "Ну, погоди! (1969 - 2006)",
+    "category": "cartoons",
+    "tmdbId": 6138,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/evPwhhd8nnlLEaKlj35HtWDPOLk.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.061,
+    "voteCount": 155,
+    "originCountries": [
+      "SU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/6138"
+  },
+  {
+    "id": "tmdb-tv-6589",
+    "title": "Смешарики (2004 - 2022)",
+    "category": "cartoons",
+    "tmdbId": 6589,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/5JcgEGo6ngQ6FnIOZhRYzbgB2RW.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.585,
+    "voteCount": 53,
+    "originCountries": [
+      "RU"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/6589"
+  },
+  {
+    "id": "tmdb-tv-720",
+    "title": "Утиные истории (1987 - 1990)",
+    "category": "cartoons",
+    "tmdbId": 720,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/bZlHMifIHQnydBiOkiYNyyDbFyU.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.7,
+    "voteCount": 774,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/720"
+  },
+  {
+    "id": "tmdb-tv-1615",
+    "title": "Чип и Дейл спешат на помощь (1989 - 1990)",
+    "category": "cartoons",
+    "tmdbId": 1615,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/cVa6j0tiZ4y68Rm5RnDIvxEXzSR.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.616,
+    "voteCount": 574,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1615"
+  },
+  {
+    "id": "tmdb-tv-3319",
+    "title": "Чёрный Плащ (1991 - 1992)",
+    "category": "cartoons",
+    "tmdbId": 3319,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/njDIRv87WR0fbYAuxnQFZb3ocz4.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.4,
+    "voteCount": 366,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/3319"
+  },
+  {
+    "id": "tmdb-tv-2098",
+    "title": "Бэтмен (1992 - 1995)",
+    "category": "cartoons",
+    "tmdbId": 2098,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/l1xXi5wrZkrEogTRqN7Gmlb4vUR.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.6,
+    "voteCount": 1939,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/2098"
+  },
+  {
+    "id": "tmdb-tv-1618",
+    "title": "Лига справедливости (2001 - 2004)",
+    "category": "cartoons",
+    "tmdbId": 1618,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/caIAQIoM9NLZofT8fz8t47W1gYe.jpg",
+    "posterLanguage": "en",
+    "rating": 8.216,
+    "voteCount": 638,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1618"
+  },
+  {
+    "id": "tmdb-tv-4686",
+    "title": "Бен 10 (2005 - 2008)",
+    "category": "cartoons",
+    "tmdbId": 4686,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/PVrUMLIAUWvxRMJnOLG6p1OMHf.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.147,
+    "voteCount": 1849,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/4686"
+  },
+  {
+    "id": "tmdb-tv-2723",
+    "title": "Самурай Джек (2001 - 2017)",
+    "category": "cartoons",
+    "tmdbId": 2723,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/7VcdVqfUY3wObWGjM7aVQcdkJY4.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.4,
+    "voteCount": 953,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/2723"
+  },
+  {
+    "id": "tmdb-tv-2131",
+    "title": "Дарья (1997 - 2001)",
+    "category": "cartoons",
+    "tmdbId": 2131,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/77vtafzSRZX448BrC0RyMruLjxs.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.2,
+    "voteCount": 704,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/2131"
+  },
+  {
+    "id": "tmdb-tv-537",
+    "title": "Эй, Арнольд! (1996 - 2004)",
+    "category": "cartoons",
+    "tmdbId": 537,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/o2HhXsjyaMzomX6orFDaVIGofQv.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.021,
+    "voteCount": 1010,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/537"
+  },
+  {
+    "id": "tmdb-tv-86831",
+    "title": "Любовь, смерть и роботы (2019 - 2025)",
+    "category": "cartoons",
+    "tmdbId": 86831,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/iHpKDOHKpN0mjk73BhClMFubw0N.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.2,
+    "voteCount": 4255,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/86831"
+  },
+  {
+    "id": "tmdb-tv-1567",
+    "title": "Котопёс (1998 - 2005)",
+    "category": "cartoons",
+    "tmdbId": 1567,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/2DWIRYnCtmu034MKcbAeDzVGe19.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.073,
+    "voteCount": 465,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1567"
+  },
+  {
+    "id": "tmdb-tv-3579",
+    "title": "Крутые бобры (1997 - 2001)",
+    "category": "cartoons",
+    "tmdbId": 3579,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/9KYUA9tZrVNVXk2LTaYNMqGpHUj.jpg",
+    "posterLanguage": "en",
+    "rating": 7,
+    "voteCount": 269,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/3579"
+  },
+  {
+    "id": "tmdb-tv-2085",
+    "title": "Кураж — трусливый пёс (1999 - 2002)",
+    "category": "cartoons",
+    "tmdbId": 2085,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/uJQsBgzlrgZpjeB5fHBtJQA04nS.jpg",
+    "posterLanguage": "en",
+    "rating": 8.227,
+    "voteCount": 1695,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/2085"
+  },
+  {
+    "id": "tmdb-tv-1931",
+    "title": "Приключения мишек Гамми (1985 - 1991)",
+    "category": "cartoons",
+    "tmdbId": 1931,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/6bVHyql7fIA6DA7BTKw9sw4tSIx.jpg",
+    "posterLanguage": "en",
+    "rating": 7.5,
+    "voteCount": 283,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/1931"
+  },
+  {
+    "id": "tmdb-tv-2720",
+    "title": "Чудеса на виражах (1990 - 1991)",
+    "category": "cartoons",
+    "tmdbId": 2720,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/5YrzivFh1mKtUlje1ZHZvFxJRgL.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.4,
+    "voteCount": 229,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/2720"
+  },
+  {
+    "id": "tmdb-tv-240",
+    "title": "Приключения Джеки Чана (2000 - 2005)",
+    "category": "cartoons",
+    "tmdbId": 240,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/oG8z6WK7Y30eAw3ryNEQvCyfYKN.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.156,
+    "voteCount": 905,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/240"
+  },
+  {
+    "id": "tmdb-tv-2129",
+    "title": "Приключения Джимми Нейтрона, мальчика-гения (2002 - 2006)",
+    "category": "cartoons",
+    "tmdbId": 2129,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/iSPhSejcTf0uLNtltk7Thx8w75Z.jpg",
+    "posterLanguage": "en",
+    "rating": 7.4,
+    "voteCount": 884,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/2129"
+  },
+  {
+    "id": "tmdb-tv-2309",
+    "title": "Дэнни-призрак (2004 - 2007)",
+    "category": "cartoons",
+    "tmdbId": 2309,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/pBUOFBmZLaIxzjDjQP7d3QZrd4w.jpg",
+    "posterLanguage": "en",
+    "rating": 8.304,
+    "voteCount": 1189,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/2309"
+  },
+  {
+    "id": "tmdb-tv-2405",
+    "title": "Джонни Браво (1997 - 2004)",
+    "category": "cartoons",
+    "tmdbId": 2405,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/obbdeoOk8XSXzJrWGiBbaeMMSMl.jpg",
+    "posterLanguage": "en",
+    "rating": 7.3,
+    "voteCount": 671,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/2405"
+  },
+  {
+    "id": "tmdb-tv-2345",
+    "title": "Ким Пять-с-плюсом (2002 - 2007)",
+    "category": "cartoons",
+    "tmdbId": 2345,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/mZklBKwqv1vsgkPJaFZU2tqc59.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.514,
+    "voteCount": 593,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/2345"
+  },
+  {
+    "id": "tmdb-tv-137",
+    "title": "Чародейки (2004 - 2006)",
+    "category": "cartoons",
+    "tmdbId": 137,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/kA075dPnDQ1WfzTLe4t0VgBKXF6.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.365,
+    "voteCount": 85,
+    "originCountries": [
+      "IT",
+      "FR"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/137"
+  },
+  {
+    "id": "tmdb-tv-2808",
+    "title": "Тотали Спайс! (2001 - ...)",
+    "category": "cartoons",
+    "tmdbId": 2808,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/rhUJTIjan1zZBC1YmPoQXkgo75H.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.368,
+    "voteCount": 307,
+    "originCountries": [
+      "FR"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/2808"
+  },
+  {
+    "id": "tmdb-tv-92685",
+    "title": "Дом совы (2020 - 2023)",
+    "category": "cartoons",
+    "tmdbId": 92685,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/ywYCENHyhSEypE6rRdJa7dQr3GX.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.7,
+    "voteCount": 1859,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/92685"
+  },
+  {
+    "id": "tmdb-tv-85349",
+    "title": "Амфибия (2019 - 2022)",
+    "category": "cartoons",
+    "tmdbId": 85349,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/qD9yjHsPWoYA1VOIEjGhrWKvsKE.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.62,
+    "voteCount": 371,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/85349"
+  },
+  {
+    "id": "tmdb-tv-91425",
+    "title": "Бесконечный поезд (2019 - 2021)",
+    "category": "cartoons",
+    "tmdbId": 91425,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/qCVlHGNcrlgm0QsV1MAPOhR0EfK.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.4,
+    "voteCount": 331,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/91425"
+  },
+  {
+    "id": "tmdb-tv-89456",
+    "title": "Первобытный (2019 - ...)",
+    "category": "cartoons",
+    "tmdbId": 89456,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/im9BS6yx0V7eNTTLg6oV02jl2S.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.643,
+    "voteCount": 1645,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/89456"
+  },
+  {
+    "id": "tmdb-tv-71024",
+    "title": "Кастлвания (2017 - 2021)",
+    "category": "cartoons",
+    "tmdbId": 71024,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/1y74WH7RU7Rgdf8DGJNFLi7ebpU.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.273,
+    "voteCount": 1650,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/71024"
+  },
+  {
+    "id": "tmdb-tv-73021",
+    "title": "Разочарование (2018 - 2023)",
+    "category": "cartoons",
+    "tmdbId": 73021,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/5bJLqQqUOyu48VzJ5A5hI1dnmqv.jpg",
+    "posterLanguage": "ru",
+    "rating": 7.4,
+    "voteCount": 1386,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/73021"
+  },
+  {
+    "id": "tmdb-tv-97727",
+    "title": "Корпорация «Заговор» (2021 - 2022)",
+    "category": "cartoons",
+    "tmdbId": 97727,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/whO9CP4ujhq3qDQHs6v4z3vWPVG.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.116,
+    "voteCount": 1039,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/97727"
+  },
+  {
+    "id": "tmdb-tv-74440",
+    "title": "Харли Квинн (2019 - 2025)",
+    "category": "cartoons",
+    "tmdbId": 74440,
+    "mediaType": "tv",
+    "posterUrl": "/api/poster/4jNimEp4AJgPMDDKUWBZaE9CXkq.jpg",
+    "posterLanguage": "ru",
+    "rating": 8.3,
+    "voteCount": 1202,
+    "originCountries": [
+      "US"
+    ],
+    "curated": true,
+    "sourceUrl": "https://www.themoviedb.org/tv/74440"
   }
 ]

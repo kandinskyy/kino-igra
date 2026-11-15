@@ -3,8 +3,12 @@ import { TIERS, shuffle, assignRank } from '../night-club/model.js';
 import identities from '../../../shared/player-identities.json' with { type: 'json' };
 import categories from '../../../shared/catalog-categories.json' with { type: 'json' };
 import catalog from '../../../backend/movies.json' with { type: 'json' };
+import superheroCatalog from '../../../shared/superhero-catalog.json' with { type: 'json' };
+import superheroCharacters from '../../../shared/superhero-characters.json' with { type: 'json' };
 
-const CATALOG = catalog;
+const superheroIds = new Set(superheroCatalog.works.map(work => work.id));
+const specialCategories = new Set(categories.filter(category => category.special).map(category => category.id));
+const CATALOG = [...catalog, ...catalog.filter(movie => superheroIds.has(movie.id)).map(movie => ({ ...movie, category: 'superheroes' })), ...superheroCharacters];
 const normalizeTitle = title => title.toLowerCase().replace(/ё/g,'е').replace(/[.,:;!?"'«»()]/g,'').replace(/\s+/g,' ').trim();
 const copy = value => structuredClone(value);
 const assert = (condition, message) => { if (!condition) throw Error(message); };
@@ -175,7 +179,7 @@ export function dispatch(room, event, data = {}, playerId = 'me') {
       const target = data.targetVP ?? room.targetVP, circles = data.circles ?? room.circles;
       assert(Number.isInteger(target) && target >= 1 && target <= 999 && Number.isInteger(circles) && circles >= 1 && circles <= 999, 'Введите целое число от 1 до 999');
       assert(data.mode === undefined || ['original', 'opinion'].includes(data.mode), 'Неизвестный режим');
-      assert(data.categories === undefined || Array.isArray(data.categories) && data.categories.length > 0 && data.categories.every(id => categories.some(c => c.id === id)), 'Выберите категории');
+      assert(data.categories === undefined || Array.isArray(data.categories) && data.categories.length > 0 && data.categories.every(id => categories.some(c => c.id === id)) && (!data.categories.some(id => specialCategories.has(id)) || data.categories.length === 1), 'Выберите одну особую категорию или обычные категории');
       for (const key of ['hiddenMode', 'repeatRatings']) assert(data[key] === undefined || typeof data[key] === 'boolean', 'Некорректный переключатель');
       for (const key of ['targetVP', 'categories', 'mode', 'circles', 'hiddenMode', 'repeatRatings']) if (data[key] !== undefined) room[key] = copy(data[key]);
       break;

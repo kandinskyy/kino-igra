@@ -1,0 +1,1223 @@
+{
+  "description": "Обе подборки утверждены владельцем 2026-11-15. Отдельные сезоны не добавляются.",
+  "works": [
+    {
+      "title": "Остаться в живых",
+      "query": "Lost",
+      "year": 2004,
+      "category": "series",
+      "tmdbId": 4607,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Побег",
+      "query": "Prison Break",
+      "year": 2005,
+      "category": "series",
+      "tmdbId": 2288,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Клан Сопрано",
+      "query": "The Sopranos",
+      "year": 1999,
+      "category": "series",
+      "tmdbId": 1398,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Прослушка",
+      "query": "The Wire",
+      "year": 2002,
+      "category": "series",
+      "tmdbId": 1438,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Секретные материалы",
+      "query": "The X-Files",
+      "year": 1993,
+      "category": "series",
+      "tmdbId": 4087,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Ходячие мертвецы",
+      "query": "The Walking Dead",
+      "year": 2010,
+      "category": "series",
+      "tmdbId": 1402,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Острые козырьки",
+      "query": "Peaky Blinders",
+      "year": 2013,
+      "category": "series",
+      "tmdbId": 60574,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Лучше звоните Солу",
+      "query": "Better Call Saul",
+      "year": 2015,
+      "category": "series",
+      "tmdbId": 60059,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Мистер Робот",
+      "query": "Mr. Robot",
+      "year": 2015,
+      "category": "series",
+      "tmdbId": 62560,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Чёрное зеркало",
+      "query": "Black Mirror",
+      "year": 2011,
+      "category": "series",
+      "tmdbId": 42009,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Тьма",
+      "query": "Dark",
+      "year": 2017,
+      "category": "series",
+      "tmdbId": 70523,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Чернобыль",
+      "query": "Chernobyl",
+      "year": 2019,
+      "category": "series",
+      "tmdbId": 87108,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Разделение",
+      "query": "Severance",
+      "year": 2022,
+      "category": "series",
+      "tmdbId": 95396,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Наследники",
+      "query": "Succession",
+      "year": 2018,
+      "category": "series",
+      "tmdbId": 76331,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Игра в кальмара",
+      "query": "Squid Game",
+      "year": 2021,
+      "category": "series",
+      "tmdbId": 93405,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Уэнсдэй",
+      "query": "Wednesday",
+      "year": 2022,
+      "category": "series",
+      "tmdbId": 119051,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Фоллаут",
+      "query": "Fallout",
+      "year": 2024,
+      "category": "series",
+      "tmdbId": 106379,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Сёгун",
+      "query": "Shogun",
+      "year": 2024,
+      "category": "series",
+      "tmdbId": 126308,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Кухня",
+      "query": "Кухня",
+      "year": 2012,
+      "category": "series",
+      "tmdbId": 45994,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Интерны",
+      "query": "Интерны",
+      "year": 2010,
+      "category": "series",
+      "tmdbId": 32651,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Бандитский Петербург",
+      "query": "Бандитский Петербург",
+      "year": 2000,
+      "category": "series",
+      "tmdbId": 64281,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Слово пацана. Кровь на асфальте",
+      "query": "Слово пацана. Кровь на асфальте",
+      "year": 2023,
+      "category": "series",
+      "tmdbId": 234763,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Ганнибал",
+      "query": "Hannibal",
+      "year": 2013,
+      "category": "series",
+      "tmdbId": 40008,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Спартак: Кровь и песок",
+      "query": "Spartacus",
+      "year": 2010,
+      "category": "series",
+      "tmdbId": 46296,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Рим",
+      "query": "Rome",
+      "year": 2005,
+      "category": "series",
+      "tmdbId": 1891,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Братья по оружию",
+      "query": "Band of Brothers",
+      "year": 2001,
+      "category": "series",
+      "tmdbId": 4613,
+      "mediaType": "tv"
+    },
+    {
+      "title": "24 часа",
+      "query": "24",
+      "year": 2001,
+      "category": "series",
+      "tmdbId": 1973,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Обмани меня",
+      "query": "Lie to Me",
+      "year": 2009,
+      "category": "series",
+      "tmdbId": 8358,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Касл",
+      "query": "Castle",
+      "year": 2009,
+      "category": "series",
+      "tmdbId": 1419,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Форс-мажоры",
+      "query": "Suits",
+      "year": 2011,
+      "category": "series",
+      "tmdbId": 37680,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Теория большого взрыва",
+      "query": "The Big Bang Theory",
+      "year": 2007,
+      "category": "series",
+      "tmdbId": 1418,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Мистер Бин",
+      "query": "Mr. Bean",
+      "year": 1990,
+      "category": "series",
+      "tmdbId": 4327,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Альф",
+      "query": "ALF",
+      "year": 1986,
+      "category": "series",
+      "tmdbId": 4658,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Зачарованные",
+      "query": "Charmed",
+      "year": 1998,
+      "category": "series",
+      "tmdbId": 1981,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Баффи — истребительница вампиров",
+      "query": "Buffy the Vampire Slayer",
+      "year": 1997,
+      "category": "series",
+      "tmdbId": 95,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Пацаны",
+      "query": "The Boys",
+      "year": 2019,
+      "category": "series",
+      "tmdbId": 76479,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Бумажный дом",
+      "query": "Money Heist",
+      "year": 2017,
+      "category": "series",
+      "tmdbId": 71446,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Поколение «Ви»",
+      "query": "Gen V",
+      "year": 2023,
+      "category": "series",
+      "tmdbId": 205715,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Дом Дракона",
+      "query": "House of the Dragon",
+      "year": 2022,
+      "category": "series",
+      "tmdbId": 94997,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Ведьмак",
+      "query": "The Witcher",
+      "year": 2019,
+      "category": "series",
+      "tmdbId": 71912,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Андор",
+      "query": "Andor",
+      "year": 2022,
+      "category": "series",
+      "tmdbId": 83867,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Ход королевы",
+      "query": "The Queen's Gambit",
+      "year": 2020,
+      "category": "series",
+      "tmdbId": 87739,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Нарко",
+      "query": "Narcos",
+      "year": 2015,
+      "category": "series",
+      "tmdbId": 63351,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Озарк",
+      "query": "Ozark",
+      "year": 2017,
+      "category": "series",
+      "tmdbId": 69740,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Медведь",
+      "query": "The Bear",
+      "year": 2022,
+      "category": "series",
+      "tmdbId": 136315,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Белый лотос",
+      "query": "The White Lotus",
+      "year": 2021,
+      "category": "series",
+      "tmdbId": 111803,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Бункер",
+      "query": "Silo",
+      "year": 2023,
+      "category": "series",
+      "tmdbId": 125988,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Задача трёх тел",
+      "query": "3 Body Problem",
+      "year": 2024,
+      "category": "series",
+      "tmdbId": 108545,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Убийства в одном здании",
+      "query": "Only Murders in the Building",
+      "year": 2021,
+      "category": "series",
+      "tmdbId": 107113,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Детство Шелдона",
+      "query": "Young Sheldon",
+      "year": 2017,
+      "category": "series",
+      "tmdbId": 71728,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Мажор",
+      "query": "Мажор",
+      "year": 2014,
+      "category": "series",
+      "tmdbId": 63435,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Метод",
+      "query": "Метод",
+      "year": 2015,
+      "category": "series",
+      "tmdbId": 64446,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Полицейский с Рублёвки",
+      "query": "Полицейский с Рублёвки",
+      "year": 2016,
+      "category": "series",
+      "tmdbId": 65953,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Реальные пацаны",
+      "query": "Реальные пацаны",
+      "year": 2010,
+      "category": "series",
+      "tmdbId": 46005,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Универ",
+      "query": "Универ",
+      "year": 2008,
+      "category": "series",
+      "tmdbId": 46087,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Сваты",
+      "query": "Сваты",
+      "year": 2008,
+      "category": "series",
+      "tmdbId": 46014,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Вампиры средней полосы",
+      "query": "Вампиры средней полосы",
+      "year": 2021,
+      "category": "series",
+      "tmdbId": 105136,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Триггер",
+      "query": "Триггер",
+      "year": 2020,
+      "category": "series",
+      "tmdbId": 99671,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Чужой",
+      "query": "Alien",
+      "year": 1979,
+      "category": "films",
+      "tmdbId": 348,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Психо",
+      "query": "Psycho",
+      "year": 1960,
+      "category": "films",
+      "tmdbId": 539,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Однажды в Америке",
+      "query": "Once Upon a Time in America",
+      "year": 1984,
+      "category": "films",
+      "tmdbId": 311,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Касабланка",
+      "query": "Casablanca",
+      "year": 1942,
+      "category": "films",
+      "searchYear": 1943,
+      "yearSource": "https://catalog.afi.com/Film/27175-CASABLANCA",
+      "tmdbId": 289,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Окно во двор",
+      "query": "Rear Window",
+      "year": 1954,
+      "category": "films",
+      "tmdbId": 567,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Семь самураев",
+      "query": "Seven Samurai",
+      "year": 1954,
+      "category": "films",
+      "tmdbId": 346,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Догма",
+      "query": "Dogma",
+      "year": 1999,
+      "category": "films",
+      "tmdbId": 1832,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Анора",
+      "query": "Anora",
+      "year": 2024,
+      "category": "films",
+      "tmdbId": 1064213,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Еретик",
+      "query": "Heretic",
+      "year": 2024,
+      "category": "films",
+      "tmdbId": 1138194,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Чужие",
+      "query": "Aliens",
+      "year": 1986,
+      "category": "films",
+      "tmdbId": 679,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Гражданин Кейн",
+      "query": "Citizen Kane",
+      "year": 1941,
+      "category": "films",
+      "tmdbId": 15,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Головокружение",
+      "query": "Vertigo",
+      "year": 1958,
+      "category": "films",
+      "tmdbId": 426,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Охотник на оленей",
+      "query": "The Deer Hunter",
+      "year": 1978,
+      "category": "films",
+      "tmdbId": 11778,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Птицы",
+      "query": "The Birds",
+      "year": 1963,
+      "category": "films",
+      "tmdbId": 571,
+      "mediaType": "movie"
+    },
+    {
+      "title": "В джазе только девушки",
+      "query": "Some Like It Hot",
+      "year": 1959,
+      "category": "films",
+      "tmdbId": 239,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Завтрак у Тиффани",
+      "query": "Breakfast at Tiffany's",
+      "year": 1961,
+      "category": "films",
+      "tmdbId": 164,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Римские каникулы",
+      "query": "Roman Holiday",
+      "year": 1953,
+      "category": "films",
+      "tmdbId": 804,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Китайский квартал",
+      "query": "Chinatown",
+      "year": 1974,
+      "category": "films",
+      "tmdbId": 829,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Клерки",
+      "query": "Clerks",
+      "year": 1994,
+      "category": "films",
+      "tmdbId": 2292,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Жмурки",
+      "query": "Жмурки",
+      "year": 2005,
+      "category": "films",
+      "tmdbId": 20994,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Кин-дза-дза!",
+      "query": "Кин-дза-дза!",
+      "year": 1986,
+      "category": "films",
+      "tmdbId": 20874,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Игла",
+      "query": "Игла",
+      "year": 1988,
+      "category": "films",
+      "searchYear": 1989,
+      "yearSource": "https://www.kinopoisk.ru/film/42576/dates/",
+      "tmdbId": 20847,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Асса",
+      "query": "Асса",
+      "year": 1987,
+      "category": "films",
+      "tmdbId": 47985,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Груз 200",
+      "query": "Груз 200",
+      "year": 2007,
+      "category": "films",
+      "tmdbId": 34869,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Покровские ворота",
+      "query": "Покровские ворота",
+      "year": 1983,
+      "category": "films",
+      "tmdbId": 37176,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Собачье сердце",
+      "query": "Собачье сердце",
+      "year": 1988,
+      "category": "films",
+      "tmdbId": 43680,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Чужой: Ромул",
+      "query": "Alien: Romulus",
+      "year": 2024,
+      "category": "films",
+      "tmdbId": 945961,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Формула-1",
+      "query": "F1",
+      "year": 2025,
+      "category": "films",
+      "tmdbId": 911430,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Финикийская схема",
+      "query": "The Phoenician Scheme",
+      "year": 2025,
+      "category": "films",
+      "tmdbId": 1137350,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Падение империи",
+      "query": "Civil War",
+      "year": 2024,
+      "category": "films",
+      "tmdbId": 929590,
+      "mediaType": "movie"
+    },
+    {
+      "title": "Ковбой Бибоп",
+      "query": "Cowboy Bebop",
+      "year": 1998,
+      "category": "anime",
+      "tmdbId": 30991,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Самурай Чамплу",
+      "query": "Samurai Champloo",
+      "year": 2004,
+      "category": "anime",
+      "tmdbId": 1063,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Берсерк",
+      "query": "Berserk",
+      "year": 1997,
+      "category": "anime",
+      "tmdbId": 35935,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Триган",
+      "query": "Trigun",
+      "year": 1998,
+      "category": "anime",
+      "tmdbId": 26453,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Хеллсинг",
+      "query": "Hellsing",
+      "year": 2001,
+      "category": "anime",
+      "tmdbId": 16830,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Эльфийская песнь",
+      "query": "Elfen Lied",
+      "year": 2004,
+      "category": "anime",
+      "tmdbId": 42671,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Паразит: Учение о жизни",
+      "query": "Parasyte -the maxim-",
+      "year": 2014,
+      "category": "anime",
+      "tmdbId": 61459,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Клинок, рассекающий демонов",
+      "query": "Demon Slayer: Kimetsu no Yaiba",
+      "year": 2019,
+      "category": "anime",
+      "tmdbId": 85937,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Моя геройская академия",
+      "query": "My Hero Academia",
+      "year": 2016,
+      "category": "anime",
+      "tmdbId": 65930,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Сага о Винланде",
+      "query": "Vinland Saga",
+      "year": 2019,
+      "category": "anime",
+      "tmdbId": 88803,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Город, в котором меня нет",
+      "query": "ERASED",
+      "year": 2016,
+      "category": "anime",
+      "tmdbId": 65249,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Доктор Стоун",
+      "query": "Dr. STONE",
+      "year": 2019,
+      "category": "anime",
+      "tmdbId": 86031,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Пожиратель душ",
+      "query": "Soul Eater",
+      "year": 2008,
+      "category": "anime",
+      "tmdbId": 37305,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Подземелье вкусностей",
+      "query": "Delicious in Dungeon",
+      "year": 2024,
+      "category": "anime",
+      "tmdbId": 207784,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Стальной алхимик",
+      "query": "Fullmetal Alchemist",
+      "year": 2003,
+      "category": "anime",
+      "tmdbId": 37863,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Хвост Феи",
+      "query": "Fairy Tail",
+      "year": 2009,
+      "category": "anime",
+      "tmdbId": 46261,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Обещанный Неверленд",
+      "query": "The Promised Neverland",
+      "year": 2019,
+      "category": "anime",
+      "tmdbId": 83097,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Созданный в Бездне",
+      "query": "Made in Abyss",
+      "year": 2017,
+      "category": "anime",
+      "tmdbId": 72636,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Дороро",
+      "query": "Dororo",
+      "year": 2019,
+      "category": "anime",
+      "tmdbId": 83100,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Убийца Акаме!",
+      "query": "Akame ga Kill!",
+      "year": 2014,
+      "category": "anime",
+      "tmdbId": 61223,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Бездомный бог",
+      "query": "Noragami",
+      "year": 2014,
+      "category": "anime",
+      "tmdbId": 64710,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Пламенная бригада пожарных",
+      "query": "Fire Force",
+      "year": 2019,
+      "category": "anime",
+      "tmdbId": 88046,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Твоя апрельская ложь",
+      "query": "Your Lie in April",
+      "year": 2014,
+      "category": "anime",
+      "tmdbId": 61663,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Торадора!",
+      "query": "Toradora!",
+      "year": 2008,
+      "category": "anime",
+      "tmdbId": 42916,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Ангельские ритмы!",
+      "query": "Angel Beats!",
+      "year": 2010,
+      "category": "anime",
+      "tmdbId": 42942,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Нана",
+      "query": "NANA",
+      "year": 2006,
+      "category": "anime",
+      "tmdbId": 56568,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Бакуман",
+      "query": "Bakuman",
+      "year": 2010,
+      "category": "anime",
+      "tmdbId": 36041,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Эрго Прокси",
+      "query": "Ergo Proxy",
+      "year": 2006,
+      "category": "anime",
+      "tmdbId": 1097,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Аватар: Легенда об Аанге",
+      "query": "Avatar: The Last Airbender",
+      "year": 2005,
+      "category": "cartoons",
+      "tmdbId": 246,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Губка Боб Квадратные Штаны",
+      "query": "SpongeBob SquarePants",
+      "year": 1999,
+      "category": "cartoons",
+      "tmdbId": 387,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Том и Джерри",
+      "query": "The Tom and Jerry Show",
+      "year": 1975,
+      "category": "cartoons",
+      "note": "Самостоятельный телевизионный сериал 1975 года; полнометражный фильм 1992 года уже есть.",
+      "tmdbId": 7842,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Ну, погоди!",
+      "query": "Ну, погоди!",
+      "year": 1969,
+      "category": "cartoons",
+      "tmdbId": 6138,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Смешарики",
+      "query": "Смешарики",
+      "year": 2004,
+      "category": "cartoons",
+      "tmdbId": 6589,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Утиные истории",
+      "query": "DuckTales",
+      "year": 1987,
+      "category": "cartoons",
+      "tmdbId": 720,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Чип и Дейл спешат на помощь",
+      "query": "Chip 'n' Dale: Rescue Rangers",
+      "year": 1989,
+      "category": "cartoons",
+      "tmdbId": 1615,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Чёрный Плащ",
+      "query": "Darkwing Duck",
+      "year": 1991,
+      "category": "cartoons",
+      "tmdbId": 3319,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Бэтмен",
+      "query": "Batman: The Animated Series",
+      "year": 1992,
+      "category": "cartoons",
+      "franchise": "dc",
+      "tmdbId": 2098,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Лига справедливости",
+      "query": "Justice League",
+      "year": 2001,
+      "category": "cartoons",
+      "franchise": "dc",
+      "tmdbId": 1618,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Бен 10",
+      "query": "Ben 10",
+      "year": 2005,
+      "category": "cartoons",
+      "tmdbId": 4686,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Самурай Джек",
+      "query": "Samurai Jack",
+      "year": 2001,
+      "category": "cartoons",
+      "tmdbId": 2723,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Дарья",
+      "query": "Daria",
+      "year": 1997,
+      "category": "cartoons",
+      "tmdbId": 2131,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Эй, Арнольд!",
+      "query": "Hey Arnold!",
+      "year": 1996,
+      "category": "cartoons",
+      "tmdbId": 537,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Любовь, смерть и роботы",
+      "query": "Love, Death & Robots",
+      "year": 2019,
+      "category": "cartoons",
+      "tmdbId": 86831,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Котопёс",
+      "query": "CatDog",
+      "year": 1998,
+      "category": "cartoons",
+      "tmdbId": 1567,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Крутые бобры",
+      "query": "The Angry Beavers",
+      "year": 1997,
+      "category": "cartoons",
+      "tmdbId": 3579,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Кураж — трусливый пёс",
+      "query": "Courage the Cowardly Dog",
+      "year": 1999,
+      "category": "cartoons",
+      "tmdbId": 2085,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Приключения мишек Гамми",
+      "query": "Disney's Adventures of the Gummi Bears",
+      "year": 1985,
+      "category": "cartoons",
+      "tmdbId": 1931,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Чудеса на виражах",
+      "query": "TaleSpin",
+      "year": 1990,
+      "category": "cartoons",
+      "tmdbId": 2720,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Приключения Джеки Чана",
+      "query": "Jackie Chan Adventures",
+      "year": 2000,
+      "category": "cartoons",
+      "tmdbId": 240,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Приключения Джимми Нейтрона, мальчика-гения",
+      "query": "The Adventures of Jimmy Neutron: Boy Genius",
+      "year": 2002,
+      "category": "cartoons",
+      "tmdbId": 2129,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Дэнни-призрак",
+      "query": "Danny Phantom",
+      "year": 2004,
+      "category": "cartoons",
+      "tmdbId": 2309,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Джонни Браво",
+      "query": "Johnny Bravo",
+      "year": 1997,
+      "category": "cartoons",
+      "tmdbId": 2405,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Ким Пять-с-плюсом",
+      "query": "Kim Possible",
+      "year": 2002,
+      "category": "cartoons",
+      "tmdbId": 2345,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Чародейки",
+      "query": "W.I.T.C.H.",
+      "year": 2004,
+      "category": "cartoons",
+      "tmdbId": 137,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Тотали Спайс!",
+      "query": "Totally Spies!",
+      "year": 2001,
+      "category": "cartoons",
+      "searchYear": 2002,
+      "yearSource": "https://en.wikipedia.org/wiki/List_of_Totally_Spies%21_episodes",
+      "tmdbId": 2808,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Дом совы",
+      "query": "The Owl House",
+      "year": 2020,
+      "category": "cartoons",
+      "tmdbId": 92685,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Амфибия",
+      "query": "Amphibia",
+      "year": 2019,
+      "category": "cartoons",
+      "tmdbId": 85349,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Бесконечный поезд",
+      "query": "Infinity Train",
+      "year": 2019,
+      "category": "cartoons",
+      "tmdbId": 91425,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Первобытный",
+      "query": "Primal",
+      "year": 2019,
+      "category": "cartoons",
+      "tmdbId": 89456,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Кастлвания",
+      "query": "Castlevania",
+      "year": 2017,
+      "category": "cartoons",
+      "tmdbId": 71024,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Разочарование",
+      "query": "Disenchantment",
+      "year": 2018,
+      "category": "cartoons",
+      "tmdbId": 73021,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Корпорация «Заговор»",
+      "query": "Inside Job",
+      "year": 2021,
+      "category": "cartoons",
+      "tmdbId": 97727,
+      "mediaType": "tv"
+    },
+    {
+      "title": "Харли Квинн",
+      "query": "Harley Quinn",
+      "year": 2019,
+      "category": "cartoons",
+      "franchise": "dc",
+      "tmdbId": 74440,
+      "mediaType": "tv"
+    }
+  ]
+}

@@ -1,4 +1,22 @@
 let context;
+// Soft confirmation pulses and a distinct rising cue for a published clue.
+export function playKinonamesCue(kind = 'vote') {
+  if (context?.state !== 'running') return false;
+  const start=context.currentTime;
+  const notes=kind==='clue'?[440,554,659]:[330];
+  notes.forEach((frequency,index)=>{
+    const at=start+index*.09, oscillator=context.createOscillator(), gain=context.createGain();
+    oscillator.type='sine';
+    oscillator.frequency.setValueAtTime(frequency,at);
+    gain.gain.setValueAtTime(0,at);
+    gain.gain.linearRampToValueAtTime(kind==='clue'?.045:.025,at+.02);
+    gain.gain.exponentialRampToValueAtTime(.0001,at+.22);
+    oscillator.connect(gain).connect(context.destination);
+    oscillator.start(at);oscillator.stop(at+.24);
+    oscillator.onended=()=>{oscillator.disconnect();gain.disconnect();};
+  });
+  return true;
+}
 export async function unlockGameAudio() {
   try {
     const Audio = window.AudioContext || window.webkitAudioContext;

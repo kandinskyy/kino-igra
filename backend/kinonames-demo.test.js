@@ -5,6 +5,21 @@ const {createDemo} = require('./kinonames-demo.cjs');
 const lobby = snapshot => snapshot.lobby;
 const game = snapshot => snapshot.lobby?.kinonames.game;
 
+test('finished demo returns to editable foyer only for host',()=>{
+ const demo=createDemo({now:100000});
+ demo.command('leader',{command:'create'});
+ demo.command('leader',{command:'start'});
+ assert.throws(()=>demo.command('leader',{command:'action',event:'kinonames_return_lobby'}),/завершите/);
+ const finished=demo.command('leader',{command:'last'});
+ assert.equal(game(finished).phase,'finished');
+ assert.throws(()=>demo.command('player',{command:'action',event:'kinonames_return_lobby'}),/хост/);
+ const returned=demo.command('leader',{command:'action',event:'kinonames_return_lobby'});
+ assert.equal(lobby(returned).state,'lobby');
+ assert.equal(game(returned),null);
+ assert.deepEqual(lobby(returned).kinonames.settings,lobby(finished).kinonames.settings);
+ assert.equal(lobby(demo.command('leader',{command:'start'})).state,'kinonames');
+});
+
 test('demo walks to cooperative-free competitive blue victory with private leader view',()=>{
  const demo=createDemo({now:100000});
  let s=demo.snapshot('leader');
