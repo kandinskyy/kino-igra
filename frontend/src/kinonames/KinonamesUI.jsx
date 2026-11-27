@@ -7,7 +7,7 @@ import {Avatar} from '../components/Identity.jsx';
 import portraits from './portraits.json';
 import './kinonames.css';
 
-export function KinonamesSettings({value, editable, onSave, compact = false}) {
+export function KinonamesSettings({value, editable, onSave, compact = false, universePicker}) {
   const settings = useMemo(()=>mergeKinonamesSettings(value),[value]);
   const [draft, setDraft] = useState(settings);
   const [pending, setPending] = useState(false);
@@ -57,6 +57,7 @@ export function KinonamesSettings({value, editable, onSave, compact = false}) {
       <option value="competitive">Многопользовательский</option><option value="coop">Одиночный</option>
     </select><ChevronDown aria-hidden="true"/></span></label>
     <div className="kn-locked-category"><span>Категория</span><strong>Супергероика</strong></div>
+    {universePicker}
     <button type="button" className="kn-mode-settings-trigger" onClick={()=>detailsDialog.current?.showModal()}><Settings2 size={16}/> Настройка режима</button>
     {error&&<p className="kn-error" role="alert">{error}</p>}
     {!editable&&<p className="kn-setting-note">Параметры меняет создатель комнаты.</p>}

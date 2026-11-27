@@ -38,10 +38,12 @@ const io = new Server(server, {
 const lobbies = new Map();
 const roomActions = require('./room-actions');
 const lifecycle = require('./room-lifecycle');
-const { validCategorySelection } = require('./catalog-selection');
+const { validCategorySelection, validCharacterUniverses } = require('./catalog-selection');
 const modes = require('./match-modes')({lobbies, emit: emitLobbyUpdate, clearTimer: clearLobbyTimer, endRound});
 const roomStore = require('./room-store')(lobbies);
-const kinonames = require('./kinonames-room')({ lobbies, emit: emitLobbyUpdate, clearTimer: clearLobbyTimer, catalog: require('../shared/kinonames/catalog.json').records });
+const kinonamesCatalog = require('../shared/kinonames/catalog.json').records;
+const superheroCharacters = require('../shared/superhero-characters.json');
+const kinonames = require('./kinonames-room')({ lobbies, emit: emitLobbyUpdate, clearTimer: clearLobbyTimer, catalog: kinonamesCatalog });
 let saveTimer;
 function saveRooms() {
     clearTimeout(saveTimer);
@@ -58,16 +60,21 @@ function admitWaiting(room){
     room.waitingPlayers=[];
 }
 function sanitizeLobby(lobby, playerId) {
+    const characterUniverses = lobby.characterUniverses ?? null;
     if(lobby.waitingPlayers?.some(p=>p.id===playerId))return {
         id:lobby.id,host:lobby.host,state:'waiting',mode:lobby.mode||'original',waitingRoom:true,
-        players:roomMembers(lobby).map(publicPlayer),chat:lobby.chat||[],allColors:COLORS,
+        players:roomMembers(lobby).map(publicPlayer),chat:lobby.chat||[],allColors:COLORS,characterUniverses,
     };
     const { id, host, targetVP, state, movies, timeLeft, timerRunning, roundPoints, roundDetails,
         roundAverages, isFinalRound, pausedDueToDisconnect, disconnectedPlayerName, disconnectedPlayerId, roundId } = lobby;
     if (lobby.mode === 'kinonames') return {
         id, host, targetVP, state, roundId, mode: 'kinonames',
         players: lobby.players.map(publicPlayer), waitingPlayers:(lobby.waitingPlayers||[]).map(publicPlayer),allColors: COLORS,
-        categories: ['superheroes'], chat: lobby.chat || [],
+        categories: ['superheroes'], chat: lobby.chat || [], characterUniverses,
+        ...(state === 'lobby' ? { ratingSettings: {
+            categories: lobby.categories || ['films'], targetVP, circles: lobby.circles || 1,
+            hiddenMode: !!lobby.hiddenMode, repeatRatings: !!lobby.repeatRatings,
+        } } : {}),
         kinonames: kinonames.publicView(lobby, playerId),
     };
     const progress = Object.fromEntries(lobby.players.map(p => [p.id, Object.keys(lobby.ratings[p.id] || {}).length]));
@@ -75,7 +82,7 @@ function sanitizeLobby(lobby, playerId) {
     return modes.publicView(lobby, playerId, { id, host, targetVP, state, movies, timeLeft, timerRunning, roundPoints, roundDetails,
         roundAverages, isFinalRound, pausedDueToDisconnect, disconnectedPlayerName, disconnectedPlayerId, roundId,
         players: lobby.players.map(publicPlayer),waitingPlayers:(lobby.waitingPlayers||[]).map(publicPlayer),winner: lobby.winner ? publicPlayer(lobby.winner) : null,
-        allColors: COLORS, progress, categories: lobby.categories || ['films'],
+        allColors: COLORS, progress, categories: lobby.categories || ['films'], characterUniverses,
         allVoted: state === 'round_start' && active.length > 0 && active.every(p => progress[p.id] === 5),
         ratings: state === 'round_start' ? (playerId ? { [playerId]: lobby.ratings[playerId] || {} } : {}) : lobby.ratings });
 }
@@ -376,25 +383,38 @@ io.on('connection', (socket) => {
     });
 
     // Хост меняет цель победы в созданном лобби
-    socket.on('update_target_vp', ({ lobbyId, targetVP, categories, mode, circles, hiddenMode, repeatRatings }, callback) => {
+    socket.on('update_target_vp', ({ lobbyId, targetVP, categories, mode, circles, hiddenMode, repeatRatings, characterUniverses }, callback) => {
         const lobby = lobbies.get(lobbyId);
-        if (!lobby || lobby.host !== socket.data.playerId || lobby.state !== 'lobby') return;
-        if (mode !== 'kinonames' && lobby.mode !== 'kinonames' && categories !== undefined && !validCategorySelection(categories)) {
+        if (!lobby || lobby.host !== socket.data.playerId || lobby.state !== 'lobby') {
+            return callback({success:false,message:'Настройки можно изменить в лобби до начала игры'});
+        }
+        if (mode !== undefined && !['original','opinion','kinonames'].includes(mode)) return callback({success:false,message:'Неизвестный режим'});
+        const nextMode = mode ?? lobby.mode ?? 'original';
+        const nextCategories = categories ?? lobby.categories;
+        if (nextMode !== 'kinonames' && categories !== undefined && !validCategorySelection(categories)) {
             if (callback) callback({ success: false, message: 'Выберите обычные категории или одну особую категорию отдельно' });
             return;
         }
-        if (mode !== undefined && !['original','opinion','kinonames'].includes(mode)) return callback({success:false,message:'Неизвестный режим'});
         if (circles !== undefined && (!Number.isInteger(circles)||circles<1||circles>999)) return callback({success:false,message:'Введите от 1 до 999 кругов'});
         if ([hiddenMode,repeatRatings].some(v=>v!==undefined&&typeof v!=='boolean')) return callback({success:false,message:'Неверные условия'});
-        if (mode === 'kinonames' || lobby.mode === 'kinonames') {
+        if (characterUniverses !== undefined) {
+            const universeCatalog = nextMode === 'kinonames' ? kinonamesCatalog
+                : nextCategories?.includes('superhero_characters') ? superheroCharacters : null;
+            if (!universeCatalog) return callback({success:false,message:'Выбор вселенных доступен при игре с персонажами'});
+            if (!validCharacterUniverses(universeCatalog, characterUniverses)) {
+                return callback({success:false,message:'Выберите хотя бы одну доступную вселенную'});
+            }
+            lobby.characterUniverses = characterUniverses === null ? null : [...new Set(characterUniverses)];
+        }
+        if (nextMode === 'kinonames') {
             kinonames.ensure(lobby);
             // Keep the rating games' category/target/toggle preset intact.
-            if (mode !== undefined) lobby.mode = mode;
+            lobby.mode = nextMode;
             emitLobbyUpdate(lobbyId, lobby);
             return callback({success:true,targetVP:lobby.targetVP});
         }
-        const val = Math.min(Math.max(Number(targetVP) || 30, 1), 999);
-        Object.assign(lobby,{mode:mode??lobby.mode??'original',circles:circles??lobby.circles??1,hiddenMode:hiddenMode??lobby.hiddenMode??false,repeatRatings:repeatRatings??lobby.repeatRatings??false});
+        const val = targetVP === undefined ? lobby.targetVP : Math.min(Math.max(Number(targetVP) || 30, 1), 999);
+        Object.assign(lobby,{mode:nextMode,circles:circles??lobby.circles??1,hiddenMode:hiddenMode??lobby.hiddenMode??false,repeatRatings:repeatRatings??lobby.repeatRatings??false});
         lobby.targetVP = val;
         if (categories !== undefined) lobby.categories = [...new Set(categories)];
         emitLobbyUpdate(lobbyId, lobby);
@@ -513,6 +533,7 @@ io.on('connection', (socket) => {
             if (lobby.players.filter(p => p.connected).length < 2) {
                 return socket.emit('error_message', 'Для старта игры нужно минимум 2 игрока');
             }
+            const movies = pickMoviesForRound(lobby);
             clearLobbyTimer(lobby);
             lobby.roundId = (lobby.roundId || 0) + 1;
             lobby.state = 'round_start';
@@ -524,10 +545,7 @@ io.on('connection', (socket) => {
             lobby.winner = null;
             lobby.allVoted = false;
 
-            // Выбираем 5 случайных фильмов без повторений в лобби
-            if (!lobby.usedMovieIds) lobby.usedMovieIds = [];
-            if (!lobby.usedMovieTitles) lobby.usedMovieTitles = [];
-            lobby.movies = pickMoviesForRound(lobby);
+            lobby.movies = movies;
             modes.start(lobby);
 
             // Сбрасываем счетчики выбора фильмов
@@ -692,6 +710,7 @@ io.on('connection', (socket) => {
     socket.on('next_round', (lobbyId) => {
         const lobby = lobbies.get(lobbyId);
         if (lobby && lobby.host === socket.data.playerId) {
+            const movies = pickMoviesForRound(lobby);
             clearLobbyTimer(lobby);
             lobby.roundId = (lobby.roundId || 0) + 1;
             lobby.state = 'round_start';
@@ -705,8 +724,7 @@ io.on('connection', (socket) => {
             lobby.winner = null;
             lobby.allVoted = false;
 
-            // Выбираем 5 случайных фильмов без повторений в лобби
-            lobby.movies = pickMoviesForRound(lobby);
+            lobby.movies = movies;
             modes.start(lobby);
 
             // Сбрасываем счетчики выбора фильмов при старте нового раунда

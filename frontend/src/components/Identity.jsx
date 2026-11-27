@@ -26,6 +26,13 @@ export function Poster({
 }) {
   const proxied = movie.posterUrl?.startsWith("/api/poster/");
   const isCharacter = movie.kind === "character";
+  if (isCharacter && !movie.posterUrl) {
+    return (
+      <span className="character-nameplate" aria-hidden="true">
+        <span>{movie.title}</span>
+      </span>
+    );
+  }
   const sizes =
     variant === "fan"
       ? "(max-width: 720px) 87px, (max-width: 1100px) 94px, 122px"

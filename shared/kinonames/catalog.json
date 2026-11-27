@@ -3,9 +3,11 @@
   "generatedFrom": [
     "source-user-list.txt",
     "DC персонажи.docx",
-    "curation.json"
+    "curation.json",
+    "marvel-snap-expansion.json",
+    "expansion-selection.json"
   ],
-  "recordCount": 336,
+  "recordCount": 523,
   "imageCount": 0,
   "records": [
     {
@@ -55,7 +57,7 @@
     },
     {
       "id": "kn-b5fb3b3c655d5034",
-      "name": "Алая Ведьма (Ванда Максимофф)",
+      "name": "Алая Ведьма",
       "sources": [
         "user-prompt"
       ],
@@ -109,7 +111,7 @@
     },
     {
       "id": "kn-784072f9f8417e12",
-      "name": "Апокалипсис (Эн Сабах Нур)",
+      "name": "Апокалипсис",
       "sources": [
         "user-prompt"
       ],
@@ -245,7 +247,7 @@
     },
     {
       "id": "kn-5e37a20f33205a1b",
-      "name": "Блэйд (Эрик Брукс)",
+      "name": "Блэйд",
       "sources": [
         "user-prompt"
       ],
@@ -407,7 +409,7 @@
     },
     {
       "id": "kn-819766ff7034514f",
-      "name": "Веном (Эдди Брок)",
+      "name": "Веном",
       "sources": [
         "user-prompt"
       ],
@@ -434,7 +436,7 @@
     },
     {
       "id": "kn-cfe9890c84d0f2ee",
-      "name": "Воитель (Джеймс Роудс)",
+      "name": "Воитель",
       "sources": [
         "user-prompt"
       ],
@@ -479,7 +481,7 @@
     },
     {
       "id": "kn-1f0aa926e444565a",
-      "name": "Гамбит (Реми Лебо)",
+      "name": "Гамбит",
       "sources": [
         "user-prompt"
       ],
@@ -497,7 +499,7 @@
     },
     {
       "id": "kn-b7e119ddfdf10d94",
-      "name": "Гвен-паук (Гвен Стейси)",
+      "name": "Гвен-паук",
       "sources": [
         "user-prompt"
       ],
@@ -605,7 +607,7 @@
     },
     {
       "id": "kn-795bb3f44bf4b2cd",
-      "name": "Джаггернаут (Кейн Марко)",
+      "name": "Джаггернаут",
       "sources": [
         "user-prompt"
       ],
@@ -695,7 +697,7 @@
     },
     {
       "id": "kn-755f16f25df68f76",
-      "name": "Доктор Дум (Виктор фон Дум)",
+      "name": "Доктор Дум",
       "sources": [
         "user-prompt"
       ],
@@ -713,7 +715,7 @@
     },
     {
       "id": "kn-4a5242dee5410e00",
-      "name": "Доктор Осьминог (Отто Октавиус)",
+      "name": "Доктор Осьминог",
       "sources": [
         "user-prompt"
       ],
@@ -731,7 +733,7 @@
     },
     {
       "id": "kn-3e3e39acb1b94532",
-      "name": "Доктор Стрэндж (Стивен Стрэндж)",
+      "name": "Доктор Стрэндж",
       "sources": [
         "user-prompt"
       ],
@@ -767,7 +769,7 @@
     },
     {
       "id": "kn-3da3614d8b96b5bd",
-      "name": "Домино (Нина Турман)",
+      "name": "Домино",
       "sources": [
         "user-prompt"
       ],
@@ -794,7 +796,7 @@
     },
     {
       "id": "kn-13bbe912b2692078",
-      "name": "Дракс Разрушитель",
+      "name": "Дракс",
       "sources": [
         "user-prompt"
       ],
@@ -803,7 +805,7 @@
     },
     {
       "id": "kn-b518951b6436237f",
-      "name": "Дэдпул (Уэйд Уилсон)",
+      "name": "Дэдпул",
       "sources": [
         "user-prompt"
       ],
@@ -821,7 +823,7 @@
     },
     {
       "id": "kn-804493cf2dfb47d1",
-      "name": "Железный человек (Тони Старк)",
+      "name": "Железный человек",
       "sources": [
         "user-prompt"
       ],
@@ -848,7 +850,7 @@
     },
     {
       "id": "kn-e6c231818c26057f",
-      "name": "Женщина-Халк (Дженнифер Уолтерс)",
+      "name": "Женщина-Халк",
       "sources": [
         "user-prompt"
       ],
@@ -884,7 +886,7 @@
     },
     {
       "id": "kn-b0a98a14d80c79f0",
-      "name": "Звёздный Лорд (Питер Квилл)",
+      "name": "Звёздный Лорд",
       "sources": [
         "user-prompt"
       ],
@@ -902,7 +904,7 @@
     },
     {
       "id": "kn-c740eb5f016e2948",
-      "name": "Зверь (Хэнк Маккой)",
+      "name": "Зверь",
       "sources": [
         "user-prompt"
       ],
@@ -920,7 +922,7 @@
     },
     {
       "id": "kn-9085eca55e325c4b",
-      "name": "Зелёный Гоблин (Норман Озборн)",
+      "name": "Зелёный Гоблин",
       "sources": [
         "user-prompt"
       ],
@@ -965,7 +967,7 @@
     },
     {
       "id": "kn-56523b185ba3c2bf",
-      "name": "Зимний солдат (Баки Барнс)",
+      "name": "Баки Барнс",
       "sources": [
         "user-prompt"
       ],
@@ -1019,7 +1021,7 @@
     },
     {
       "id": "kn-716504e7718a1656",
-      "name": "Капитан Америка (Стив Роджерс)",
+      "name": "Капитан Америка",
       "sources": [
         "user-prompt"
       ],
@@ -1028,7 +1030,7 @@
     },
     {
       "id": "kn-174d684a8d9fbf72",
-      "name": "Капитан Америка (Сэм Уилсон)",
+      "name": "Сэм Уилсон — Капитан Америка",
       "sources": [
         "user-prompt"
       ],
@@ -1046,7 +1048,7 @@
     },
     {
       "id": "kn-4613d035b4d27864",
-      "name": "Капитан Марвел (Кэрол Дэнверс)",
+      "name": "Капитан Марвел",
       "sources": [
         "user-prompt"
       ],
@@ -1064,7 +1066,7 @@
     },
     {
       "id": "kn-1ec25b9680b881e4",
-      "name": "Каратель (Фрэнк Касл)",
+      "name": "Каратель",
       "sources": [
         "user-prompt"
       ],
@@ -1082,7 +1084,7 @@
     },
     {
       "id": "kn-85b34dfa441071de",
-      "name": "Карнаж (Клетус Кэседи)",
+      "name": "Карнаж",
       "sources": [
         "user-prompt"
       ],
@@ -1109,7 +1111,7 @@
     },
     {
       "id": "kn-72b5beb531200ed5",
-      "name": "Кейбл (Нейтан Саммерс)",
+      "name": "Кейбл",
       "sources": [
         "user-prompt"
       ],
@@ -1145,7 +1147,7 @@
     },
     {
       "id": "kn-feda8595bde71af6",
-      "name": "Киллмонгер (Н’Джадака)",
+      "name": "Киллмонгер",
       "sources": [
         "user-prompt"
       ],
@@ -1163,7 +1165,7 @@
     },
     {
       "id": "kn-ab7d4a16a6004b09",
-      "name": "Кингпин (Уилсон Фиск)",
+      "name": "Кингпин",
       "sources": [
         "user-prompt"
       ],
@@ -1190,7 +1192,7 @@
     },
     {
       "id": "kn-15ed66cf3db0a9b6",
-      "name": "Колосс (Пётр Распутин)",
+      "name": "Колосс",
       "sources": [
         "user-prompt"
       ],
@@ -1262,7 +1264,7 @@
     },
     {
       "id": "kn-aa05e9df38ca4406",
-      "name": "Красный Страж (Алексей Шостаков)",
+      "name": "Красный Страж",
       "sources": [
         "user-prompt"
       ],
@@ -1271,7 +1273,7 @@
     },
     {
       "id": "kn-10baabaa6e79cd82",
-      "name": "Красный Череп (Иоганн Шмидт)",
+      "name": "Красный Череп",
       "sources": [
         "user-prompt"
       ],
@@ -1388,7 +1390,7 @@
     },
     {
       "id": "kn-9cfd20fdb9b754df",
-      "name": "Лунный рыцарь (Марк Спектор)",
+      "name": "Лунный рыцарь",
       "sources": [
         "user-prompt"
       ],
@@ -1415,7 +1417,7 @@
     },
     {
       "id": "kn-5a9b9b6805a7b2e3",
-      "name": "Магнето (Эрик Леншерр)",
+      "name": "Магнето",
       "sources": [
         "user-prompt"
       ],
@@ -1622,7 +1624,7 @@
     },
     {
       "id": "kn-8080cbdbd5a463bf",
-      "name": "Мистер Фантастик (Рид Ричардс)",
+      "name": "Мистер Фантастик",
       "sources": [
         "user-prompt"
       ],
@@ -1649,7 +1651,7 @@
     },
     {
       "id": "kn-bb4eebd0f1927b2f",
-      "name": "Мистерио (Квентин Бек)",
+      "name": "Мистерио",
       "sources": [
         "user-prompt"
       ],
@@ -1658,7 +1660,7 @@
     },
     {
       "id": "kn-36bca3363e50803d",
-      "name": "Мистик (Рейвен Даркхолм)",
+      "name": "Мистик",
       "sources": [
         "user-prompt"
       ],
@@ -1694,7 +1696,7 @@
     },
     {
       "id": "kn-01379827150595ee",
-      "name": "Невидимая Леди (Сьюзан Шторм)",
+      "name": "Невидимая Леди",
       "sources": [
         "user-prompt"
       ],
@@ -1739,7 +1741,7 @@
     },
     {
       "id": "kn-d323b1af7eee9f39",
-      "name": "Носорог (Алексей Сицевич)",
+      "name": "Носорог",
       "sources": [
         "user-prompt"
       ],
@@ -1757,7 +1759,7 @@
     },
     {
       "id": "kn-a97e55504847dc42",
-      "name": "Ночной Змей (Курт Вагнер)",
+      "name": "Ночной Змей",
       "sources": [
         "user-prompt"
       ],
@@ -1820,7 +1822,7 @@
     },
     {
       "id": "kn-73ae65a6c9520072",
-      "name": "Оса (Хоуп ван Дайн)",
+      "name": "Хоуп ван Дайн",
       "sources": [
         "user-prompt"
       ],
@@ -1901,7 +1903,7 @@
     },
     {
       "id": "kn-ad07683bba691ec6",
-      "name": "Песочный человек (Флинт Марко)",
+      "name": "Песочный человек",
       "sources": [
         "user-prompt"
       ],
@@ -1964,7 +1966,7 @@
     },
     {
       "id": "kn-b443443540e75d44",
-      "name": "Призрачный гонщик (Джонни Блейз)",
+      "name": "Призрачный гонщик",
       "sources": [
         "user-prompt"
       ],
@@ -1991,7 +1993,7 @@
     },
     {
       "id": "kn-ee69ecc955cc5ad4",
-      "name": "Профессор Икс (Чарльз Ксавьер)",
+      "name": "Профессор Икс",
       "sources": [
         "user-prompt"
       ],
@@ -2126,7 +2128,7 @@
     },
     {
       "id": "kn-848f38adab1693b9",
-      "name": "Росомаха (Логан)",
+      "name": "Росомаха",
       "sources": [
         "user-prompt"
       ],
@@ -2135,7 +2137,7 @@
     },
     {
       "id": "kn-e1ffb5431842e249",
-      "name": "Росомаха (Лора Кинни)",
+      "name": "Икс-23",
       "sources": [
         "user-prompt"
       ],
@@ -2144,7 +2146,7 @@
     },
     {
       "id": "kn-8a6692ebabf10407",
-      "name": "Ртуть (Пьетро Максимофф)",
+      "name": "Ртуть",
       "sources": [
         "user-prompt"
       ],
@@ -2162,7 +2164,7 @@
     },
     {
       "id": "kn-3358e63f5bf589d6",
-      "name": "Саблезубый (Виктор Крид)",
+      "name": "Саблезубый",
       "sources": [
         "user-prompt"
       ],
@@ -2198,7 +2200,7 @@
     },
     {
       "id": "kn-518b59a28b73197d",
-      "name": "Серебряный Сёрфер (Норрин Радд)",
+      "name": "Серебряный Сёрфер",
       "sources": [
         "user-prompt"
       ],
@@ -2234,7 +2236,7 @@
     },
     {
       "id": "kn-a5f7546a3f2bd007",
-      "name": "Соколиный глаз (Клинт Бартон)",
+      "name": "Соколиный глаз",
       "sources": [
         "user-prompt"
       ],
@@ -2270,7 +2272,7 @@
     },
     {
       "id": "kn-ad2fa394943a4481",
-      "name": "Сорвиголова (Мэтт Мёрдок)",
+      "name": "Сорвиголова",
       "sources": [
         "user-prompt"
       ],
@@ -2342,7 +2344,7 @@
     },
     {
       "id": "kn-042cba34f5f5dd34",
-      "name": "Стервятник (Эдриан Тумс)",
+      "name": "Стервятник",
       "sources": [
         "user-prompt"
       ],
@@ -2414,7 +2416,7 @@
     },
     {
       "id": "kn-c23ddd715fac4d07",
-      "name": "Существо (Бен Гримм)",
+      "name": "Существо",
       "sources": [
         "user-prompt"
       ],
@@ -2450,7 +2452,7 @@
     },
     {
       "id": "kn-2c9391e6d32889d5",
-      "name": "Тор (Тор Одинсон)",
+      "name": "Тор",
       "sources": [
         "user-prompt"
       ],
@@ -2549,7 +2551,7 @@
     },
     {
       "id": "kn-29341a8d686e299d",
-      "name": "Халк (Брюс Бэннер)",
+      "name": "Халк",
       "sources": [
         "user-prompt"
       ],
@@ -2648,7 +2650,7 @@
     },
     {
       "id": "kn-8218849112d2b3fd",
-      "name": "Циклоп (Скотт Саммерс)",
+      "name": "Циклоп",
       "sources": [
         "user-prompt"
       ],
@@ -2684,7 +2686,7 @@
     },
     {
       "id": "kn-7815669598e136f3",
-      "name": "Человек-лёд (Бобби Дрейк)",
+      "name": "Человек-лёд",
       "sources": [
         "user-prompt"
       ],
@@ -2693,7 +2695,7 @@
     },
     {
       "id": "kn-5210e2426d7a85b9",
-      "name": "Человек-муравей (Скотт Лэнг)",
+      "name": "Человек-муравей",
       "sources": [
         "user-prompt"
       ],
@@ -2702,7 +2704,7 @@
     },
     {
       "id": "kn-6b4b247ddc51ce44",
-      "name": "Человек-паук (Майлз Моралес)",
+      "name": "Майлз Моралес",
       "sources": [
         "user-prompt"
       ],
@@ -2711,7 +2713,7 @@
     },
     {
       "id": "kn-eb8d17723c8000ea",
-      "name": "Человек-паук (Питер Паркер)",
+      "name": "Человек-паук",
       "sources": [
         "user-prompt"
       ],
@@ -2720,7 +2722,7 @@
     },
     {
       "id": "kn-dc2403d342215e67",
-      "name": "Человек-факел (Джонни Шторм)",
+      "name": "Человек-факел",
       "sources": [
         "user-prompt"
       ],
@@ -2747,7 +2749,7 @@
     },
     {
       "id": "kn-f82824440e879efd",
-      "name": "Чёрная вдова (Елена Белова)",
+      "name": "Белая вдова",
       "sources": [
         "user-prompt"
       ],
@@ -2756,7 +2758,7 @@
     },
     {
       "id": "kn-d06aace3493083af",
-      "name": "Чёрная вдова (Наташа Романофф)",
+      "name": "Чёрная вдова",
       "sources": [
         "user-prompt"
       ],
@@ -2774,7 +2776,7 @@
     },
     {
       "id": "kn-8bc389247a580039",
-      "name": "Чёрная кошка (Фелиция Харди)",
+      "name": "Чёрная кошка",
       "sources": [
         "user-prompt"
       ],
@@ -2810,7 +2812,7 @@
     },
     {
       "id": "kn-935777bd0569c31c",
-      "name": "Чёрная Пантера (Т’Чалла)",
+      "name": "Чёрная Пантера",
       "sources": [
         "user-prompt"
       ],
@@ -2909,7 +2911,7 @@
     },
     {
       "id": "kn-d3efa50524ccee41",
-      "name": "Шельма (Анна-Мария)",
+      "name": "Шельма",
       "sources": [
         "user-prompt"
       ],
@@ -2927,7 +2929,7 @@
     },
     {
       "id": "kn-181b57c1cc06032f",
-      "name": "Шторм (Ороро Монро)",
+      "name": "Шторм",
       "sources": [
         "user-prompt"
       ],
@@ -2945,7 +2947,7 @@
     },
     {
       "id": "kn-b7e03c48d6e1eb8c",
-      "name": "Электра (Электра Начиос)",
+      "name": "Электра",
       "sources": [
         "user-prompt"
       ],
@@ -2963,7 +2965,7 @@
     },
     {
       "id": "kn-939af48f126ff59d",
-      "name": "Электро (Макс Диллон)",
+      "name": "Электро",
       "sources": [
         "user-prompt"
       ],
@@ -3017,7 +3019,7 @@
     },
     {
       "id": "kn-fc2e73eb34f3280b",
-      "name": "Ящер (Курт Коннорс)",
+      "name": "Ящер",
       "sources": [
         "user-prompt"
       ],
@@ -3032,6 +3034,1812 @@
       ],
       "image": null,
       "universe": "DC"
+    },
+    {
+      "id": "kn-32b1fa8715a42933",
+      "name": "Мерзость",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-1b28583876b2a5d0",
+      "name": "Поглотитель",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-ed1fe731f7cc1b71",
+      "name": "Адам Уорлок",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e8b45861adaf0980",
+      "name": "Агент 13",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-7da071bbb0a4711f",
+      "name": "Агент Колсон",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-010f9849479c51dc",
+      "name": "Агент Веном",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-68b4344338643f3f",
+      "name": "Америка Чавес",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-81635866d3c1a284",
+      "name": "Ангел",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-d20a361e9170c427",
+      "name": "Аннигилус",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-4e23091a0e831f04",
+      "name": "Аранья",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-fb710b3eb1f770fd",
+      "name": "Аришем",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-be81f1c0fdd89629",
+      "name": "Арним Зола",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-42840d24deb71def",
+      "name": "Аттума",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-a2ef3876ef51d13a",
+      "name": "Барон Мордо",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-daedd40fa1e73060",
+      "name": "Барон Земо",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-9c79d06d5a7e6fbc",
+      "name": "Бастион",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-d0ae7f67559382e0",
+      "name": "Батрок",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-7bcdedc2fc26b056",
+      "name": "Бета Рэй Билл",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-d8f66b18d5bfe96a",
+      "name": "Бишоп",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-2f3d350dfa50aaf7",
+      "name": "Чёрный Гром",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-0093ff8498f08ecf",
+      "name": "Чёрный рыцарь",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-a4b27f735a1f2e70",
+      "name": "Блинк",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-834ddc5ee72a1c56",
+      "name": "Пузырь",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-7d7098b050a16cf5",
+      "name": "Синий Марвел",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-d407c79b4bfeb30c",
+      "name": "Бумеранг",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-c3b55fba86aefcf9",
+      "name": "Пушечное Ядро",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-3a9c126b4fe7169e",
+      "name": "Капитан Британия — Брайан Брэддок",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-7fd129746bf61115",
+      "name": "Капитан Картер",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-f4bae498522ce047",
+      "name": "Кассандра Нова",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-be847241132d56f9",
+      "name": "Хамелеон",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-bfbbd59a86326aeb",
+      "name": "Клеа",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-80ad5cdcfe9aec47",
+      "name": "Плащ",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-7c897bc3ef14aeb5",
+      "name": "Коллин Винг",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-8c9de30201e69b95",
+      "name": "Корвус Глэйв",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-5f2a41defe5d067a",
+      "name": "Космо",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-79ebd8de4f6330a1",
+      "name": "Кроссбоунс",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-7ef84c1c53e09539",
+      "name": "Кристалл",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-31919e43eb6feb08",
+      "name": "Кулл Обсидиан",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-7c6acc8b766949c9",
+      "name": "Кинжал",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-7c4a513bc18de574",
+      "name": "Дакен",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-b14f34054492a090",
+      "name": "Даззлер",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-a47b79dd75ab4938",
+      "name": "Разрушитель",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-6e83dd323f346fed",
+      "name": "Дьявольский динозавр",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-5834446742396602",
+      "name": "Дракула",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-84287670ea04e0cf",
+      "name": "Эбеновый Зоб",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-3add6bbc4c301130",
+      "name": "Эхо",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-cf7a639214ce87ee",
+      "name": "Эльза Бладстоун",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-81275b2dab92cdd8",
+      "name": "Чародейка",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-a60da906f4e0a970",
+      "name": "Фин Фан Фум",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-c5dba77fd702513e",
+      "name": "Фордж",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-b99bd4dab3791029",
+      "name": "Фригга",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-24fc27c11b8f061e",
+      "name": "Гильгамеш",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-5c255acd1dfb0018",
+      "name": "Гладиатор",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-b377b33a883af556",
+      "name": "Гуся",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-85a0de495bece409",
+      "name": "Горгон",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-3d9acff0a65c02c2",
+      "name": "Грандмастер",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e97deb44b4e72fa7",
+      "name": "Гвенпул",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-d3a41b9aced8dba2",
+      "name": "Хавок",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e910a9dda141ccbf",
+      "name": "Кейт Бишоп",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-67a71fc373fb77a9",
+      "name": "Геркулес",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-d5fbe6b76b326c87",
+      "name": "Высший Эволюционер",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-d1ead61647ab7d53",
+      "name": "Хобгоблин",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-eb1d5c874c8d062d",
+      "name": "Хоуп Саммерс",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-809be16008691ba9",
+      "name": "Говард-утка",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-1d22f994f4693c62",
+      "name": "Гидромен",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-c612dde31537aa28",
+      "name": "Железный Кулак",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-76b35c6622de0474",
+      "name": "Железное сердце",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-6d4d4960cccd385f",
+      "name": "Джубили",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-7122e94f33b2b1c3",
+      "name": "Канг",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-640e35d06883cef3",
+      "name": "Кло",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-3b2ec0348b4101aa",
+      "name": "Кнулл",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-82d6bc7a5d33a839",
+      "name": "Крэйвен-охотник",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-14133e235bd99599",
+      "name": "Леди Смертельный Удар",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-2d30083c587d665b",
+      "name": "Леди Сиф",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e822074508215dfa",
+      "name": "Лидер",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-2d112e2e239c27c5",
+      "name": "Легион",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-155ed62c0c194e8b",
+      "name": "Локджо",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-df7b2ceee7c720b6",
+      "name": "Луна Сноу",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-5a014ca89869351c",
+      "name": "М’Баку",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-80d60e8fb408c8c4",
+      "name": "МОДОК",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e135a673bb12c382",
+      "name": "Мэджик",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-bf7394e2f5f8f043",
+      "name": "Мария Хилл",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e2814bec50b102b6",
+      "name": "Мираж",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-0cef9829ee52201d",
+      "name": "Пересмешница",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-53aff2568a4cbdc6",
+      "name": "Морбиус",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-251208aed6441957",
+      "name": "Множественный человек",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-5fee48963dd3c3cd",
+      "name": "Нэмор",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-137158bef8a42123",
+      "name": "Негасоник",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-716416bfde647550",
+      "name": "Нико Минору",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-b6e785a1829d8a94",
+      "name": "Нова",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-d2cfaa334d19c4ea",
+      "name": "Омега Красный",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-6414a19e73242c42",
+      "name": "Онслот",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-650f9bff377f5c9f",
+      "name": "Пикси",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e5a1b4a67228342d",
+      "name": "Полярис",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-aeca19f9f6ec240d",
+      "name": "Проксима Миднайт",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-c9489e6c84397aac",
+      "name": "Псайлок",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-7100b9a066b53302",
+      "name": "Дрожь",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-8f9333bd07e441d6",
+      "name": "Красный Халк",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-468052456af44a3a",
+      "name": "Спасительница",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-b7437ee25974f71c",
+      "name": "Ронан Обвинитель",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-91d40d9ad26d95f9",
+      "name": "Скорпион",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e385affeaed337da",
+      "name": "Крик",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-73a41e4e3e71e893",
+      "name": "Себастьян Шоу",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e3ecc65d0a55e7b9",
+      "name": "Сентри",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-c729a285f737579d",
+      "name": "Серси",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-1b04a915e8bc34b8",
+      "name": "Король Теней",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-b82f225378012e29",
+      "name": "Шокер",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-0625040aeeaec432",
+      "name": "Шури",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-129ad5159a0022df",
+      "name": "Шёлк",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-d1f5c0eabf8fce46",
+      "name": "Серебряный Соболь",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-80ee2425c88cebdd",
+      "name": "Серебряный Самурай",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-c406c6eed8ba1e47",
+      "name": "Скаар",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-79dd5c33f8b4b327",
+      "name": "Спектр",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-61062f71693ca7b0",
+      "name": "Скорость",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-88cd0c7d7ee805da",
+      "name": "Свин-паук",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-077e476e665c6394",
+      "name": "Человек-паук 2099",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-4141e0e438954eaf",
+      "name": "Паук-панк",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-68ae19255df3aad7",
+      "name": "Женщина-паук",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-5713cdfd3b134edd",
+      "name": "Девушка-белка",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-1ed13453bfa8e32d",
+      "name": "Кэсси Лэнг",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-aa3b0deec21f436c",
+      "name": "Солнечное Пятно",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-b5c248193922ec08",
+      "name": "Супер-Скрулл",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-9727993244234b46",
+      "name": "Суртур",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-dfa9bfb7debc2315",
+      "name": "Таскмастер",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e402ca96e1938335",
+      "name": "Древняя",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-abb08d47ed9146b5",
+      "name": "Коллекционер",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-3b7f6d0e424facb6",
+      "name": "Тена",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-02e7655d76e1f10e",
+      "name": "Титания",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-910024c5572a234f",
+      "name": "Надгробие",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-bfa897d096bb610f",
+      "name": "Токсин",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-3cddeb8ddccff9e1",
+      "name": "Тритон",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-f40981b98d0d6dcc",
+      "name": "Тифозная Мэри",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-6a223ec2202f1720",
+      "name": "Уату Наблюдатель",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-ac6c567513286dae",
+      "name": "Валькирия",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e1c6124617078860",
+      "name": "Гадюка",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-d2081bf14db8a7df",
+      "name": "Вив Вижн",
+      "sources": [
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-c7524ec4ed11fe82",
+      "name": "Варпатч",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-e14ede6e911ca8a7",
+      "name": "Оса",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-c9605eb58f8ba5cc",
+      "name": "Ночной оборотень",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-3806b5b1b5f7ed93",
+      "name": "Белая королева",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-ed3e6b80f40b8e1e",
+      "name": "Виккан",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-87820eb6bace6775",
+      "name": "Мисс Марвел",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-roster"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-922df4bf1808ee33",
+      "name": "Джейн Фостер",
+      "sources": [
+        "user-prompt",
+        "marvel-snap-expansion.json"
+      ],
+      "image": null,
+      "universe": "Marvel"
+    },
+    {
+      "id": "kn-d74e8b0ee0f25cb7",
+      "name": "Соник",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Sonic"
+    },
+    {
+      "id": "kn-622f9f97f79e5cf3",
+      "name": "Тейлз",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Sonic"
+    },
+    {
+      "id": "kn-0c01ee2d328c6ffc",
+      "name": "Наклз",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Sonic"
+    },
+    {
+      "id": "kn-7e181a787ab8f76d",
+      "name": "Шэдоу",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Sonic"
+    },
+    {
+      "id": "kn-340ec4db9b059793",
+      "name": "Доктор Эггман",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Sonic"
+    },
+    {
+      "id": "kn-86fb2c305d09975b",
+      "name": "Кратос",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "God of War"
+    },
+    {
+      "id": "kn-3bcd4146fb5a56ae",
+      "name": "Енот (Картман)",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "South Park: The Fractured But Whole"
+    },
+    {
+      "id": "kn-4ae5f4542ea89efa",
+      "name": "Мистерион (Кенни)",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "South Park: The Fractured But Whole"
+    },
+    {
+      "id": "kn-8027364abf6c5203",
+      "name": "Профессор Хаос (Баттерс)",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "South Park: The Fractured But Whole"
+    },
+    {
+      "id": "kn-62cea09c1c04f37c",
+      "name": "Человек-змей (Кайл)",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "South Park: The Fractured But Whole"
+    },
+    {
+      "id": "kn-49dea01fed26cd5b",
+      "name": "Тулшед (Стэн)",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "South Park: The Fractured But Whole"
+    },
+    {
+      "id": "kn-a7fbbe07361089a9",
+      "name": "Фастпасс (Джимми)",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "South Park: The Fractured But Whole"
+    },
+    {
+      "id": "kn-14c1a555d3efb01e",
+      "name": "Бен Теннисон",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Бен 10"
+    },
+    {
+      "id": "kn-74109df723bc80ba",
+      "name": "Вилгакс",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Бен 10"
+    },
+    {
+      "id": "kn-d8a71c5f04a9ef7d",
+      "name": "Аанг",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Аватар"
+    },
+    {
+      "id": "kn-21b5927a04a41e1a",
+      "name": "Зуко",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Аватар"
+    },
+    {
+      "id": "kn-33a04764380b862c",
+      "name": "Тоф",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Аватар"
+    },
+    {
+      "id": "kn-3cb6836dfd2767fd",
+      "name": "Корра",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Аватар"
+    },
+    {
+      "id": "kn-8bcdabaf6a0bf4c4",
+      "name": "Ким Пять-с-плюсом",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Ким Пять-с-плюсом"
+    },
+    {
+      "id": "kn-22cc2ab21078a875",
+      "name": "Шиго",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Ким Пять-с-плюсом"
+    },
+    {
+      "id": "kn-955014f3b3fc4624",
+      "name": "Дэнни-призрак",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Дэнни-призрак"
+    },
+    {
+      "id": "kn-09c65e3ca60ad2d5",
+      "name": "По",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Кунг-фу Панда"
+    },
+    {
+      "id": "kn-6aedfacade31afc4",
+      "name": "Тай Лунг",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Кунг-фу Панда"
+    },
+    {
+      "id": "kn-b25b773ca523a5b9",
+      "name": "Мистер Исключительный",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Суперсемейка"
+    },
+    {
+      "id": "kn-d32129c5d2131d2a",
+      "name": "Эластика",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Суперсемейка"
+    },
+    {
+      "id": "kn-4c210f895622d1f4",
+      "name": "Фреон",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Суперсемейка"
+    },
+    {
+      "id": "kn-28aae16bb5673fa7",
+      "name": "Синдром",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Суперсемейка"
+    },
+    {
+      "id": "kn-d84077c3fe1783ac",
+      "name": "Бэймакс",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Город героев"
+    },
+    {
+      "id": "kn-6d8248cfa90e40cf",
+      "name": "Сайтама",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Ванпанчмен"
+    },
+    {
+      "id": "kn-0eedb3a9c4fc14da",
+      "name": "Генос",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Ванпанчмен"
+    },
+    {
+      "id": "kn-5e81d765f5fa33ad",
+      "name": "Тацумаки",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Ванпанчмен"
+    },
+    {
+      "id": "kn-27b6e6ecefbd57e1",
+      "name": "Гароу",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Ванпанчмен"
+    },
+    {
+      "id": "kn-73f61d4d84af83be",
+      "name": "Борос",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Ванпанчмен"
+    },
+    {
+      "id": "kn-4219a019de8662e5",
+      "name": "Деку",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Моя геройская академия"
+    },
+    {
+      "id": "kn-320ee2a9d400680a",
+      "name": "Всемогущий",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Моя геройская академия"
+    },
+    {
+      "id": "kn-44ba63f8ad5dd6e5",
+      "name": "Бакуго",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Моя геройская академия"
+    },
+    {
+      "id": "kn-85632cc1dbf379ae",
+      "name": "Тодороки",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Моя геройская академия"
+    },
+    {
+      "id": "kn-d52d3ab53ce24150",
+      "name": "Тога",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Моя геройская академия"
+    },
+    {
+      "id": "kn-a9916329ac3858de",
+      "name": "Шигараки",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Моя геройская академия"
+    },
+    {
+      "id": "kn-d754b9c6b680da32",
+      "name": "Арсус",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Защитники"
+    },
+    {
+      "id": "kn-a577f1032f207a17",
+      "name": "Хан",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Защитники"
+    },
+    {
+      "id": "kn-5bd27352807c6c58",
+      "name": "Лер",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Защитники"
+    },
+    {
+      "id": "kn-cd6da58fa617ba6f",
+      "name": "Ксения",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Защитники"
+    },
+    {
+      "id": "kn-59ec6e059aca2ea9",
+      "name": "Август Куратов",
+      "sources": [
+        "expansion-selection.json"
+      ],
+      "image": null,
+      "universe": "Защитники"
     }
   ]
 }

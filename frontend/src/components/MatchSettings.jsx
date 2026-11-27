@@ -2,6 +2,8 @@ import { useRef, useState } from "react";
 import { ChevronDown, SlidersHorizontal, X } from "lucide-react";
 
 import CategoryPicker from "./CategoryPicker.jsx";
+import CharacterUniverses from "./CharacterUniverses.jsx";
+import {characterUniverseMinimum} from "../config/characterUniverses.js";
 import {useGame} from "../GameContext.jsx";
 import {KinonamesSettings} from "../kinonames/KinonamesUI.jsx";
 import {defaultKinonamesSettings, mergeKinonamesSettings} from "../kinonames/settings.js";
@@ -18,6 +20,7 @@ export default function MatchSettings({
   const dialog = useRef(null);
   const [draft, setDraft] = useState(String(targetVP));
   const [draftCategories, setDraftCategories] = useState(categories);
+  const [draftUniverses, setDraftUniverses] = useState(settings.characterUniverses);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
   const [mode, setMode] = useState("original");
@@ -25,16 +28,21 @@ export default function MatchSettings({
   const [hidden, setHidden] = useState(false);
   const [repeat, setRepeat] = useState(false);
   const [rules, setRules] = useState(false);
+  const ratingSettings = settings.ratingSettings || settings;
+  const ratingCategories = settings.ratingSettings?.categories ??
+    (settings.mode === "kinonames" ? defaultCategories : categories);
+  const ratingTarget = ratingSettings.targetVP ?? targetVP ?? 10;
 
   function open() {
-    setDraft(String(targetVP));
-    setDraftCategories([...categories]);
+    setDraft(String(ratingTarget));
+    setDraftCategories([...ratingCategories]);
+    setDraftUniverses(settings.characterUniverses);
     setError("");
     setRules(false);
     setMode(settings.mode || "original");
-    setCircles(String(settings.circles || 1));
-    setHidden(!!settings.hiddenMode);
-    setRepeat(!!settings.repeatRatings);
+    setCircles(String(ratingSettings.circles ?? 1));
+    setHidden(!!ratingSettings.hiddenMode);
+    setRepeat(!!ratingSettings.repeatRatings);
     setKnDraft(mergeKinonamesSettings(g?.kinonames?.settings||defaultKinonamesSettings));
     dialog.current.showModal();
   }
@@ -59,11 +67,18 @@ export default function MatchSettings({
     setSaving(true);
     setError("");
     try {
-      await onSave(viewMode==='kinonames'?(Number(targetVP)||10):value, viewMode==='kinonames'?['superheroes']:draftCategories, {
+      const isRatingMode = viewMode !== "kinonames";
+      const categoriesChanged = draftCategories.length !== ratingCategories.length ||
+        draftCategories.some(id => !ratingCategories.includes(id));
+      await onSave(isRatingMode && value !== ratingTarget ? value : undefined,
+        isRatingMode && categoriesChanged ? draftCategories : undefined, {
         mode,
-        circles: Number(circles),
-        hiddenMode: hidden,
-        repeatRatings: repeat,
+        ...(isRatingMode && Number(circles) !== (ratingSettings.circles ?? 1) ? {circles: Number(circles)} : {}),
+        ...(isRatingMode && hidden !== !!ratingSettings.hiddenMode ? {hiddenMode: hidden} : {}),
+        ...(isRatingMode && repeat !== !!ratingSettings.repeatRatings ? {repeatRatings: repeat} : {}),
+        ...(universeMinimum && draftUniverses !== settings.characterUniverses
+          ? {characterUniverses: draftUniverses}
+          : {}),
       });
       if(viewMode==='kinonames'&&settings.mode!=='kinonames'&&canEditKinonames){
         const store=mergeKinonamesSettings(knDraft);
@@ -81,6 +96,15 @@ export default function MatchSettings({
   }
 
   const viewMode = host ? mode : settings.mode || "original";
+  const universeMinimum = settings.characterUniverses === undefined
+    ? 0
+    : characterUniverseMinimum(viewMode, host ? draftCategories : categories);
+  const universePicker = universeMinimum > 0 && <CharacterUniverses
+    value={host ? draftUniverses : settings.characterUniverses}
+    minimum={universeMinimum}
+    editable={host && !saving}
+    onSave={setDraftUniverses}
+  />;
   const [knDraft,setKnDraft]=useState(()=>mergeKinonamesSettings(g?.kinonames?.settings||defaultKinonamesSettings));
   const canEditKinonames=(g?.kinonames?.creatorId||g?.creatorId||g?.host)===player?.id;
   async function saveKinonames(next){
@@ -215,7 +239,13 @@ export default function MatchSettings({
                 </div>
               </div>
               {viewMode==='kinonames'?<>
-                {settings.mode==='kinonames'?<KinonamesSettings value={g?.kinonames?.settings||knDraft} editable={canEditKinonames} onSave={saveKinonames}/>:<p className="match-field-help">Сначала сохраните режим Kinonames. Его параметры можно будет изменить в этой панели.</p>}
+                {settings.mode==='kinonames'
+                  ? <KinonamesSettings value={g?.kinonames?.settings||knDraft} editable={canEditKinonames} onSave={saveKinonames} universePicker={universePicker}/>
+                  : <>
+                    <div className="kn-locked-category"><span>Категория</span><strong>Супергероика</strong></div>
+                    {universePicker}
+                    <p className="match-field-help">Сначала сохраните режим Kinonames. Его параметры можно будет изменить в этой панели.</p>
+                  </>}
               </>:<><div className="match-target-field">
                 <label htmlFor="match-target-vp">
                   {viewMode === "original"
@@ -265,6 +295,7 @@ export default function MatchSettings({
                 <legend>Категории</legend>
                 <CategoryPicker value={host ? draftCategories : categories} onChange={setDraftCategories} disabled={!host || saving}/>
               </fieldset>
+              {universePicker}
               {host && !draftCategories.length && (
                 <p className="match-settings-error" role="alert">
                   Выберите хотя бы одну категорию
@@ -350,4 +381,3 @@ export default function MatchSettings({
     </div>
   );
 }
-

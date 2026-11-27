@@ -1,4 +1,4 @@
-import { Crown, UserX } from "lucide-react";
+import { Check, Crown, UserX } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useGame } from "../../src/GameContext";
 import { Avatar, Poster } from "../../src/components/Identity";
@@ -101,11 +101,9 @@ export default function FullGameScreen({settledRevealTitle}) {
   const roleCharacter = opinion && !g.hiddenMode && g.criticId
     ? g.players.find((participant) => participant.id === g.criticId)
     : player;
-  const perfectPlayers = reveal && opinion && !g.hiddenMode
-    ? g.players.filter((participant) => g.isPerfect?.[participant.id])
-    : [];
   const active = g.players.filter((p) => p.connected),
-    ready = active.filter((p) => opinion ? g.savedRatings?.[p.id] : (progress[p.id] || 0) === 5).length;
+    isReady = (p) => p.connected && (opinion ? !!g.savedRatings?.[p.id] : progress[p.id] === 5),
+    ready = active.filter(isReady).length;
   if (g.state === "game_over")
     return (
       <PodiumCeremony
@@ -116,6 +114,44 @@ export default function FullGameScreen({settledRevealTitle}) {
         onLeaveGame={leaveGame}
       />
     );
+  const roster = (
+    !g.hiddenMode && <div className="game-roster" role="group" aria-label={reveal ? "Очки игроков за раунд" : "Готовность игроков"}>
+      {g.players.map((p) => (
+        <div
+          className={`roster-player ${!p.connected ? "offline" : ""} ${opinion && p.id === g.criticId ? "current-critic" : ""} ${reveal&&opinion&&g.isPerfect?.[p.id]?'perfect-player':''}`}
+          style={criticNameStyle(p.color)}
+          key={p.id}
+        >
+          <Avatar player={p} />
+          <div>
+            <strong>
+              {p.nickname}
+              {p.id === player?.id ? " · вы" : ""}
+            </strong>
+            <span>
+              {reveal
+                ? `${g.roundPoints?.[p.id] || 0} за раунд · ${animation.scores[p.id] ?? 0} всего`
+                : p.connected
+                  ? `${progress[p.id] || 0}/5 оценок`
+                  : "Не в сети"}
+            </span>
+          </div>
+          {!reveal && (
+            <span className="ready-check">
+              {isReady(p) && <Check size={16} role="img" aria-label="Готов" />}
+            </span>
+          )}
+          {reveal && opinion && g.isPerfect?.[p.id] && <span className="full-perfect-mark" aria-label="Угадал все оценки">5 из 5</span>}
+          {host && p.id !== player?.id && (
+            <div className="player-hover-actions">
+              {p.connected && <button disabled={p.bot} title={p.bot ? "Бот не может быть ведущим" : `Передать права: ${p.nickname}`} aria-label={`Передать права: ${p.nickname}`} onClick={() => manage("transfer_host", p)}><Crown size={16}/></button>}
+              <button title={`Исключить: ${p.nickname}`} aria-label={`Исключить: ${p.nickname}`} onClick={() => manage("kick_player", p)}><UserX size={16}/></button>
+            </div>
+          )}
+        </div>
+      ))}
+    </div>
+  );
   return (
     <section className={`game-page full-game-screen ${g.repeatRatings ? "repeat-ratings" : ""} ${!reveal && g.allVoted ? "everyone-ready" : ""}`}>
       <div className="page-heading">
@@ -168,49 +204,10 @@ export default function FullGameScreen({settledRevealTitle}) {
           )}
         </div>
       )}
-      <div className="full-match-scores">
-        {perfectPlayers.map((participant) => <style key={participant.id}>{`.full-match-scores [data-score-id="${participant.id.replaceAll('\\','\\\\').replaceAll('"','\\"')}"] strong{color:#f4d483;text-shadow:0 0 14px #f4d48355}`}</style>)}
-        <MatchScores game={g} me={player?.id} animation={animation}/>
-      </div>
+      <MatchScores game={g} me={player?.id} animation={animation}/>
       <RoundAnnouncement game={g} player={player} characterPlayer={roleCharacter} presentation="projector" />
       {g.waitingForPlayers&&<div className="disconnect-notice">Игра на паузе. Ожидаем второго участника.</div>}
       {g.criticWait!==null&&g.criticWait!==undefined&&<div className="disconnect-notice">{g.hiddenMode?'Один из игроков потерял соединение.':'Критик потерял соединение.'} Ждём возвращения: {g.criticWait} с.</div>}
-      {!g.hiddenMode&&<div className="game-roster">
-        {g.players.map((p) => (
-          <div
-            className={`roster-player ${!p.connected ? "offline" : ""} ${opinion && p.id === g.criticId ? "current-critic" : ""} ${reveal&&opinion&&g.isPerfect?.[p.id]?'perfect-player':''}`}
-            style={criticNameStyle(p.color)}
-            key={p.id}
-          >
-            <Avatar player={p} />
-            <div>
-              <strong className={reveal && opinion && g.isPerfect?.[p.id] ? "full-perfect-name" : undefined}>
-                {p.nickname}
-                {p.id === player?.id ? " · вы" : ""}
-              </strong>
-              <span>
-                {reveal
-                  ? `${g.roundPoints?.[p.id] || 0} за раунд · ${animation.scores[p.id] ?? 0} всего`
-                  : p.connected
-                    ? `${progress[p.id] || 0}/5 оценок${g.savedRatings?.[p.id] ? " · Сохранено" : ""}`
-                    : "Не в сети"}
-              </span>
-            </div>
-            {!reveal && opinion && g.savedRatings?.[p.id] && (
-              <span className="ready-check" aria-label="Готов">
-                ✓
-              </span>
-            )}
-            {reveal && opinion && g.isPerfect?.[p.id] && <span className="full-perfect-mark" aria-label="Угадал все оценки">5 из 5</span>}
-            {host && p.id !== player?.id && (
-              <div className="player-hover-actions">
-                {p.connected && <button disabled={p.bot} title={p.bot ? "Бот не может быть ведущим" : `Передать права: ${p.nickname}`} aria-label={`Передать права: ${p.nickname}`} onClick={() => manage("transfer_host", p)}><Crown size={16}/></button>}
-                <button title={`Исключить: ${p.nickname}`} aria-label={`Исключить: ${p.nickname}`} onClick={() => manage("kick_player", p)}><UserX size={16}/></button>
-              </div>
-            )}
-          </div>
-        ))}
-      </div>}
       {!reveal ? (
         <>
           <p className="rank-instruction">
@@ -254,6 +251,7 @@ export default function FullGameScreen({settledRevealTitle}) {
               </article>
             ))}
           </div>
+          {roster}
           <div className="round-controls full-round-controls">
             <div className="full-round-summary">
               <strong>
@@ -281,6 +279,7 @@ export default function FullGameScreen({settledRevealTitle}) {
       ) : (
         <>
           <RoundReveal game={g} me={player?.id} />
+          {roster}
           <div className="round-controls full-round-controls">
             <div className="full-round-summary">
               <strong>

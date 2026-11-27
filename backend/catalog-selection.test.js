@@ -20,12 +20,17 @@ test('character collection binds every unique identity to its packaged portrait'
   const path = require('node:path');
   const characters = require('../shared/kinonames/catalog.json').records;
   const portraits = require('../frontend/src/kinonames/portraits.json');
+  const nameplates = new Set(require('../shared/kinonames/marvel-snap-expansion.json').records.map(record => record.id));
   const pool = selectedCatalog(catalog, ['superhero_characters']);
   assert.equal(pool.length, characters.length);
   assert.equal(new Set(pool.map(item => item.id)).size, pool.length);
   for (const item of pool) {
     assert.equal(item.title, characters.find(character => character.id === item.id).name);
     assert.equal(item.kind, 'character');
+    if (nameplates.has(item.id) && !portraits[item.id]) {
+      assert.equal(item.posterUrl, null);
+      continue;
+    }
     assert.equal(item.posterUrl, portraits[item.id].src);
     assert.match(item.posterUrl, /^\/kinonames\/portraits\/kn-[\w-]+\.webp$/);
     assert.ok(fs.statSync(path.join(__dirname, '../frontend/public', item.posterUrl)).size > 0);
@@ -77,5 +82,19 @@ test('superhero rounds and rerolls stay inside their collection even after histo
     assert.ok(!before.includes(replacement.id));
     assert.equal(new Set(room.movies.map(movie => movie.id)).size, 5);
   }
+  }
+});
+
+test('a character pool of exactly five can play again and cannot reroll outside its universe', () => {
+  const room = { categories: ['superhero_characters'], characterUniverses: ['Sonic'], mode: 'original',
+    state: 'round_start', host: 'a', roundId: 1, players: [{ id: 'a', connected: true }, { id: 'b', connected: true }], ratings: {} };
+  room.movies = draw(room, catalog, 5);
+  const originalIds = room.movies.map(character => character.id);
+  const usedIds = [...room.usedMovieIds];
+  assert.throws(() => reroll(room, 'a', originalIds[0], 1, catalog), /нет свободного персонажа/);
+  assert.deepEqual(room.movies.map(character => character.id), originalIds);
+  assert.deepEqual(room.usedMovieIds, usedIds);
+  for (let round = 0; round < 2; round++) {
+    assert.deepEqual(new Set(draw(room, catalog, 5).map(character => character.id)), new Set(originalIds));
   }
 });

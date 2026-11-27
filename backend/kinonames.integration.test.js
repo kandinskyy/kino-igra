@@ -2,6 +2,8 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const { spawn } = require('node:child_process');
 const { io } = require('../frontend/node_modules/socket.io-client');
+const dcIds = new Set(require('../shared/kinonames/catalog.json').records
+  .filter(character => character.universe === 'DC').map(character => character.id));
 
 test('Kinonames uses real room identity, private snapshots, consent, reconnect, restart and isolated settings', { timeout: 18000 }, async () => {
   const child = spawn(process.execPath, ['backend/server.js'], { env: { ...process.env, PORT: '3198', ROOM_STATE_FILE: '' }, stdio: ['ignore', 'pipe', 'pipe'] });
@@ -25,22 +27,40 @@ test('Kinonames uses real room identity, private snapshots, consent, reconnect, 
     host.on('lobby_update', v => { hv = v; }); guess.on('lobby_update', v => { gv = v; });
     assert.equal((await call(host, 'update_target_vp', { lobbyId, mode: 'original', targetVP: 12, categories: ['films'], hiddenMode: true, repeatRatings: true })).success, true);
     assert.equal((await call(host, 'update_target_vp', { lobbyId, mode: 'kinonames' })).success, true);
+    const kinonamesSettings = await call(host, 'join_lobby', { lobbyId, sessionToken: h.player.sessionToken });
+    assert.deepEqual(kinonamesSettings.lobby.categories, ['superheroes']);
+    assert.deepEqual(kinonamesSettings.lobby.ratingSettings, {
+      categories: ['films'], targetVP: 12, circles: 1, hiddenMode: true, repeatRatings: true,
+    });
     assert.equal((await call(guess, 'kinonames_settings', { lobbyId, settings: { coop: { lives: 5 } } })).success, false);
     assert.equal((await call(host, 'kinonames_settings', { lobbyId, settings: { coop: { blue: 1, black: 0, clues: 1, lives: 2 } } })).success, true);
     assert.equal((await call(host, 'kinonames_assign', { lobbyId, team: 'blue', leader: true })).success, true);
     assert.equal((await call(guess, 'kinonames_assign', { lobbyId, team: 'blue', leader: true })).success, false);
     assert.equal((await call(guess, 'kinonames_assign', { lobbyId, team: 'blue', leader: false })).success, true);
-    assert.equal((await call(host, 'update_target_vp', { lobbyId, mode: 'original', targetVP: 999, categories: ['superheroes'], hiddenMode: false })).success, true);
+    assert.equal((await call(host, 'update_target_vp', { lobbyId, mode: 'original' })).success, true);
     await wait(30);
     assert.equal(hv.mode,'original');assert.equal(hv.targetVP,12);assert.deepEqual(hv.categories,['films']);assert.equal(hv.hiddenMode,true);assert.equal(hv.repeatRatings,true);
     assert.equal((await call(host, 'update_target_vp', { lobbyId, mode:'kinonames' })).success,true);
+    assert.equal((await call(guess, 'update_target_vp', { lobbyId, characterUniverses: ['DC'] })).success, false);
+    assert.equal((await call(host, 'update_target_vp', { lobbyId, characterUniverses: ['Sonic'] })).success, true);
+    const tooSmall = await call(host, 'launch_game', lobbyId);
+    assert.equal(tooSmall.success, false);
+    assert.match(tooSmall.message, /25/);
+    const stillInLobby = await call(host, 'join_lobby', { lobbyId, sessionToken: h.player.sessionToken });
+    assert.equal(stillInLobby.lobby.state, 'lobby');
+    assert.deepEqual(stillInLobby.lobby.characterUniverses, ['Sonic']);
+    assert.equal((await call(host, 'update_target_vp', { lobbyId, characterUniverses: ['DC'] })).success, true);
     const launched = await call(host, 'launch_game', lobbyId);
     assert.equal(launched.success, true, launched.message);
     await wait(40);
     assert.equal(gv.state, 'kinonames');
     assert.equal(gv.categories[0], 'superheroes');
+    assert.equal(gv.ratingSettings, undefined);
     assert.equal(hv.kinonames.game.board.filter(c => c.color).length, 25);
     assert.equal(gv.kinonames.game.board.filter(c => c.color).length, 0);
+    assert.deepEqual(gv.characterUniverses, ['DC']);
+    assert.ok(hv.kinonames.game.board.every(card => dcIds.has(card.id)));
+    assert.equal((await call(host, 'update_target_vp', { lobbyId, characterUniverses: null })).success, false);
     assert.equal(JSON.stringify(gv).includes('sessionToken'), false);
     const late=await connect();let lv;
     late.on('lobby_update',v=>{lv=v;});
@@ -63,6 +83,7 @@ test('Kinonames uses real room identity, private snapshots, consent, reconnect, 
     const replacement = await connect();
     const restored = await call(replacement, 'join_lobby', { lobbyId, sessionToken: g.player.sessionToken });
     assert.equal(restored.player.id, g.player.id);
+    assert.deepEqual(restored.lobby.characterUniverses, ['DC']);
     assert.deepEqual(restored.lobby.kinonames.game.board.map(c => c.id), gv.kinonames.game.board.map(c => c.id));
     replacement.on('lobby_update', v => { gv = v; });
     assert.equal((await call(guess, 'kinonames_action', packet)).success, false, 'replaced transport cannot vote');
@@ -80,5 +101,7 @@ test('Kinonames uses real room identity, private snapshots, consent, reconnect, 
     assert.equal((await call(replacement,'kinonames_action',action(gv,{type:'ready'}))).success,true);
     assert.equal((await call(late,'kinonames_action',action(lv,{type:'ready'}))).success,true);
     await wait(30);assert.equal(hv.kinonames.game.phase,'clue');
+    assert.deepEqual(hv.characterUniverses, ['DC']);
+    assert.ok(hv.kinonames.game.board.every(card => dcIds.has(card.id)));
   } finally { clients.forEach(s => s.close()); child.kill(); }
 });

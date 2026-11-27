@@ -7,20 +7,27 @@ const remember = (l, m) => {
 };
 function candidates(l, catalog, excluded = []) {
   const ids = new Set(excluded.map(m => m.id)), titles = new Set(excluded.map(m => normalize(m.title)));
-  return selectedCatalog(catalog, l.categories || ['films']).filter(m => !ids.has(m.id) && !titles.has(normalize(m.title)));
+  return selectedCatalog(catalog, l.categories || ['films'], l.characterUniverses).filter(m => !ids.has(m.id) && !titles.has(normalize(m.title)));
 }
 // Finish the remaining cycle first; after exhaustion protect all cards already selected.
 function draw(l, catalog, count, protectedCards = []) {
+  if (l.categories?.includes('superhero_characters')) {
+    const availableCount = new Set(candidates(l, catalog, protectedCards).map(m => normalize(m.title))).size;
+    if (availableCount < count) {
+      if (protectedCards.length) throw Error('В выбранных вселенных нет свободного персонажа для замены');
+      throw Error(`Для игры нужно хотя бы ${count} персонажей. В выбранных вселенных: ${availableCount}.`);
+    }
+  }
   const selected = [];
   while (selected.length < count) {
     const pool = candidates(l, catalog, [...protectedCards, ...selected]);
+    if (!pool.length) throw Error('В выбранных категориях недостаточно разных произведений');
     let available = pool.filter(m => !(l.usedMovieIds || []).includes(m.id) && !(l.usedMovieTitles || []).includes(normalize(m.title)));
     if (!available.length) {
       l.usedMovieIds = []; l.usedMovieTitles = [];
       [...protectedCards, ...selected].forEach(m => remember(l, m));
       available = pool;
     }
-    if (!available.length) throw Error('В выбранных категориях недостаточно разных произведений');
     const movie = available[crypto.randomInt(available.length)];
     selected.push(movie); remember(l, movie);
   }

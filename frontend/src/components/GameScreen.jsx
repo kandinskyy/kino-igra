@@ -1,3 +1,4 @@
+import { Check } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useGame } from "../GameContext";
 import { Avatar, Poster } from "./Identity";
@@ -98,7 +99,8 @@ export default function GameScreen() {
     progress = g.progress || {},
     count = Object.keys(mine).length;
   const active = g.players.filter((p) => p.connected),
-    ready = active.filter((p) => (progress[p.id] || 0) === 5).length;
+    isReady = (p) => p.connected && (opinion ? !!g.savedRatings?.[p.id] : progress[p.id] === 5),
+    ready = active.filter(isReady).length;
   if (g.state === "game_over")
     return (
       <PodiumCeremony
@@ -109,6 +111,52 @@ export default function GameScreen() {
         onLeaveGame={leaveGame}
       />
     );
+  const roster = (
+    !g.hiddenMode && <div className="game-roster" role="group" aria-label={reveal ? "Очки игроков за раунд" : "Готовность игроков"}>
+      {g.players.map((p) => (
+        <div
+          className={`roster-player ${!p.connected ? "offline" : ""} ${opinion && p.id === g.criticId ? "current-critic" : ""} ${reveal&&opinion&&g.isPerfect?.[p.id]?'perfect-player':''}`}
+          style={criticNameStyle(p.color)}
+          key={p.id}
+        >
+          <Avatar player={p} />
+          <div>
+            <strong>
+              {p.nickname}
+              {p.id === player?.id ? " · вы" : ""}
+            </strong>
+            <span>
+              {reveal
+                ? `${g.roundPoints?.[p.id] || 0} за раунд · ${animation.scores[p.id] ?? 0} всего`
+                : p.connected
+                  ? `${progress[p.id] || 0}/5 оценок`
+                  : "Не в сети"}
+            </span>
+          </div>
+          {!reveal && (
+            <span className="ready-check">
+              {isReady(p) && <Check size={16} role="img" aria-label="Готов" />}
+            </span>
+          )}
+          {host && p.id !== player?.id && (
+            <details className="player-menu">
+              <summary aria-label={`Действия: ${p.nickname}`}>···</summary>
+              <div>
+                {p.connected && (
+                  <button onClick={() => manage("transfer_host", p)}>
+                    Передать права
+                  </button>
+                )}
+                <button onClick={() => manage("kick_player", p)}>
+                  Исключить
+                </button>
+              </div>
+            </details>
+          )}
+        </div>
+      ))}
+    </div>
+  );
   return (
     <section className={`game-page ${g.repeatRatings ? "repeat-ratings" : ""} ${!reveal && g.allVoted ? "everyone-ready" : ""}`}>
       <div className="page-heading">
@@ -165,50 +213,6 @@ export default function GameScreen() {
       <RoundAnnouncement game={g} player={player} />
       {g.waitingForPlayers&&<div className="disconnect-notice">Игра на паузе. Ожидаем второго участника.</div>}
       {g.criticWait!==null&&g.criticWait!==undefined&&<div className="disconnect-notice">{g.hiddenMode?'Один из игроков потерял соединение.':'Критик потерял соединение.'} Ждём возвращения: {g.criticWait} с.</div>}
-      {!g.hiddenMode&&<div className="game-roster">
-        {g.players.map((p) => (
-          <div
-            className={`roster-player ${!p.connected ? "offline" : ""} ${opinion && p.id === g.criticId ? "current-critic" : ""} ${reveal&&opinion&&g.isPerfect?.[p.id]?'perfect-player':''}`}
-            style={criticNameStyle(p.color)}
-            key={p.id}
-          >
-            <Avatar player={p} />
-            <div>
-              <strong>
-                {p.nickname}
-                {p.id === player?.id ? " · вы" : ""}
-              </strong>
-              <span>
-                {reveal
-                  ? `${g.roundPoints?.[p.id] || 0} за раунд · ${animation.scores[p.id] ?? 0} всего`
-                  : p.connected
-                    ? `${progress[p.id] || 0}/5 оценок${g.savedRatings?.[p.id] ? " · Сохранено" : ""}`
-                    : "Не в сети"}
-              </span>
-            </div>
-            {!reveal && (progress[p.id] || 0) === 5 && (
-              <span className="ready-check" aria-label="Готов">
-                ✓
-              </span>
-            )}
-            {host && p.id !== player?.id && (
-              <details className="player-menu">
-                <summary aria-label={`Действия: ${p.nickname}`}>···</summary>
-                <div>
-                  {p.connected && (
-                    <button onClick={() => manage("transfer_host", p)}>
-                      Передать права
-                    </button>
-                  )}
-                  <button onClick={() => manage("kick_player", p)}>
-                    Исключить
-                  </button>
-                </div>
-              </details>
-            )}
-          </div>
-        ))}
-      </div>}
       {!reveal ? (
         <>
           <p className="rank-instruction">
@@ -252,6 +256,7 @@ export default function GameScreen() {
               </article>
             ))}
           </div>
+          {roster}
           <div className="round-controls">
             <div>
               <strong>
@@ -279,6 +284,7 @@ export default function GameScreen() {
       ) : (
         <>
           <RoundReveal game={g} me={player?.id} />
+          {roster}
           <div className="round-controls">
             <div>
               <strong>

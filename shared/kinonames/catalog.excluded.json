@@ -1,27 +1,11 @@
 {
   "schemaVersion": 1,
   "reason": "Outside the recognizable non-DC shortlist; retained for review, not used by the game",
-  "recordCount": 486,
+  "recordCount": 363,
   "records": [
-    {
-      "id": "kn-010f9849479c51dc",
-      "name": "Агент Веном (Флэш Томпсон)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
     {
       "id": "kn-b90a526b4a833e1b",
       "name": "Агент США (Джон Уокер)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-ed1fe731f7cc1b71",
-      "name": "Адам Уорлок",
       "sources": [
         "user-prompt"
       ],
@@ -84,22 +68,6 @@
       "image": null
     },
     {
-      "id": "kn-68b4344338643f3f",
-      "name": "Америка Чавес",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-81635866d3c1a284",
-      "name": "Ангел (Уоррен Уортингтон III)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-4cd2855ddb9336ea",
       "name": "Ангстром Леви",
       "sources": [
@@ -116,14 +84,6 @@
       "image": null
     },
     {
-      "id": "kn-d20a361e9170c427",
-      "name": "Аннигилус",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-6526a4cc89174e68",
       "name": "Аннисса",
       "sources": [
@@ -134,14 +94,6 @@
     {
       "id": "kn-96f83825d87ff9ac",
       "name": "Антиплащ (Джим Старлинг)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-be81f1c0fdd89629",
-      "name": "Арним Зола",
       "sources": [
         "user-prompt"
       ],
@@ -204,14 +156,6 @@
       "image": null
     },
     {
-      "id": "kn-daedd40fa1e73060",
-      "name": "Барон Земо (Гельмут Земо)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-a83a35c1f39d1189",
       "name": "Барон Земо (Генрих Земо)",
       "sources": [
@@ -220,24 +164,8 @@
       "image": null
     },
     {
-      "id": "kn-a2ef3876ef51d13a",
-      "name": "Барон Мордо (Карл Мордо)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-574eeddb91d54ab0",
       "name": "Барон Штрукер (Вольфганг фон Штрукер)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-9c79d06d5a7e6fbc",
-      "name": "Бастион",
       "sources": [
         "user-prompt"
       ],
@@ -276,14 +204,6 @@
       "image": null
     },
     {
-      "id": "kn-7bcdedc2fc26b056",
-      "name": "Бета Рэй Билл",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-6a463e0ec84f4c2d",
       "name": "Бибоп",
       "sources": [
@@ -294,14 +214,6 @@
     {
       "id": "kn-afae4eaed47b2891",
       "name": "Билл Конский Череп",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-d8f66b18d5bfe96a",
-      "name": "Бишоп (Лукас Бишоп)",
       "sources": [
         "user-prompt"
       ],
@@ -334,14 +246,6 @@
     {
       "id": "kn-5d0061aa7e745cd8",
       "name": "Близнец Маулер (первый)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-a4b27f735a1f2e70",
-      "name": "Блинк (Кларис Фергюсон)",
       "sources": [
         "user-prompt"
       ],
@@ -468,22 +372,6 @@
       "image": null
     },
     {
-      "id": "kn-ac6c567513286dae",
-      "name": "Валькирия (Брунгильда)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-c7524ec4ed11fe82",
-      "name": "Варпатч (Джеймс Праудстар)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-970830b72c90a62b",
       "name": "Венера де Мило",
       "sources": [
@@ -502,14 +390,6 @@
     {
       "id": "kn-d369b53659c44b48",
       "name": "Весперия (Зои Ли)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-ed3e6b80f40b8e1e",
-      "name": "Виккан (Билли Каплан)",
       "sources": [
         "user-prompt"
       ],
@@ -588,22 +468,6 @@
       "image": null
     },
     {
-      "id": "kn-d5fbe6b76b326c87",
-      "name": "Высший Эволюционер",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-e1c6124617078860",
-      "name": "Гадюка (Офелия Саркисян)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-3eefe0d26a2fba70",
       "name": "Гароу",
       "sources": [
@@ -620,40 +484,8 @@
       "image": null
     },
     {
-      "id": "kn-e97deb44b4e72fa7",
-      "name": "Гвенпул (Гвендолин Пул)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-67a71fc373fb77a9",
-      "name": "Геркулес",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-e0953415141c250d",
       "name": "Гертруда Йоркс",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-24fc27c11b8f061e",
-      "name": "Гильгамеш",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-809be16008691ba9",
-      "name": "Говард-утка",
       "sources": [
         "user-prompt"
       ],
@@ -684,22 +516,6 @@
       "image": null
     },
     {
-      "id": "kn-85a0de495bece409",
-      "name": "Горгон",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-3d9acff0a65c02c2",
-      "name": "Грандмастер (Эн Дви Гаст)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-8314d095359381c6",
       "name": "Григач",
       "sources": [
@@ -724,24 +540,8 @@
       "image": null
     },
     {
-      "id": "kn-b14f34054492a090",
-      "name": "Даззлер (Элисон Блэр)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-ef38358163ef8cfc",
       "name": "Дайши",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-7c4a513bc18de574",
-      "name": "Дакен (Акихиро)",
       "sources": [
         "user-prompt"
       ],
@@ -766,14 +566,6 @@
     {
       "id": "kn-1ebc62692b20cea4",
       "name": "Дважды (Дзин Бубайгавара)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-5713cdfd3b134edd",
-      "name": "Девушка-белка (Дорин Грин)",
       "sources": [
         "user-prompt"
       ],
@@ -830,14 +622,6 @@
     {
       "id": "kn-70428d973888be15",
       "name": "Джордан Ли",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-6d4d4960cccd385f",
-      "name": "Джубили (Джубилейшн Ли)",
       "sources": [
         "user-prompt"
       ],
@@ -924,22 +708,6 @@
       "image": null
     },
     {
-      "id": "kn-5834446742396602",
-      "name": "Дракула (Влад Дракула)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-e402ca96e1938335",
-      "name": "Древняя",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-83f820de725624a6",
       "name": "Друиг",
       "sources": [
@@ -950,14 +718,6 @@
     {
       "id": "kn-6e6b55ad4d69c24a",
       "name": "Дубликейт (Кейт Ча)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-6e83dd323f346fed",
-      "name": "Дьявольский динозавр",
       "sources": [
         "user-prompt"
       ],
@@ -988,22 +748,6 @@
       "image": null
     },
     {
-      "id": "kn-76b35c6622de0474",
-      "name": "Железное сердце (Рири Уильямс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-c612dde31537aa28",
-      "name": "Железный Кулак (Дэнни Рэнд)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-93bc8a667e043718",
       "name": "Железный Торговец (Обадия Стейн)",
       "sources": [
@@ -1014,14 +758,6 @@
     {
       "id": "kn-2c4f000c373e1821",
       "name": "Женщина-Халк (Лайра)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-68ae19255df3aad7",
-      "name": "Женщина-паук (Джессика Дрю)",
       "sources": [
         "user-prompt"
       ],
@@ -1196,22 +932,6 @@
       "image": null
     },
     {
-      "id": "kn-7122e94f33b2b1c3",
-      "name": "Канг Завоеватель (Натаниэль Ричардс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-3a9c126b4fe7169e",
-      "name": "Капитан Британия (Брайан Брэддок)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-475dee1fcb4c8ba2",
       "name": "Капитан Марвел (Мар-Велл)",
       "sources": [
@@ -1254,14 +974,6 @@
     {
       "id": "kn-8419cb3c6c9992a9",
       "name": "Каролина Дин",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-f4bae498522ce047",
-      "name": "Кассандра Нова",
       "sources": [
         "user-prompt"
       ],
@@ -1356,14 +1068,6 @@
       "image": null
     },
     {
-      "id": "kn-7c6acc8b766949c9",
-      "name": "Кинжал (Тэнди Боуэн)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-9175dd534ef11314",
       "name": "Клаус Харгривз",
       "sources": [
@@ -1372,48 +1076,8 @@
       "image": null
     },
     {
-      "id": "kn-bfbbd59a86326aeb",
-      "name": "Клеа",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-2a5b9bdc63ffb816",
       "name": "Клинок ведьм (Сара Пеццини)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-640e35d06883cef3",
-      "name": "Кло (Улисс Кло)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-3b2ec0348b4101aa",
-      "name": "Кнулл",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-abb08d47ed9146b5",
-      "name": "Коллекционер (Танелиир Тиван)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-7c897bc3ef14aeb5",
-      "name": "Коллин Винг",
       "sources": [
         "user-prompt"
       ],
@@ -1436,14 +1100,6 @@
       "image": null
     },
     {
-      "id": "kn-8c9de30201e69b95",
-      "name": "Корвус Глэйв",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-8d81f51ae1ea037a",
       "name": "Королева Берилл",
       "sources": [
@@ -1460,24 +1116,8 @@
       "image": null
     },
     {
-      "id": "kn-1b04a915e8bc34b8",
-      "name": "Король Теней (Амал Фарук)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-f357913739c94a1a",
       "name": "Космический Призрачный гонщик (Фрэнк Касл)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-5f2a41defe5d067a",
-      "name": "Космо",
       "sources": [
         "user-prompt"
       ],
@@ -1502,14 +1142,6 @@
     {
       "id": "kn-f6bb9c89cec61c82",
       "name": "Красный Туман (Крис Д’Амико)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-8f9333bd07e441d6",
-      "name": "Красный Халк (Таддеус Росс)",
       "sources": [
         "user-prompt"
       ],
@@ -1556,22 +1188,6 @@
       "image": null
     },
     {
-      "id": "kn-e385affeaed337da",
-      "name": "Крик (Донна Диего)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-7ef84c1c53e09539",
-      "name": "Кристалл (Кристалия Амаквелин)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-edef1a5bd133435d",
       "name": "Кровавая королева (Нимуэ)",
       "sources": [
@@ -1588,14 +1204,6 @@
       "image": null
     },
     {
-      "id": "kn-79ebd8de4f6330a1",
-      "name": "Кроссбоунс (Брок Рамлоу)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-97a647df0447ec38",
       "name": "Крутая (Блоссом)",
       "sources": [
@@ -1606,14 +1214,6 @@
     {
       "id": "kn-3bae8119186df4ec",
       "name": "Крысиный Король",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-82d6bc7a5d33a839",
-      "name": "Крэйвен-охотник (Сергей Кравинов)",
       "sources": [
         "user-prompt"
       ],
@@ -1638,14 +1238,6 @@
     {
       "id": "kn-320d1ddc7011ef59",
       "name": "Кукловод (Филлип Мастерс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-31919e43eb6feb08",
-      "name": "Кулл Обсидиан",
       "sources": [
         "user-prompt"
       ],
@@ -1708,40 +1300,8 @@
       "image": null
     },
     {
-      "id": "kn-2d112e2e239c27c5",
-      "name": "Легион (Дэвид Хэллер)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-2d30083c587d665b",
-      "name": "Леди Сиф",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-14133e235bd99599",
-      "name": "Леди Смертельный Удар (Юрико Ояма)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-1aa3e8c90a20f3aa",
       "name": "Леший (Тед Саллис)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-e822074508215dfa",
-      "name": "Лидер (Сэмюэл Стернс)",
       "sources": [
         "user-prompt"
       ],
@@ -1758,14 +1318,6 @@
     {
       "id": "kn-7d90c0a0623645d4",
       "name": "Лобстер Джонсон",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-155ed62c0c194e8b",
-      "name": "Локджо",
       "sources": [
         "user-prompt"
       ],
@@ -1806,14 +1358,6 @@
     {
       "id": "kn-5c6856f2f50078ab",
       "name": "МОДОК (Даррен Кросс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-80d60e8fb408c8c4",
-      "name": "МОДОК (Джордж Тарлтон)",
       "sources": [
         "user-prompt"
       ],
@@ -1924,14 +1468,6 @@
       "image": null
     },
     {
-      "id": "kn-32b1fa8715a42933",
-      "name": "Мерзость (Эмиль Блонски)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-366cdb89088a9287",
       "name": "Металлическая Бита",
       "sources": [
@@ -1964,22 +1500,6 @@
       "image": null
     },
     {
-      "id": "kn-e2814bec50b102b6",
-      "name": "Мираж (Даниэль Мунстар)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-87820eb6bace6775",
-      "name": "Мисс Марвел (Камала Хан)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-cce4ffc79625f2f9",
       "name": "Мистер Негатив (Мартин Ли)",
       "sources": [
@@ -1998,22 +1518,6 @@
     {
       "id": "kn-621784c00e249add",
       "name": "Мисти Найт",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-251208aed6441957",
-      "name": "Множественный человек (Джейми Мэдрокс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-922df4bf1808ee33",
-      "name": "Могучий Тор (Джейн Фостер)",
       "sources": [
         "user-prompt"
       ],
@@ -2076,14 +1580,6 @@
       "image": null
     },
     {
-      "id": "kn-53aff2568a4cbdc6",
-      "name": "Морбиус (Майкл Морбиус)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-0c89c0eb317843fc",
       "name": "Моргана Маккабр",
       "sources": [
@@ -2116,32 +1612,8 @@
       "image": null
     },
     {
-      "id": "kn-e135a673bb12c382",
-      "name": "Мэджик (Ильяна Распутина)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-10e26cb5e00a7d05",
       "name": "Мэри Эмбри",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-5a014ca89869351c",
-      "name": "М’Баку",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-910024c5572a234f",
-      "name": "Надгробие (Лонни Линкольн)",
       "sources": [
         "user-prompt"
       ],
@@ -2164,24 +1636,8 @@
       "image": null
     },
     {
-      "id": "kn-137158bef8a42123",
-      "name": "Негасоник (Элли Фимистер)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-b2fb68139adb1815",
       "name": "Нейт Грей",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-716416bfde647550",
-      "name": "Нико Минору",
       "sources": [
         "user-prompt"
       ],
@@ -2204,14 +1660,6 @@
       "image": null
     },
     {
-      "id": "kn-b6e785a1829d8a94",
-      "name": "Нова (Ричард Райдер)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-2f6c9ca03917d2e4",
       "name": "Нова (Сэм Александр)",
       "sources": [
@@ -2222,22 +1670,6 @@
     {
       "id": "kn-76c56436f6817674",
       "name": "Номер Пять",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-c9605eb58f8ba5cc",
-      "name": "Ночной оборотень (Джек Расселл)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-5fee48963dd3c3cd",
-      "name": "Нэмор",
       "sources": [
         "user-prompt"
       ],
@@ -2276,32 +1708,8 @@
       "image": null
     },
     {
-      "id": "kn-d2cfaa334d19c4ea",
-      "name": "Омега Красный (Аркадий Россович)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-9baea27b3e71b776",
       "name": "Он (HIM)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-6414a19e73242c42",
-      "name": "Онслот",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-e14ede6e911ca8a7",
-      "name": "Оса (Джанет ван Дайн)",
       "sources": [
         "user-prompt"
       ],
@@ -2364,24 +1772,8 @@
       "image": null
     },
     {
-      "id": "kn-4141e0e438954eaf",
-      "name": "Паук-панк (Хоби Браун)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-7dc12a71dd97f817",
       "name": "Пени Паркер",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-0cef9829ee52201d",
-      "name": "Пересмешница (Бобби Морс)",
       "sources": [
         "user-prompt"
       ],
@@ -2396,32 +1788,8 @@
       "image": null
     },
     {
-      "id": "kn-650f9bff377f5c9f",
-      "name": "Пикси (Меган Гвинн)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-86152596d1d820b2",
       "name": "Пиро (Сент-Джон Аллердайс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-80ad5cdcfe9aec47",
-      "name": "Плащ (Тайрон Джонсон)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-1b28583876b2a5d0",
-      "name": "Поглотитель (Карл Крил)",
       "sources": [
         "user-prompt"
       ],
@@ -2438,14 +1806,6 @@
     {
       "id": "kn-db0dd6a6a528fc85",
       "name": "Полковник Америка (Сэл Бертолинни)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-e5a1b4a67228342d",
-      "name": "Полярис (Лорна Дэйн)",
       "sources": [
         "user-prompt"
       ],
@@ -2484,22 +1844,6 @@
       "image": null
     },
     {
-      "id": "kn-aeca19f9f6ec240d",
-      "name": "Проксима Миднайт",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-c9489e6c84397aac",
-      "name": "Псайлок (Бетси Брэддок)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-8607775522bb67c3",
       "name": "Псайлок (Кваннон)",
       "sources": [
@@ -2516,14 +1860,6 @@
       "image": null
     },
     {
-      "id": "kn-834ddc5ee72a1c56",
-      "name": "Пузырь (Фред Дьюкс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-ccf267769d978bb7",
       "name": "Пузырёк (Бабблз)",
       "sources": [
@@ -2534,14 +1870,6 @@
     {
       "id": "kn-1f9afb37907e044d",
       "name": "Пуленепробиваемый (Зандейл Рэндольф)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-c3b55fba86aefcf9",
-      "name": "Пушечное Ядро (Сэм Гатри)",
       "sources": [
         "user-prompt"
       ],
@@ -2566,14 +1894,6 @@
     {
       "id": "kn-d0a9d06e38788d66",
       "name": "Разрушитель (Дирк Гартуэйт)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-a47b79dd75ab4938",
-      "name": "Разрушитель (асгардский доспех)",
       "sources": [
         "user-prompt"
       ],
@@ -2644,14 +1964,6 @@
       "image": null
     },
     {
-      "id": "kn-b7437ee25974f71c",
-      "name": "Ронан Обвинитель",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-ed64cabb439f6b1e",
       "name": "Руми Усагияма (Мирко)",
       "sources": [
@@ -2702,22 +2014,6 @@
     {
       "id": "kn-f952b5aec0db7626",
       "name": "Саурон (Карл Лайкос)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-88cd0c7d7ee805da",
-      "name": "Свин-паук (Питер Поркер)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-73a41e4e3e71e893",
-      "name": "Себастьян Шоу",
       "sources": [
         "user-prompt"
       ],
@@ -2804,40 +2100,8 @@
       "image": null
     },
     {
-      "id": "kn-e3ecc65d0a55e7b9",
-      "name": "Сентри (Роберт Рейнольдс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-80ee2425c88cebdd",
-      "name": "Серебряный Самурай (Кенуити Харада)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-d1f5c0eabf8fce46",
-      "name": "Серебряный Соболь (Сильвия Саблинова)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-ecd01f6fc20206d8",
       "name": "Серебряный Сёрфер (Шалла-Бал)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-c729a285f737579d",
-      "name": "Серси",
       "sources": [
         "user-prompt"
       ],
@@ -2884,32 +2148,8 @@
       "image": null
     },
     {
-      "id": "kn-c406c6eed8ba1e47",
-      "name": "Скаар",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-e3bfac9752972ab4",
       "name": "Скелетор",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-61062f71693ca7b0",
-      "name": "Скорость (Томми Шеперд)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-91d40d9ad26d95f9",
-      "name": "Скорпион (Мак Гарган)",
       "sources": [
         "user-prompt"
       ],
@@ -2932,14 +2172,6 @@
       "image": null
     },
     {
-      "id": "kn-e910a9dda141ccbf",
-      "name": "Соколиный глаз (Кейт Бишоп)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-1e26f32e31d1edb8",
       "name": "Солар (Фил Селески)",
       "sources": [
@@ -2948,24 +2180,8 @@
       "image": null
     },
     {
-      "id": "kn-aa3b0deec21f436c",
-      "name": "Солнечное Пятно (Роберто да Коста)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-7c641f5a308c4267",
       "name": "Соник",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-468052456af44a3a",
-      "name": "Спасительница (Пеппер Поттс)",
       "sources": [
         "user-prompt"
       ],
@@ -3028,32 +2244,8 @@
       "image": null
     },
     {
-      "id": "kn-1ed13453bfa8e32d",
-      "name": "Стингер (Кэсси Лэнг)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-b5c248193922ec08",
-      "name": "Супер-Скрулл (Кл’рт)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-23d3d95ac968d24b",
       "name": "Суперзлодей Террор",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-9727993244234b46",
-      "name": "Суртур",
       "sources": [
         "user-prompt"
       ],
@@ -3100,24 +2292,8 @@
       "image": null
     },
     {
-      "id": "kn-dfa9bfb7debc2315",
-      "name": "Таскмастер (Тони Мастерс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-fbcbf3111ba47043",
       "name": "Тацумаки",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-3b7f6d0e424facb6",
-      "name": "Тена",
       "sources": [
         "user-prompt"
       ],
@@ -3188,30 +2364,6 @@
       "image": null
     },
     {
-      "id": "kn-02e7655d76e1f10e",
-      "name": "Титания (Мэри Макферран)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-f40981b98d0d6dcc",
-      "name": "Тифозная Мэри (Мэри Уокер)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-bfa897d096bb610f",
-      "name": "Токсин (Патрик Маллиган)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-93e46378ee8ff270",
       "name": "Томура Сигараки",
       "sources": [
@@ -3222,14 +2374,6 @@
     {
       "id": "kn-5dd4cc6235a89b40",
       "name": "Тосинори Яги (Всемогущий)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-3cddeb8ddccff9e1",
-      "name": "Тритон",
       "sources": [
         "user-prompt"
       ],
@@ -3340,22 +2484,6 @@
       "image": null
     },
     {
-      "id": "kn-c5dba77fd702513e",
-      "name": "Фордж",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-79dd5c33f8b4b327",
-      "name": "Фотон (Моника Рамбо)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-abc5da5928cc66b1",
       "name": "Франклин Ричардс",
       "sources": [
@@ -3396,24 +2524,8 @@
       "image": null
     },
     {
-      "id": "kn-d3a41b9aced8dba2",
-      "name": "Хавок (Алекс Саммерс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-44999ed9df690c75",
       "name": "Халклинг (Тедди Альтман)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-be847241132d56f9",
-      "name": "Хамелеон (Дмитрий Смердяков)",
       "sources": [
         "user-prompt"
       ],
@@ -3444,24 +2556,8 @@
       "image": null
     },
     {
-      "id": "kn-d1ead61647ab7d53",
-      "name": "Хобгоблин (Родерик Кингсли)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-eedd965b290245cf",
       "name": "Хордак",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-eb1d5c874c8d062d",
-      "name": "Хоуп Саммерс",
       "sources": [
         "user-prompt"
       ],
@@ -3516,14 +2612,6 @@
       "image": null
     },
     {
-      "id": "kn-077e476e665c6394",
-      "name": "Человек-паук 2099 (Мигель О’Хара)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-a048d8f8ee9dcf67",
       "name": "Человек-паук Нуар (Питер Паркер)",
       "sources": [
@@ -3550,22 +2638,6 @@
     {
       "id": "kn-54ebe90969e693e9",
       "name": "Чудо-человек (Саймон Уильямс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-0625040aeeaec432",
-      "name": "Чёрная Пантера (Шури)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-2f3d350dfa50aaf7",
-      "name": "Чёрный Гром (Блэкагар Болтагон)",
       "sources": [
         "user-prompt"
       ],
@@ -3604,14 +2676,6 @@
       "image": null
     },
     {
-      "id": "kn-0093ff8498f08ecf",
-      "name": "Чёрный рыцарь (Дэйн Уитмен)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-dd83248c99d75cc2",
       "name": "Шакал (Майлз Уоррен)",
       "sources": [
@@ -3636,14 +2700,6 @@
       "image": null
     },
     {
-      "id": "kn-b82f225378012e29",
-      "name": "Шокер (Герман Шульц)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-dd51639390702984",
       "name": "Шрик (Фрэнсис Бэррисон)",
       "sources": [
@@ -3652,24 +2708,8 @@
       "image": null
     },
     {
-      "id": "kn-129ad5159a0022df",
-      "name": "Шёлк (Синди Мун)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-620ab7f6266db06e",
       "name": "Щитомордник (Корнелл Стоукс)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-84287670ea04e0cf",
-      "name": "Эбеновый Зоб",
       "sources": [
         "user-prompt"
       ],
@@ -3724,14 +2764,6 @@
       "image": null
     },
     {
-      "id": "kn-cf7a639214ce87ee",
-      "name": "Эльза Бладстоун",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-9e62658aef8aef6a",
       "name": "Эмма Мейер",
       "sources": [
@@ -3740,24 +2772,8 @@
       "image": null
     },
     {
-      "id": "kn-3806b5b1b5f7ed93",
-      "name": "Эмма Фрост",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
       "id": "kn-1d961dfdceaa0131",
       "name": "Эндзи Тодороки (Старатель)",
-      "sources": [
-        "user-prompt"
-      ],
-      "image": null
-    },
-    {
-      "id": "kn-3add6bbc4c301130",
-      "name": "Эхо (Майя Лопес)",
       "sources": [
         "user-prompt"
       ],

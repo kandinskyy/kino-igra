@@ -1,0 +1,723 @@
+{
+  "source": "https://snap.untapped.gg/en/cards",
+  "publisherReference": "https://marvelsnap.helpshift.com/hc/en/3-marvel-snap/section/30-card-library/",
+  "addedOn": "2026-11-23",
+  "records": [
+    {
+      "id": "kn-32b1fa8715a42933",
+      "name": "Мерзость",
+      "snapName": "Abomination"
+    },
+    {
+      "id": "kn-1b28583876b2a5d0",
+      "name": "Поглотитель",
+      "snapName": "Absorbing Man"
+    },
+    {
+      "id": "kn-ed1fe731f7cc1b71",
+      "name": "Адам Уорлок",
+      "snapName": "Adam Warlock"
+    },
+    {
+      "id": "kn-e8b45861adaf0980",
+      "name": "Агент 13",
+      "snapName": "Agent 13"
+    },
+    {
+      "id": "kn-7da071bbb0a4711f",
+      "name": "Агент Колсон",
+      "snapName": "Agent Coulson"
+    },
+    {
+      "id": "kn-010f9849479c51dc",
+      "name": "Агент Веном",
+      "snapName": "Agent Venom"
+    },
+    {
+      "id": "kn-68b4344338643f3f",
+      "name": "Америка Чавес",
+      "snapName": "America Chavez"
+    },
+    {
+      "id": "kn-81635866d3c1a284",
+      "name": "Ангел",
+      "snapName": "Angel"
+    },
+    {
+      "id": "kn-d20a361e9170c427",
+      "name": "Аннигилус",
+      "snapName": "Annihilus"
+    },
+    {
+      "id": "kn-4e23091a0e831f04",
+      "name": "Аранья",
+      "snapName": "Araña"
+    },
+    {
+      "id": "kn-fb710b3eb1f770fd",
+      "name": "Аришем",
+      "snapName": "Arishem"
+    },
+    {
+      "id": "kn-be81f1c0fdd89629",
+      "name": "Арним Зола",
+      "snapName": "Arnim Zola"
+    },
+    {
+      "id": "kn-42840d24deb71def",
+      "name": "Аттума",
+      "snapName": "Attuma"
+    },
+    {
+      "id": "kn-a2ef3876ef51d13a",
+      "name": "Барон Мордо",
+      "snapName": "Baron Mordo"
+    },
+    {
+      "id": "kn-daedd40fa1e73060",
+      "name": "Барон Земо",
+      "snapName": "Baron Zemo"
+    },
+    {
+      "id": "kn-9c79d06d5a7e6fbc",
+      "name": "Бастион",
+      "snapName": "Bastion"
+    },
+    {
+      "id": "kn-d0ae7f67559382e0",
+      "name": "Батрок",
+      "snapName": "Batroc the Leaper"
+    },
+    {
+      "id": "kn-7bcdedc2fc26b056",
+      "name": "Бета Рэй Билл",
+      "snapName": "Beta Ray Bill"
+    },
+    {
+      "id": "kn-d8f66b18d5bfe96a",
+      "name": "Бишоп",
+      "snapName": "Bishop"
+    },
+    {
+      "id": "kn-2f3d350dfa50aaf7",
+      "name": "Чёрный Гром",
+      "snapName": "Black Bolt"
+    },
+    {
+      "id": "kn-0093ff8498f08ecf",
+      "name": "Чёрный рыцарь",
+      "snapName": "Black Knight"
+    },
+    {
+      "id": "kn-a4b27f735a1f2e70",
+      "name": "Блинк",
+      "snapName": "Blink"
+    },
+    {
+      "id": "kn-834ddc5ee72a1c56",
+      "name": "Пузырь",
+      "snapName": "Blob"
+    },
+    {
+      "id": "kn-7d7098b050a16cf5",
+      "name": "Синий Марвел",
+      "snapName": "Blue Marvel"
+    },
+    {
+      "id": "kn-d407c79b4bfeb30c",
+      "name": "Бумеранг",
+      "snapName": "Boomerang"
+    },
+    {
+      "id": "kn-c3b55fba86aefcf9",
+      "name": "Пушечное Ядро",
+      "snapName": "Cannonball"
+    },
+    {
+      "id": "kn-3a9c126b4fe7169e",
+      "name": "Капитан Британия — Брайан Брэддок",
+      "snapName": null,
+      "note": "Brian Braddock is retained as a distinct Marvel character. The Knights of Avalon card represents Betsy Braddock, who is already in the catalog as Psylocke."
+    },
+    {
+      "id": "kn-7fd129746bf61115",
+      "name": "Капитан Картер",
+      "snapName": "Captain Carter"
+    },
+    {
+      "id": "kn-f4bae498522ce047",
+      "name": "Кассандра Нова",
+      "snapName": "Cassandra Nova"
+    },
+    {
+      "id": "kn-be847241132d56f9",
+      "name": "Хамелеон",
+      "snapName": "Chameleon"
+    },
+    {
+      "id": "kn-bfbbd59a86326aeb",
+      "name": "Клеа",
+      "snapName": "Clea"
+    },
+    {
+      "id": "kn-80ad5cdcfe9aec47",
+      "name": "Плащ",
+      "snapName": "Cloak"
+    },
+    {
+      "id": "kn-7c897bc3ef14aeb5",
+      "name": "Коллин Винг",
+      "snapName": "Colleen Wing"
+    },
+    {
+      "id": "kn-8c9de30201e69b95",
+      "name": "Корвус Глэйв",
+      "snapName": "Corvus Glaive"
+    },
+    {
+      "id": "kn-5f2a41defe5d067a",
+      "name": "Космо",
+      "snapName": "Cosmo"
+    },
+    {
+      "id": "kn-79ebd8de4f6330a1",
+      "name": "Кроссбоунс",
+      "snapName": "Crossbones"
+    },
+    {
+      "id": "kn-7ef84c1c53e09539",
+      "name": "Кристалл",
+      "snapName": "Crystal"
+    },
+    {
+      "id": "kn-31919e43eb6feb08",
+      "name": "Кулл Обсидиан",
+      "snapName": "Cull Obsidian"
+    },
+    {
+      "id": "kn-7c6acc8b766949c9",
+      "name": "Кинжал",
+      "snapName": "Dagger"
+    },
+    {
+      "id": "kn-7c4a513bc18de574",
+      "name": "Дакен",
+      "snapName": "Daken"
+    },
+    {
+      "id": "kn-b14f34054492a090",
+      "name": "Даззлер",
+      "snapName": "Dazzler"
+    },
+    {
+      "id": "kn-a47b79dd75ab4938",
+      "name": "Разрушитель",
+      "snapName": "Destroyer"
+    },
+    {
+      "id": "kn-6e83dd323f346fed",
+      "name": "Дьявольский динозавр",
+      "snapName": "Devil Dinosaur"
+    },
+    {
+      "id": "kn-5834446742396602",
+      "name": "Дракула",
+      "snapName": "Dracula"
+    },
+    {
+      "id": "kn-84287670ea04e0cf",
+      "name": "Эбеновый Зоб",
+      "snapName": "Ebony Maw"
+    },
+    {
+      "id": "kn-3add6bbc4c301130",
+      "name": "Эхо",
+      "snapName": "Echo"
+    },
+    {
+      "id": "kn-cf7a639214ce87ee",
+      "name": "Эльза Бладстоун",
+      "snapName": "Elsa Bloodstone"
+    },
+    {
+      "id": "kn-81275b2dab92cdd8",
+      "name": "Чародейка",
+      "snapName": "Enchantress"
+    },
+    {
+      "id": "kn-a60da906f4e0a970",
+      "name": "Фин Фан Фум",
+      "snapName": "Fin Fang Foom"
+    },
+    {
+      "id": "kn-c5dba77fd702513e",
+      "name": "Фордж",
+      "snapName": "Forge"
+    },
+    {
+      "id": "kn-b99bd4dab3791029",
+      "name": "Фригга",
+      "snapName": "Frigga"
+    },
+    {
+      "id": "kn-24fc27c11b8f061e",
+      "name": "Гильгамеш",
+      "snapName": "Gilgamesh"
+    },
+    {
+      "id": "kn-5c255acd1dfb0018",
+      "name": "Гладиатор",
+      "snapName": "Gladiator"
+    },
+    {
+      "id": "kn-b377b33a883af556",
+      "name": "Гуся",
+      "snapName": "Goose"
+    },
+    {
+      "id": "kn-85a0de495bece409",
+      "name": "Горгон",
+      "snapName": "Gorgon"
+    },
+    {
+      "id": "kn-3d9acff0a65c02c2",
+      "name": "Грандмастер",
+      "snapName": "Grand Master"
+    },
+    {
+      "id": "kn-e97deb44b4e72fa7",
+      "name": "Гвенпул",
+      "snapName": "Gwenpool"
+    },
+    {
+      "id": "kn-d3a41b9aced8dba2",
+      "name": "Хавок",
+      "snapName": "Havok"
+    },
+    {
+      "id": "kn-e910a9dda141ccbf",
+      "name": "Кейт Бишоп",
+      "snapName": "Hawkeye Kate Bishop"
+    },
+    {
+      "id": "kn-67a71fc373fb77a9",
+      "name": "Геркулес",
+      "snapName": "Hercules"
+    },
+    {
+      "id": "kn-d5fbe6b76b326c87",
+      "name": "Высший Эволюционер",
+      "snapName": "High Evolutionary"
+    },
+    {
+      "id": "kn-d1ead61647ab7d53",
+      "name": "Хобгоблин",
+      "snapName": "Hobgoblin"
+    },
+    {
+      "id": "kn-eb1d5c874c8d062d",
+      "name": "Хоуп Саммерс",
+      "snapName": "Hope Summers"
+    },
+    {
+      "id": "kn-809be16008691ba9",
+      "name": "Говард-утка",
+      "snapName": "Howard the Duck"
+    },
+    {
+      "id": "kn-1d22f994f4693c62",
+      "name": "Гидромен",
+      "snapName": "Hydro-Man"
+    },
+    {
+      "id": "kn-c612dde31537aa28",
+      "name": "Железный Кулак",
+      "snapName": "Iron Fist"
+    },
+    {
+      "id": "kn-76b35c6622de0474",
+      "name": "Железное сердце",
+      "snapName": "Ironheart"
+    },
+    {
+      "id": "kn-6d4d4960cccd385f",
+      "name": "Джубили",
+      "snapName": "Jubilee"
+    },
+    {
+      "id": "kn-7122e94f33b2b1c3",
+      "name": "Канг",
+      "snapName": "Kang"
+    },
+    {
+      "id": "kn-640e35d06883cef3",
+      "name": "Кло",
+      "snapName": "Klaw"
+    },
+    {
+      "id": "kn-3b2ec0348b4101aa",
+      "name": "Кнулл",
+      "snapName": "Knull"
+    },
+    {
+      "id": "kn-82d6bc7a5d33a839",
+      "name": "Крэйвен-охотник",
+      "snapName": "Kraven"
+    },
+    {
+      "id": "kn-14133e235bd99599",
+      "name": "Леди Смертельный Удар",
+      "snapName": "Lady Deathstrike"
+    },
+    {
+      "id": "kn-2d30083c587d665b",
+      "name": "Леди Сиф",
+      "snapName": "Lady Sif"
+    },
+    {
+      "id": "kn-e822074508215dfa",
+      "name": "Лидер",
+      "snapName": "Leader"
+    },
+    {
+      "id": "kn-2d112e2e239c27c5",
+      "name": "Легион",
+      "snapName": "Legion"
+    },
+    {
+      "id": "kn-155ed62c0c194e8b",
+      "name": "Локджо",
+      "snapName": "Lockjaw"
+    },
+    {
+      "id": "kn-df7b2ceee7c720b6",
+      "name": "Луна Сноу",
+      "snapName": "Luna Snow"
+    },
+    {
+      "id": "kn-5a014ca89869351c",
+      "name": "М’Баку",
+      "snapName": "M'Baku"
+    },
+    {
+      "id": "kn-80d60e8fb408c8c4",
+      "name": "МОДОК",
+      "snapName": "M.O.D.O.K."
+    },
+    {
+      "id": "kn-e135a673bb12c382",
+      "name": "Мэджик",
+      "snapName": "Magik"
+    },
+    {
+      "id": "kn-bf7394e2f5f8f043",
+      "name": "Мария Хилл",
+      "snapName": "Maria Hill"
+    },
+    {
+      "id": "kn-e2814bec50b102b6",
+      "name": "Мираж",
+      "snapName": "Mirage"
+    },
+    {
+      "id": "kn-0cef9829ee52201d",
+      "name": "Пересмешница",
+      "snapName": "Mockingbird"
+    },
+    {
+      "id": "kn-53aff2568a4cbdc6",
+      "name": "Морбиус",
+      "snapName": "Morbius"
+    },
+    {
+      "id": "kn-251208aed6441957",
+      "name": "Множественный человек",
+      "snapName": "Multiple Man"
+    },
+    {
+      "id": "kn-5fee48963dd3c3cd",
+      "name": "Нэмор",
+      "snapName": "Namor"
+    },
+    {
+      "id": "kn-137158bef8a42123",
+      "name": "Негасоник",
+      "snapName": "Negasonic Teenage Warhead"
+    },
+    {
+      "id": "kn-716416bfde647550",
+      "name": "Нико Минору",
+      "snapName": "Nico Minoru"
+    },
+    {
+      "id": "kn-b6e785a1829d8a94",
+      "name": "Нова",
+      "snapName": "Nova"
+    },
+    {
+      "id": "kn-d2cfaa334d19c4ea",
+      "name": "Омега Красный",
+      "snapName": "Omega Red"
+    },
+    {
+      "id": "kn-6414a19e73242c42",
+      "name": "Онслот",
+      "snapName": "Onslaught"
+    },
+    {
+      "id": "kn-650f9bff377f5c9f",
+      "name": "Пикси",
+      "snapName": "Pixie"
+    },
+    {
+      "id": "kn-e5a1b4a67228342d",
+      "name": "Полярис",
+      "snapName": "Polaris"
+    },
+    {
+      "id": "kn-aeca19f9f6ec240d",
+      "name": "Проксима Миднайт",
+      "snapName": "Proxima Midnight"
+    },
+    {
+      "id": "kn-c9489e6c84397aac",
+      "name": "Псайлок",
+      "snapName": "Psylocke"
+    },
+    {
+      "id": "kn-7100b9a066b53302",
+      "name": "Дрожь",
+      "snapName": "Quake"
+    },
+    {
+      "id": "kn-8f9333bd07e441d6",
+      "name": "Красный Халк",
+      "snapName": "Red Hulk"
+    },
+    {
+      "id": "kn-468052456af44a3a",
+      "name": "Спасительница",
+      "snapName": "Rescue"
+    },
+    {
+      "id": "kn-b7437ee25974f71c",
+      "name": "Ронан Обвинитель",
+      "snapName": "Ronan the Accuser"
+    },
+    {
+      "id": "kn-91d40d9ad26d95f9",
+      "name": "Скорпион",
+      "snapName": "Scorpion"
+    },
+    {
+      "id": "kn-e385affeaed337da",
+      "name": "Крик",
+      "snapName": "Scream"
+    },
+    {
+      "id": "kn-73a41e4e3e71e893",
+      "name": "Себастьян Шоу",
+      "snapName": "Sebastian Shaw"
+    },
+    {
+      "id": "kn-e3ecc65d0a55e7b9",
+      "name": "Сентри",
+      "snapName": "Sentry"
+    },
+    {
+      "id": "kn-c729a285f737579d",
+      "name": "Серси",
+      "snapName": "Sersi"
+    },
+    {
+      "id": "kn-1b04a915e8bc34b8",
+      "name": "Король Теней",
+      "snapName": "Shadow King"
+    },
+    {
+      "id": "kn-b82f225378012e29",
+      "name": "Шокер",
+      "snapName": "Shocker"
+    },
+    {
+      "id": "kn-0625040aeeaec432",
+      "name": "Шури",
+      "snapName": "Shuri"
+    },
+    {
+      "id": "kn-129ad5159a0022df",
+      "name": "Шёлк",
+      "snapName": "Silk"
+    },
+    {
+      "id": "kn-d1f5c0eabf8fce46",
+      "name": "Серебряный Соболь",
+      "snapName": "Silver Sable"
+    },
+    {
+      "id": "kn-80ee2425c88cebdd",
+      "name": "Серебряный Самурай",
+      "snapName": "Silver Samurai"
+    },
+    {
+      "id": "kn-c406c6eed8ba1e47",
+      "name": "Скаар",
+      "snapName": "Skaar"
+    },
+    {
+      "id": "kn-79dd5c33f8b4b327",
+      "name": "Спектр",
+      "snapName": "Spectrum"
+    },
+    {
+      "id": "kn-61062f71693ca7b0",
+      "name": "Скорость",
+      "snapName": "Speed"
+    },
+    {
+      "id": "kn-88cd0c7d7ee805da",
+      "name": "Свин-паук",
+      "snapName": "Spider-Ham"
+    },
+    {
+      "id": "kn-077e476e665c6394",
+      "name": "Человек-паук 2099",
+      "snapName": "Spider-Man 2099"
+    },
+    {
+      "id": "kn-4141e0e438954eaf",
+      "name": "Паук-панк",
+      "snapName": "Spider-Punk"
+    },
+    {
+      "id": "kn-68ae19255df3aad7",
+      "name": "Женщина-паук",
+      "snapName": "Spider-Woman"
+    },
+    {
+      "id": "kn-5713cdfd3b134edd",
+      "name": "Девушка-белка",
+      "snapName": "Squirrel Girl"
+    },
+    {
+      "id": "kn-1ed13453bfa8e32d",
+      "name": "Кэсси Лэнг",
+      "snapName": "Stature"
+    },
+    {
+      "id": "kn-aa3b0deec21f436c",
+      "name": "Солнечное Пятно",
+      "snapName": "Sunspot"
+    },
+    {
+      "id": "kn-b5c248193922ec08",
+      "name": "Супер-Скрулл",
+      "snapName": "Super-Skrull"
+    },
+    {
+      "id": "kn-9727993244234b46",
+      "name": "Суртур",
+      "snapName": "Surtur"
+    },
+    {
+      "id": "kn-dfa9bfb7debc2315",
+      "name": "Таскмастер",
+      "snapName": "Taskmaster"
+    },
+    {
+      "id": "kn-e402ca96e1938335",
+      "name": "Древняя",
+      "snapName": "The Ancient One"
+    },
+    {
+      "id": "kn-abb08d47ed9146b5",
+      "name": "Коллекционер",
+      "snapName": "The Collector"
+    },
+    {
+      "id": "kn-3b7f6d0e424facb6",
+      "name": "Тена",
+      "snapName": "Thena"
+    },
+    {
+      "id": "kn-02e7655d76e1f10e",
+      "name": "Титания",
+      "snapName": "Titania"
+    },
+    {
+      "id": "kn-910024c5572a234f",
+      "name": "Надгробие",
+      "snapName": "Tombstone"
+    },
+    {
+      "id": "kn-bfa897d096bb610f",
+      "name": "Токсин",
+      "snapName": "Toxin"
+    },
+    {
+      "id": "kn-3cddeb8ddccff9e1",
+      "name": "Тритон",
+      "snapName": "Triton"
+    },
+    {
+      "id": "kn-f40981b98d0d6dcc",
+      "name": "Тифозная Мэри",
+      "snapName": "Typhoid Mary"
+    },
+    {
+      "id": "kn-6a223ec2202f1720",
+      "name": "Уату Наблюдатель",
+      "snapName": "Uatu the Watcher"
+    },
+    {
+      "id": "kn-ac6c567513286dae",
+      "name": "Валькирия",
+      "snapName": "Valkyrie"
+    },
+    {
+      "id": "kn-e1c6124617078860",
+      "name": "Гадюка",
+      "snapName": "Viper"
+    },
+    {
+      "id": "kn-d2081bf14db8a7df",
+      "name": "Вив Вижн",
+      "snapName": "Viv Vision"
+    },
+    {
+      "id": "kn-c7524ec4ed11fe82",
+      "name": "Варпатч",
+      "snapName": "Warpath"
+    },
+    {
+      "id": "kn-e14ede6e911ca8a7",
+      "name": "Оса",
+      "snapName": "Wasp"
+    },
+    {
+      "id": "kn-c9605eb58f8ba5cc",
+      "name": "Ночной оборотень",
+      "snapName": "Werewolf By Night"
+    },
+    {
+      "id": "kn-3806b5b1b5f7ed93",
+      "name": "Белая королева",
+      "snapName": "White Queen"
+    },
+    {
+      "id": "kn-ed3e6b80f40b8e1e",
+      "name": "Виккан",
+      "snapName": "Wiccan"
+    },
+    {
+      "id": "kn-87820eb6bace6775",
+      "name": "Мисс Марвел",
+      "snapName": "Ms. Marvel"
+    },
+    {
+      "id": "kn-922df4bf1808ee33",
+      "name": "Джейн Фостер",
+      "snapName": "Jane Foster Mighty Thor"
+    }
+  ]
+}

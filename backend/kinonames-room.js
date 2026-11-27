@@ -1,5 +1,6 @@
 const engine = require('./kinonames');
 const crypto = require('node:crypto');
+const { filterCharacterUniverses } = require('./catalog-selection');
 
 // Adapter to existing rooms, membership and Socket.IO; it owns no second room store.
 module.exports = function kinonamesRooms({ lobbies, emit, clearTimer, catalog }) {
@@ -30,9 +31,14 @@ module.exports = function kinonamesRooms({ lobbies, emit, clearTimer, catalog })
     return changed;
   }
   function start(room, ready=false) {
+    const selected = filterCharacterUniverses(catalog, room.characterUniverses);
+    if (room.characterUniverses != null) {
+      const characterCount = new Set(selected.map(character => character.id)).size;
+      if (characterCount < 25) throw Error(`Для Kinonames нужно хотя бы 25 персонажей. В выбранных вселенных: ${characterCount}.`);
+    }
     const data = ensure(room);
     const assignments=ready?engine.defaultAssignments(room.players,data.settings,{},()=>crypto.randomInt(0x100000000)/0x100000000):data.assignments;
-    const game = engine.startGame({ players: room.players, settings: data.settings, assignments, catalog,ready });
+    const game = engine.startGame({ players: room.players, settings: data.settings, assignments, catalog: selected, ready });
     clearTimer(room);
     data.game = game;
     data.assignments=assignments;

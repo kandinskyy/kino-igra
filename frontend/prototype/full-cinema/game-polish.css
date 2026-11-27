@@ -22,18 +22,9 @@
   box-shadow: none;
 }
 
-.full-cinema .full-game-screen .roster-player.current-critic strong {
-  color: var(--critic-neon);
-}
-
 .full-cinema .full-game-screen .roster-player .ready-check {
   color: #a8e6c1;
   text-shadow: 0 0 13px #a8e6c177;
-}
-
-.full-cinema .full-game-screen .full-perfect-name {
-  color: var(--full-perfect);
-  text-shadow: 0 0 14px #f4d48355;
 }
 
 .full-cinema .full-perfect-mark {

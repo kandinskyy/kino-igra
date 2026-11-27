@@ -149,6 +149,7 @@
 .kn-sidebar-roster>span{padding-left:20px;overflow-wrap:anywhere}
 .kn-sidebar-leader{display:flex;align-items:center;gap:5px;margin:0 0 2px;color:#fff0d1}
 .kn-sidebar-leader svg{color:#ddb85f}
+.kn-sidebar-roster>span,.kn-sidebar-roster .kn-sidebar-leader,.kn-roster-slot .kn-slot-name{color:#fff}
 .kn-sidebar-history h3{margin:11px 0 6px;color:#ded0af;font:600 13px/1.2 Oswald,sans-serif}
 .kn-sidebar-history ol{display:grid;gap:5px;max-height:34vh;overflow:auto;margin:0;padding:0;list-style:none;scrollbar-width:thin}
 .kn-sidebar-history li{display:flex;align-items:baseline;gap:9px;min-width:0;color:#eee6db;font-size:13px;overflow-wrap:anywhere}

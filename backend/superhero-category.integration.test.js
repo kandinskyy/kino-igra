@@ -8,11 +8,12 @@ const pools = {
 };
 
 test('real rating rooms enforce exclusive superhero selection and keep both modes inside the collection', { timeout: 18000 }, async () => {
-  const server = spawn(process.execPath, ['backend/server.js'], { env: { ...process.env, PORT: '3108', ROOM_STATE_FILE: '' }, stdio: ['ignore', 'pipe', 'pipe'] });
+  const port = 3211;
+  const server = spawn(process.execPath, ['backend/server.js'], { env: { ...process.env, PORT: String(port), ROOM_STATE_FILE: '' }, stdio: ['ignore', 'pipe', 'pipe'] });
   const clients = [];
   const call = (socket, event, payload) => socket.timeout(2500).emitWithAck(event, payload);
   const connect = () => new Promise((resolve, reject) => {
-    const socket = io('http://localhost:3108', { reconnection: false });
+    const socket = io(`http://localhost:${port}`, { reconnection: false });
     clients.push(socket); socket.once('connect', () => resolve(socket)); socket.once('connect_error', reject);
   });
   try {
@@ -34,7 +35,36 @@ test('real rating rooms enforce exclusive superhero selection and keep both mode
       const snapshot = await call(host, 'join_lobby', { lobbyId, sessionToken: session.player.sessionToken });
       assert.deepEqual(snapshot.lobby.categories, ['films']);
       assert.equal(snapshot.lobby.targetVP, 30);
-      assert.equal((await call(host, 'update_target_vp', { lobbyId, mode, categories: [category, category] })).success, true);
+      assert.equal(snapshot.lobby.characterUniverses, null);
+      const settings = { lobbyId, characterUniverses: ['DC', 'Sonic', 'DC'] };
+      if (category === 'superhero_characters') {
+        assert.equal((await call(host, 'update_target_vp', { lobbyId, mode: 'kinonames' })).success, true);
+        assert.equal((await call(host, 'update_target_vp', { lobbyId, mode, categories: [category, 'films'], characterUniverses: ['God of War'] })).success, false);
+        const kinonamesLobby = await call(host, 'join_lobby', { lobbyId, sessionToken: session.player.sessionToken });
+        assert.equal(kinonamesLobby.lobby.mode, 'kinonames');
+        assert.equal(kinonamesLobby.lobby.characterUniverses, null);
+        assert.equal((await call(host, 'update_target_vp', { lobbyId, mode, categories: [category, category], targetVP: 42, characterUniverses: ['God of War'] })).success, true);
+        for (const characterUniverses of [['unknown'], [], 'DC', { DC: true }, [null], ['DC', 'unknown']]) {
+          assert.equal((await call(host, 'update_target_vp', { lobbyId, targetVP: 99, characterUniverses })).success, false);
+        }
+        const tooSmall = await call(host, 'launch_game', lobbyId);
+        assert.equal(tooSmall.success, false);
+        assert.match(tooSmall.message, /5/);
+        const stillInLobby = await call(host, 'join_lobby', { lobbyId, sessionToken: session.player.sessionToken });
+        assert.equal(stillInLobby.lobby.state, 'lobby');
+        assert.equal(stillInLobby.lobby.roundId, 0);
+        assert.equal(stillInLobby.lobby.targetVP, 42);
+        assert.equal((await call(guest, 'update_target_vp', settings)).success, false);
+        assert.equal((await call(host, 'update_target_vp', { lobbyId, characterUniverses: null })).success, true);
+        const reset = await call(host, 'join_lobby', { lobbyId, sessionToken: session.player.sessionToken });
+        assert.equal(reset.lobby.characterUniverses, null);
+        assert.equal((await call(host, 'update_target_vp', settings)).success, true);
+        assert.equal((await call(host, 'update_target_vp', { lobbyId, mode: 'kinonames' })).success, true);
+        assert.equal((await call(host, 'update_target_vp', { lobbyId, mode })).success, true);
+      } else {
+        assert.equal((await call(host, 'update_target_vp', { lobbyId, mode, categories: [category, category] })).success, true);
+        assert.equal((await call(host, 'update_target_vp', settings)).success, false);
+      }
       await call(host, 'launch_game', lobbyId);
       const started = await call(host, 'join_lobby', { lobbyId, sessionToken: session.player.sessionToken });
       assert.deepEqual(started.lobby.categories, [category]);
@@ -43,7 +73,16 @@ test('real rating rooms enforce exclusive superhero selection and keep both mode
       assert.equal(new Set(started.lobby.movies.map(movie => movie.id)).size, 5);
       assert.ok(started.lobby.movies.every(movie => ids.has(movie.id)));
       if (category === 'superhero_characters') {
-        assert.ok(started.lobby.movies.every(movie => movie.kind === 'character' && movie.posterUrl.startsWith('/kinonames/portraits/')));
+        assert.deepEqual(started.lobby.characterUniverses, ['DC', 'Sonic']);
+        assert.ok(started.lobby.movies.every(character => ['DC', 'Sonic'].includes(character.universe)));
+        assert.ok(started.lobby.movies.every(movie => movie.kind === 'character' && movie.posterUrl === pools.superhero_characters.find(character => character.id === movie.id)?.posterUrl));
+        assert.equal((await call(host, 'update_target_vp', { lobbyId, characterUniverses: null })).success, false);
+        const rerollSocket = mode === 'opinion' && started.lobby.criticId !== session.player.id ? guest : host;
+        const rerolled = await call(rerollSocket, 'reroll_movie', { lobbyId, movieId: started.lobby.movies[0].id, roundId: started.lobby.roundId });
+        assert.equal(rerolled.success, true, rerolled.message);
+        const refreshed = await call(host, 'join_lobby', { lobbyId, sessionToken: session.player.sessionToken });
+        assert.notEqual(refreshed.lobby.movies[0].id, started.lobby.movies[0].id);
+        assert.ok(refreshed.lobby.movies.every(character => ['DC', 'Sonic'].includes(character.universe)));
       }
       host.disconnect(); guest.disconnect();
     }

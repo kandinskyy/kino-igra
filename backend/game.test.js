@@ -165,6 +165,7 @@ test('rooms restore paused after process restart only when a state file is confi
     const { lobbyId } = await call(a, 'create_lobby', { targetVP: 1 });
     const alice = await call(a, 'join_lobby', { lobbyId, nickname: 'Alice' });
     const bob = await call(b, 'join_lobby', { lobbyId, nickname: 'Bob' });
+    assert.equal((await call(a, 'update_target_vp', { lobbyId, categories: ['superhero_characters'], characterUniverses: ['Marvel'] })).success, true);
     await call(a, 'update_target_vp', { lobbyId, targetVP: 1, categories: ['anime', 'cartoons'] });
     await call(a, 'launch_game', lobbyId);
     const { lobby } = await call(a, 'join_lobby', { lobbyId, sessionToken: alice.player.sessionToken });
@@ -180,6 +181,7 @@ test('rooms restore paused after process restart only when a state file is confi
     const response = await call(restored, 'join_lobby', { lobbyId, sessionToken: alice.player.sessionToken });
     assert.equal(response.success, true);
     assert.deepEqual(response.lobby.categories, ['anime', 'cartoons']);
+    assert.deepEqual(response.lobby.characterUniverses, ['Marvel']);
     assert.equal(response.player.id, alice.player.id);
     assert.equal(response.lobby.timerRunning, false);
     assert.ok(response.lobby.timeLeft < 60);

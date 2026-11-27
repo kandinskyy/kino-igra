@@ -7,6 +7,8 @@ import MatchSettings from '../../src/components/MatchSettings';
 import {copyText} from '../../src/utils/clipboard';
 import categoryOptions from '../../../shared/catalog-categories.json';
 import CategoryPicker from '../../src/components/CategoryPicker.jsx';
+import CharacterUniverses from '../../src/components/CharacterUniverses.jsx';
+import {characterUniverseMinimum, characterUniverseRequirement, characterUniverseShortage} from '../../src/config/characterUniverses.js';
 import {KinonamesSettings, KinonamesTeams} from '../../src/kinonames/KinonamesUI.jsx';
 import {defaultKinonamesSettings} from '../../src/kinonames/settings.js';
 
@@ -16,13 +18,23 @@ export default function CinemaLobby({onStart,startDisabled=false}){
   const [busy,setBusy]=useState(false), [categories,setCategories]=useState(g.categories);
   const categoryDialog=useRef(null),rulesDialog=useRef(null);
   async function request(event,data){const r=await socket.timeout(10000).emitWithAck(event,data);if(!r.success)throw Error(r.message||'Действие недоступно');return r;}
-  async function update(changes){try{await request('update_target_vp',{lobbyId:g.id,targetVP:g.targetVP,categories:g.categories,mode:g.mode,circles:g.circles,hiddenMode:g.hiddenMode,repeatRatings:g.repeatRatings,...changes});}catch(e){showToast(e.message,'error');}}
+  async function update(changes){
+    try {
+      await request('update_target_vp',{lobbyId:g.id,...changes});
+    } catch(e) {
+      showToast(e.message,'error');
+    }
+  }
   async function invite(){try{const url=new URL(location.href);url.search='';url.searchParams.set('room',g.id);await copyText(url.href);showToast('Ссылка скопирована','success');}catch{showToast('Не удалось скопировать ссылку','error');}}
   async function manage(event,p){if(!await showConfirm(event==='kick_player'?`Исключить «${p.nickname}»?`:`Передать права ведущего игроку «${p.nickname}»?`,{title:event==='kick_player'?'Исключить игрока':'Передать права',confirmText:event==='kick_player'?'Исключить':'Передать права',isDanger:event==='kick_player'}))return;try{await request(event,{lobbyId:g.id,playerId:p.id,targetPlayerId:p.id});}catch(e){showToast(e.message,'error');}}
   async function launch(){setBusy(true);try{if(onStart)await onStart();else await request('launch_game',g.id);}catch(e){showToast(e.message,'error');}finally{setBusy(false);}}
   async function saveKinonamesSettings(settings){await request('kinonames_settings',{lobbyId:g.id,settings});}
   async function assignKinonames(changes){try{await request('kinonames_assign',{lobbyId:g.id,...changes});}catch(e){showToast(e.message,'error');}}
   const opinion=g.mode==='opinion', kinonames=g.mode==='kinonames';
+  const universeMinimum=g.characterUniverses===undefined?0:characterUniverseMinimum(g.mode,g.categories);
+  const universeBlocked=characterUniverseShortage(g.characterUniverses,universeMinimum);
+  const universePicker=universeMinimum>0&&<CharacterUniverses value={g.characterUniverses} minimum={universeMinimum}
+    editable={host&&!busy} cinema onSave={characterUniverses=>request('update_target_vp',{lobbyId:g.id,characterUniverses})}/>;
   const kn={...defaultKinonamesSettings,...g.kinonames?.settings,coop:{...defaultKinonamesSettings.coop,...g.kinonames?.settings?.coop},competitive:{...defaultKinonamesSettings.competitive,...g.kinonames?.settings?.competitive}};
   const creator=(g.kinonames?.creatorId||g.creatorId||g.host)===player?.id;
   const assignments=g.kinonames?.assignments||{}, connected=g.players.filter(p=>p.connected!==false);
@@ -45,10 +57,12 @@ export default function CinemaLobby({onStart,startDisabled=false}){
       <header className="arch-heading"><h2 id="settings-title">Параметры игры</h2></header>
       <div className="mode-row"><select aria-label="Режим игры" value={g.mode} disabled={!host||busy} onChange={e=>update({mode:e.target.value})}><option value="original">Оригинальный</option><option value="opinion">Мнение одного</option><option value="kinonames">Kinonames</option></select><button className="text-link" onClick={()=>rulesDialog.current.showModal()}>Правила</button></div>
       {!kinonames&&<label className="goal-row"><span>{opinion?'Количество кругов':'Очки до победы'}</span><input key={`${g.mode}-${opinion?g.circles:g.targetVP}`} aria-label={opinion?'Количество кругов':'Очки до победы'} type="number" min="1" max="999" step="1" defaultValue={opinion?g.circles:g.targetVP} disabled={!host||busy} onBlur={e=>{const n=Number(e.target.value);if(Number.isInteger(n)&&n>=1&&n<=999)update(opinion?{circles:n}:{targetVP:n});else{e.target.value=opinion?g.circles:g.targetVP;showToast('Введите целое число от 1 до 999','error');}}} onKeyDown={e=>{if(e.key==='Enter')e.currentTarget.blur();}}/></label>}
-      {kinonames?<KinonamesSettings value={kn} editable={creator&&!busy} onSave={saveKinonamesSettings} compact/>:<><div className="category-field"><span>Категории</span><div><span className="category-value category-list">{g.categories.map(id=><span key={id}>{categoryOptions.find(c=>c.id===id)?.label}</span>)}</span><button className="text-link category-edit" aria-label={host?'Изменить категории':'Посмотреть категории'} title={host?'Изменить категории':'Посмотреть категории'} onClick={()=>{setCategories([...g.categories]);categoryDialog.current.showModal();}}><Pencil size={19} aria-hidden="true"/></button></div></div>
+      {kinonames?<KinonamesSettings value={kn} editable={creator&&!busy} onSave={saveKinonamesSettings} compact universePicker={universePicker}/>:<><div className="category-field"><span>Категории</span><div><span className="category-value category-list">{g.categories.map(id=><span key={id}>{categoryOptions.find(c=>c.id===id)?.label}</span>)}</span><button className="text-link category-edit" aria-label={host?'Изменить категории':'Посмотреть категории'} title={host?'Изменить категории':'Посмотреть категории'} onClick={()=>{setCategories([...g.categories]);categoryDialog.current.showModal();}}><Pencil size={19} aria-hidden="true"/></button></div></div>
+      {universePicker}
       <label className="cinema-condition"><input type="checkbox" checked={g.hiddenMode} disabled={!host||busy} onChange={e=>update({hiddenMode:e.target.checked})}/>Скрытый режим</label>
       <label className="cinema-condition"><input type="checkbox" checked={g.repeatRatings} disabled={!host||busy} onChange={e=>update({repeatRatings:e.target.checked})}/>Любая оценка</label></>}
-      {host?<button className="btn-primary launch-game" onClick={launch} disabled={busy||startDisabled||(kinonames?(!knReady||traitorsBlocked):(!onStart&&connected.length<2))}>{busy?'Открываем зал…':'Начать игру'}</button>:<p className="waiting-note">Ведущий скоро начнёт игру</p>}
+      {host?<button className="btn-primary launch-game" onClick={launch} disabled={busy||startDisabled||universeBlocked||(kinonames?(!knReady||traitorsBlocked):(!onStart&&connected.length<2))}>{busy?'Открываем зал…':'Начать игру'}</button>:<p className="waiting-note">Ведущий скоро начнёт игру</p>}
+      {universeBlocked&&<p className="lobby-help">{characterUniverseRequirement(universeMinimum)}</p>}
       {kinonames&&!knReady&&<p className="lobby-help">Состав команды ещё не готов</p>}{traitorsBlocked&&<p className="lobby-help">Проверьте требования к числу игроков в командах</p>}
       {!kinonames&&g.players.length<2&&!onStart&&<p className="lobby-help">Ждём ещё одного игрока</p>}
     </aside>

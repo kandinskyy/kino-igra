@@ -57,7 +57,7 @@ export default function CinemaChat() {
       {!messages.length && <p className="chat-empty">Здесь можно обсудить кино и позвать друзей в следующий раунд.</p>}
       {messages.map(m => <article key={m.id} className="chat-message">
         <Avatar player={{ color: m.color, nickname: m.nickname }}/>
-        <div><header><strong style={{ color: m.color }}>{m.nickname}</strong><time dateTime={new Date(m.at).toISOString()}>{new Date(m.at).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' })}</time></header><p>{m.text}</p></div>
+        <div><header><strong>{m.nickname}</strong><time dateTime={new Date(m.at).toISOString()}>{new Date(m.at).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' })}</time></header><p>{m.text}</p></div>
         {g.host === player.id && <button className="chat-icon chat-delete" aria-label={`Удалить сообщение ${m.nickname}`} onClick={() => remove(m.id)}><Trash2 size={14}/></button>}
       </article>)}
     </div>

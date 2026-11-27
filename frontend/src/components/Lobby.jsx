@@ -5,6 +5,7 @@ import { copyText } from "../utils/clipboard";
 import { Avatar } from "./Identity";
 
 import MatchSettings from "./MatchSettings";
+import {characterUniverseMinimum, characterUniverseRequirement, characterUniverseShortage} from "../config/characterUniverses.js";
 import {KinonamesTeams} from '../kinonames/KinonamesUI.jsx';
 export default function Lobby() {
   const {
@@ -19,6 +20,9 @@ export default function Lobby() {
     me = g.players.find((p) => p.id === player?.id) || player;
   const [busy, setBusy] = useState(false);
   const connected = g.players.filter(p=>p.connected);
+  const universeMinimum = characterUniverseMinimum(g.mode, g.categories);
+  const universeBlocked = g.characterUniverses !== undefined &&
+    characterUniverseShortage(g.characterUniverses, universeMinimum);
   const kn = g.kinonames;
   const knTeams = kn?.settings?.variant === 'competitive' ? ['blue','red'] : ['blue'];
   const kinonamesNotReady = g.mode === 'kinonames' && (
@@ -188,7 +192,7 @@ export default function Lobby() {
           {host ? (
             <button
               className="btn-primary full"
-              disabled={connected.length < 2 || kinonamesNotReady || busy}
+              disabled={connected.length < 2 || kinonamesNotReady || universeBlocked || busy}
               onClick={launch}
             >
               {busy ? "Запускаем…" : "Начать игру"}
@@ -199,6 +203,7 @@ export default function Lobby() {
           {g.players.filter((p) => p.connected).length < 2 && (
             <p className="waiting-note">Для старта нужен ещё один игрок</p>
           )}
+          {universeBlocked && <p className="waiting-note">{characterUniverseRequirement(universeMinimum)}</p>}
         </aside>
       </div>
     </section>

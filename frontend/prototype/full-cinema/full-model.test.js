@@ -105,7 +105,7 @@ test('special superhero collections are exclusive and character draws retain por
   dispatch(room,'update_target_vp',{categories:['superhero_characters']});
   startRound(room,true);
   assert.equal(room.movies.length,5);
-  assert.ok(room.movies.every(character=>character.kind==='character'&&character.category==='superhero_characters'&&character.posterUrl.startsWith('/kinonames/portraits/')&&character.universe));
+  assert.ok(room.movies.every(character=>character.kind==='character'&&character.category==='superhero_characters'&&character.posterUrl===superheroCharacters.find(entry=>entry.id===character.id)?.posterUrl&&character.universe));
   assert.ok(room.movies.every(character=>superheroCharacters.some(record=>record.id===character.id)));
   const filmRoom=roomWithBots(1);
   dispatch(filmRoom,'update_target_vp',{categories:['superheroes']});startRound(filmRoom,true);
